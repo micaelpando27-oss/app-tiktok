@@ -1,0 +1,753 @@
+ instrument
+
+ Timestamp is 4115adaf (reproducible build file hash)
+
+ Preferred load address is 0000000180000000
+
+ Start         Length     Name                   Class
+ 0001:00000000 00005d40H .text$mn                CODE
+ 0001:00005d40 00000036H .text$mn$00             CODE
+ 0001:00005d76 00000092H .text$x                 CODE
+ 0002:00000000 000001c8H .idata$5                DATA
+ 0002:000001c8 00000038H .00cfg                  DATA
+ 0002:00000200 00000008H .CRT$XCA                DATA
+ 0002:00000208 00000008H .CRT$XCZ                DATA
+ 0002:00000210 00000008H .CRT$XIA                DATA
+ 0002:00000218 00000008H .CRT$XIZ                DATA
+ 0002:00000220 00000008H .CRT$XPA                DATA
+ 0002:00000228 00000008H .CRT$XPZ                DATA
+ 0002:00000230 00000008H .CRT$XTA                DATA
+ 0002:00000238 00000008H .CRT$XTZ                DATA
+ 0002:00000240 00000000H .gehcont$y              DATA
+ 0002:00000240 00000000H .gfids$y                DATA
+ 0002:00000240 00001a40H .rdata                  DATA
+ 0002:00001c80 00000000H .rdata$CastGuardVftablesA DATA
+ 0002:00001c80 00000000H .rdata$CastGuardVftablesC DATA
+ 0002:00001c80 0000006cH .rdata$voltmd           DATA
+ 0002:00001cec 000002bcH .rdata$zzzdbg           DATA
+ 0002:00001fa8 00000008H .rtc$IAA                DATA
+ 0002:00001fb0 00000008H .rtc$IZZ                DATA
+ 0002:00001fb8 00000008H .rtc$TAA                DATA
+ 0002:00001fc0 00000008H .rtc$TZZ                DATA
+ 0002:00001fc8 000004d8H .xdata                  DATA
+ 0002:000024a0 000003dcH .edata                  DATA
+ 0002:0000287c 000000b4H .idata$2                DATA
+ 0002:00002930 00000018H .idata$3                DATA
+ 0002:00002948 000001c8H .idata$4                DATA
+ 0002:00002b10 0000045aH .idata$6                DATA
+ 0003:00000000 00000040H .data                   DATA
+ 0003:00000040 00000618H .bss                    DATA
+ 0004:00000000 000005a0H .pdata                  DATA
+ 0005:00000000 00000060H .rsrc$01                DATA
+ 0005:00000060 00000338H .rsrc$02                DATA
+
+  Address         Publics by Value              Rva+Base               Lib:Object
+
+ 0000:00000000       __AbsoluteZero             0000000000000000     <absolute>
+ 0000:00000000       ___safe_se_handler_count   0000000000000000     <absolute>
+ 0000:00000000       ___safe_se_handler_table   0000000000000000     <absolute>
+ 0000:00000000       __arm64x_extra_rfe_table   0000000000000000     <absolute>
+ 0000:00000000       __arm64x_extra_rfe_table_size 0000000000000000     <absolute>
+ 0000:00000000       __arm64x_native_entrypoint 0000000000000000     <absolute>
+ 0000:00000000       __arm64x_redirection_metadata 0000000000000000     <absolute>
+ 0000:00000000       __arm64x_redirection_metadata_count 0000000000000000     <absolute>
+ 0000:00000000       __dynamic_value_reloc_table 0000000000000000     <absolute>
+ 0000:00000000       __enclave_config           0000000000000000     <absolute>
+ 0000:00000000       __guard_check_icall_a64n_fptr 0000000000000000     <absolute>
+ 0000:00000000       __guard_eh_cont_count      0000000000000000     <absolute>
+ 0000:00000000       __guard_eh_cont_table      0000000000000000     <absolute>
+ 0000:00000000       __guard_fids_count         0000000000000000     <absolute>
+ 0000:00000000       __guard_fids_table         0000000000000000     <absolute>
+ 0000:00000000       __guard_iat_count          0000000000000000     <absolute>
+ 0000:00000000       __guard_iat_table          0000000000000000     <absolute>
+ 0000:00000000       __guard_longjmp_count      0000000000000000     <absolute>
+ 0000:00000000       __guard_longjmp_table      0000000000000000     <absolute>
+ 0000:00000000       __hybrid_auxiliary_delayload_iat 0000000000000000     <absolute>
+ 0000:00000000       __hybrid_auxiliary_delayload_iat_copy 0000000000000000     <absolute>
+ 0000:00000000       __hybrid_auxiliary_iat     0000000000000000     <absolute>
+ 0000:00000000       __hybrid_auxiliary_iat_copy 0000000000000000     <absolute>
+ 0000:00000000       __hybrid_code_map          0000000000000000     <absolute>
+ 0000:00000000       __hybrid_code_map_count    0000000000000000     <absolute>
+ 0000:00000000       __hybrid_image_info_bitfield 0000000000000000     <absolute>
+ 0000:00000000       __x64_code_ranges_to_entry_points 0000000000000000     <absolute>
+ 0000:00000000       __x64_code_ranges_to_entry_points_count 0000000000000000     <absolute>
+ 0000:00000100       __guard_flags              0000000000000100     <absolute>
+ 0000:00000000       __ImageBase                0000000180000000     <linker-defined>
+ 0001:00000000       convertUtf8ToModifiedUtf8  0000000180001000 f   EncodingSupport.obj
+ 0001:00000178       modifiedUtf8LengthOfUtf8   0000000180001178 f   EncodingSupport.obj
+ 0001:00000278       convertUft8ToPlatformString 0000000180001278 f   EncodingSupport_md.obj
+ 0001:00000394       __local_stdio_printf_options 0000000180001394 f i FileSystemSupport_md.obj
+ 0001:0000039c       basePath                   000000018000139c f   FileSystemSupport_md.obj
+ 0001:00000448       fprintf                    0000000180001448 f i FileSystemSupport_md.obj
+ 0001:0000048c       fromURIPath                000000018000148c f   FileSystemSupport_md.obj
+ 0001:00000550       isAbsolute                 0000000180001550 f   FileSystemSupport_md.obj
+ 0001:000005b4       normalize                  00000001800015b4 f   FileSystemSupport_md.obj
+ 0001:000007ec       resolve                    00000001800017ec f   FileSystemSupport_md.obj
+ 0001:00000964       Java_sun_instrument_InstrumentationImpl_appendToClassLoaderSearch0 0000000180001964 f   InstrumentationImplNativeMethods.obj
+ 0001:00000978       Java_sun_instrument_InstrumentationImpl_getAllLoadedClasses0 0000000180001978 f   InstrumentationImplNativeMethods.obj
+ 0001:00000980       Java_sun_instrument_InstrumentationImpl_getInitiatedClasses0 0000000180001980 f   InstrumentationImplNativeMethods.obj
+ 0001:0000098c       Java_sun_instrument_InstrumentationImpl_getObjectSize0 000000018000198c f   InstrumentationImplNativeMethods.obj
+ 0001:00000998       Java_sun_instrument_InstrumentationImpl_isModifiableClass0 0000000180001998 f   InstrumentationImplNativeMethods.obj
+ 0001:000009a4       Java_sun_instrument_InstrumentationImpl_isRetransformClassesSupported0 00000001800019a4 f   InstrumentationImplNativeMethods.obj
+ 0001:000009ac       Java_sun_instrument_InstrumentationImpl_loadAgent0 00000001800019ac f   InstrumentationImplNativeMethods.obj
+ 0001:000009e0       Java_sun_instrument_InstrumentationImpl_redefineClasses0 00000001800019e0 f   InstrumentationImplNativeMethods.obj
+ 0001:000009ec       Java_sun_instrument_InstrumentationImpl_retransformClasses0 00000001800019ec f   InstrumentationImplNativeMethods.obj
+ 0001:000009f8       Java_sun_instrument_InstrumentationImpl_setHasRetransformableTransformers 00000001800019f8 f   InstrumentationImplNativeMethods.obj
+ 0001:00000a04       Java_sun_instrument_InstrumentationImpl_setHasTransformers 0000000180001a04 f   InstrumentationImplNativeMethods.obj
+ 0001:00000a10       Java_sun_instrument_InstrumentationImpl_setNativeMethodPrefixes 0000000180001a10 f   InstrumentationImplNativeMethods.obj
+ 0001:00000a24       Agent_OnAttach             0000000180001a24 f   InvocationAdapter.obj
+ 0001:00000d94       Agent_OnLoad               0000000180001d94 f   InvocationAdapter.obj
+ 0001:0000104c       Agent_OnUnload             000000018000204c f   InvocationAdapter.obj
+ 0001:0000104c       _guard_check_icall_nop     000000018000204c f   MSVCRT:guard_support.obj
+ 0001:00001574       convertCapabilityAttributes 0000000180002574 f   InvocationAdapter.obj
+ 0001:000015f8       eventHandlerClassFileLoadHook 00000001800025f8 f   InvocationAdapter.obj
+ 0001:000016bc       eventHandlerVMInit         00000001800026bc f   InvocationAdapter.obj
+ 0001:00001798       getBooleanAttribute        0000000180002798 f   InvocationAdapter.obj
+ 0001:000017c8       loadAgent                  00000001800027c8 f   InvocationAdapter.obj
+ 0001:00001a8c       addNativeMethodPrefixCapability 0000000180002a8c f   JPLISAgent.obj
+ 0001:00001ac4       addOriginalMethodOrderCapability 0000000180002ac4 f   JPLISAgent.obj
+ 0001:00001b5c       addRedefineClassesCapability 0000000180002b5c f   JPLISAgent.obj
+ 0001:00001c28       appendToClassLoaderSearch  0000000180002c28 f   JPLISAgent.obj
+ 0001:00001d64       checkCapabilities          0000000180002d64 f   JPLISAgent.obj
+ 0001:00001e00       commandStringIntoJavaStrings 0000000180002e00 f   JPLISAgent.obj
+ 0001:00001edc       commonGetClassList         0000000180002edc f   JPLISAgent.obj
+ 0001:00001fb4       createInstrumentationImpl  0000000180002fb4 f   JPLISAgent.obj
+ 0001:000022a4       createNewJPLISAgent        00000001800032a4 f   JPLISAgent.obj
+ 0001:00002360       deallocateCommandLineData  0000000180003360 f   JPLISAgent.obj
+ 0001:00002394       enableNativeMethodPrefixCapability 0000000180003394 f   JPLISAgent.obj
+ 0001:00002424       getAllLoadedClasses        0000000180003424 f   JPLISAgent.obj
+ 0001:00002434       getAllLoadedClassesClassListFetcher 0000000180003434 f   JPLISAgent.obj
+ 0001:00002444       getInitiatedClasses        0000000180003444 f   JPLISAgent.obj
+ 0001:00002450       getInitiatedClassesClassListFetcher 0000000180003450 f   JPLISAgent.obj
+ 0001:0000245c       getJPLISEnvironment        000000018000345c f   JPLISAgent.obj
+ 0001:00002608       getObjectArrayFromClasses  0000000180003608 f   JPLISAgent.obj
+ 0001:00002714       getObjectSize              0000000180003714 f   JPLISAgent.obj
+ 0001:00002798       initializeJPLISAgent       0000000180003798 f   JPLISAgent.obj
+ 0001:00002934       invokeJavaAgentMainMethod  0000000180003934 f   JPLISAgent.obj
+ 0001:00002a04       isModifiableClass          0000000180003a04 f   JPLISAgent.obj
+ 0001:00002a58       isRetransformClassesSupported 0000000180003a58 f   JPLISAgent.obj
+ 0001:00002a5c       processJavaStart           0000000180003a5c f   JPLISAgent.obj
+ 0001:00002b74       recordCommandLineData      0000000180003b74 f   JPLISAgent.obj
+ 0001:00002c3c       redefineClassMapper        0000000180003c3c f   JPLISAgent.obj
+ 0001:00002d0c       redefineClasses            0000000180003d0c f   JPLISAgent.obj
+ 0001:00003184       retransformClasses         0000000180004184 f   JPLISAgent.obj
+ 0001:000033a0       retransformableEnvironment 00000001800043a0 f   JPLISAgent.obj
+ 0001:00003558       setHasRetransformableTransformers 0000000180004558 f   JPLISAgent.obj
+ 0001:000035d8       setHasTransformers         00000001800045d8 f   JPLISAgent.obj
+ 0001:00003650       setLivePhaseEventHandlers  0000000180004650 f   JPLISAgent.obj
+ 0001:00003710       setNativeMethodPrefixes    0000000180004710 f   JPLISAgent.obj
+ 0001:00003a10       startJavaAgent             0000000180004a10 f   JPLISAgent.obj
+ 0001:00003ad4       transformClassFile         0000000180004ad4 f   JPLISAgent.obj
+ 0001:00003e2c       JPLISAssertCondition       0000000180004e2c f   JPLISAssert.obj
+ 0001:00003e7c       JPLISAssertConditionWithMessage 0000000180004e7c f   JPLISAssert.obj
+ 0001:00003fc4       freeAttributes             0000000180004fc4 f   JarFacade.obj
+ 0001:0000400c       getAttribute               000000018000500c f   JarFacade.obj
+ 0001:00004050       readAttributes             0000000180005050 f   JarFacade.obj
+ 0001:000040c0       checkForAndClearThrowable  00000001800050c0 f   JavaExceptions.obj
+ 0001:000040f8       checkForThrowable          00000001800050f8 f   JavaExceptions.obj
+ 0001:00004104       createAndThrowInternalError 0000000180005104 f   JavaExceptions.obj
+ 0001:00004138       createAndThrowThrowableFromJVMTIErrorCode 0000000180005138 f   JavaExceptions.obj
+ 0001:00004164       createInternalError        0000000180005164 f   JavaExceptions.obj
+ 0001:00004174       createThrowable            0000000180005174 f   JavaExceptions.obj
+ 0001:000042ec       createThrowableFromJVMTIErrorCode 00000001800052ec f   JavaExceptions.obj
+ 0001:000044a4       getMessageFromThrowable    00000001800054a4 f   JavaExceptions.obj
+ 0001:000045f0       initializeFallbackError    00000001800055f0 f   JavaExceptions.obj
+ 0001:00004674       isSafeForJNICalls          0000000180005674 f   JavaExceptions.obj
+ 0001:0000468c       isUnchecked                000000018000568c f   JavaExceptions.obj
+ 0001:00004738       logThrowable               0000000180005738 f   JavaExceptions.obj
+ 0001:00004760       mapAllCheckedToInternalErrorMapper 0000000180005760 f   JavaExceptions.obj
+ 0001:0000483c       mapThrownThrowableIfNecessary 000000018000583c f   JavaExceptions.obj
+ 0001:00004898       preserveThrowable          0000000180005898 f   JavaExceptions.obj
+ 0001:000048d0       restoreThrowable           00000001800058d0 f   JavaExceptions.obj
+ 0001:000048d8       throwThrowable             00000001800058d8 f   JavaExceptions.obj
+ 0001:00004ae4       validatePathChars          0000000180005ae4 f   PathCharsValidator.obj
+ 0001:00004be4       assertTLSValue             0000000180005be4 f   Reentrancy.obj
+ 0001:00004c50       confirmingTLSSet           0000000180005c50 f   Reentrancy.obj
+ 0001:00004ca8       releaseReentrancyToken     0000000180005ca8 f   Reentrancy.obj
+ 0001:00004d00       tryToAcquireReentrancyToken 0000000180005d00 f   Reentrancy.obj
+ 0001:00004dc4       abortJVM                   0000000180005dc4 f   Utilities.obj
+ 0001:00004dd0       allocate                   0000000180005dd0 f   Utilities.obj
+ 0001:00004e24       deallocate                 0000000180005e24 f   Utilities.obj
+ 0001:00004e60       isInstanceofClassName      0000000180005e60 f   Utilities.obj
+ 0001:00004f5c       JDK_Canonicalize           0000000180005f5c f   java:java.dll
+ 0001:00004f62       JLI_ManifestIterate        0000000180005f62 f   jli:jli.dll
+ 0001:00004f68       __GSHandlerCheck           0000000180005f68 f   MSVCRT:gshandler.obj
+ 0001:00004f88       __GSHandlerCheckCommon     0000000180005f88 f   MSVCRT:gshandler.obj
+ 0001:00005000       __security_check_cookie    0000000180006000 f   MSVCRT:amdsecgs.obj
+ 0001:00005340       _DllMainCRTStartup         0000000180006340 f   MSVCRT:dll_dllmain.obj
+ 0001:00005380       __raise_securityfailure    0000000180006380 f   MSVCRT:gs_report.obj
+ 0001:000053b4       __report_gsfailure         00000001800063b4 f   MSVCRT:gs_report.obj
+ 0001:000054fc       __security_init_cookie     00000001800064fc f   MSVCRT:gs_support.obj
+ 0001:000055a8       DllMain                    00000001800065a8 f   MSVCRT:dll_dllmain_stub.obj
+ 0001:000055cc       ?__scrt_initialize_type_info@@YAXXZ 00000001800065cc f   MSVCRT:tncleanup.obj
+ 0001:000055dc       ?__scrt_uninitialize_type_info@@YAXXZ 00000001800065dc f   MSVCRT:tncleanup.obj
+ 0001:000055e8       __local_stdio_scanf_options 00000001800065e8 f i MSVCRT:default_local_stdio_options.obj
+ 0001:000055f0       __scrt_initialize_default_local_stdio_options 00000001800065f0 f   MSVCRT:default_local_stdio_options.obj
+ 0001:0000560c       __scrt_acquire_startup_lock 000000018000660c f   MSVCRT:utility.obj
+ 0001:00005648       __scrt_dllmain_after_initialize_c 0000000180006648 f   MSVCRT:utility.obj
+ 0001:0000567c       __scrt_dllmain_before_initialize_c 000000018000667c f   MSVCRT:utility.obj
+ 0001:00005694       __scrt_dllmain_crt_thread_attach 0000000180006694 f   MSVCRT:utility.obj
+ 0001:000056bc       __scrt_dllmain_crt_thread_detach 00000001800066bc f   MSVCRT:utility.obj
+ 0001:000056d4       __scrt_dllmain_exception_filter 00000001800066d4 f   MSVCRT:utility.obj
+ 0001:00005734       __scrt_dllmain_uninitialize_c 0000000180006734 f   MSVCRT:utility.obj
+ 0001:00005764       __scrt_dllmain_uninitialize_critical 0000000180006764 f   MSVCRT:utility.obj
+ 0001:00005778       __scrt_initialize_crt      0000000180006778 f   MSVCRT:utility.obj
+ 0001:000057c4       __scrt_initialize_onexit_tables 00000001800067c4 f   MSVCRT:utility.obj
+ 0001:00005850       __scrt_is_nonwritable_in_current_image 0000000180006850 f   MSVCRT:utility.obj
+ 0001:000058e8       __scrt_release_startup_lock 00000001800068e8 f   MSVCRT:utility.obj
+ 0001:0000590c       __scrt_uninitialize_crt    000000018000690c f   MSVCRT:utility.obj
+ 0001:00005938       __scrt_get_dyn_tls_init_callback 0000000180006938 f   MSVCRT:dyn_tls_init.obj
+ 0001:00005940       __crt_debugger_hook        0000000180006940 f   MSVCRT:utility_desktop.obj
+ 0001:00005948       __scrt_fastfail            0000000180006948 f   MSVCRT:utility_desktop.obj
+ 0001:00005a94       _RTC_Initialize            0000000180006a94 f   MSVCRT:initsect.obj
+ 0001:00005ad0       _RTC_Terminate             0000000180006ad0 f   MSVCRT:initsect.obj
+ 0001:00005b0c       __isa_available_init       0000000180006b0c f   MSVCRT:cpu_disp.obj
+ 0001:00005cb8       _get_startup_argv_mode     0000000180006cb8 f   MSVCRT:argv_mode.obj
+ 0001:00005cc0       __scrt_is_ucrt_dll_in_use  0000000180006cc0 f   MSVCRT:ucrt_detection.obj
+ 0001:00005cd0       memcpy                     0000000180006cd0 f   vcruntime:VCRUNTIME140.dll
+ 0001:00005cd6       strchr                     0000000180006cd6 f   vcruntime:VCRUNTIME140.dll
+ 0001:00005cdc       memset                     0000000180006cdc f   vcruntime:VCRUNTIME140.dll
+ 0001:00005ce2       strrchr                    0000000180006ce2 f   vcruntime:VCRUNTIME140.dll
+ 0001:00005ce8       __C_specific_handler       0000000180006ce8 f   vcruntime:VCRUNTIME140.dll
+ 0001:00005cee       __std_type_info_destroy_list 0000000180006cee f   vcruntime:VCRUNTIME140.dll
+ 0001:00005cf4       strlen                     0000000180006cf4 f   ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0001:00005cfa       strcpy                     0000000180006cfa f   ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0001:00005d00       _initterm                  0000000180006d00 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:00005d06       _initterm_e                0000000180006d06 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:00005d0c       _seh_filter_dll            0000000180006d0c f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:00005d12       _configure_narrow_argv     0000000180006d12 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:00005d18       _initialize_narrow_environment 0000000180006d18 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:00005d1e       _initialize_onexit_table   0000000180006d1e f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:00005d24       _execute_onexit_table      0000000180006d24 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:00005d2a       _cexit                     0000000180006d2a f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:00005d30       __acrt_initialize          0000000180006d30 f   MSVCRT:ucrt_stubs.obj
+ 0001:00005d30       __acrt_thread_attach       0000000180006d30 f   MSVCRT:ucrt_stubs.obj
+ 0001:00005d30       __acrt_thread_detach       0000000180006d30 f   MSVCRT:ucrt_stubs.obj
+ 0001:00005d30       __acrt_uninitialize        0000000180006d30 f   MSVCRT:ucrt_stubs.obj
+ 0001:00005d30       __acrt_uninitialize_critical 0000000180006d30 f   MSVCRT:ucrt_stubs.obj
+ 0001:00005d30       __scrt_stub_for_acrt_initialize 0000000180006d30 f   MSVCRT:ucrt_stubs.obj
+ 0001:00005d30       __scrt_stub_for_acrt_thread_attach 0000000180006d30 f   MSVCRT:ucrt_stubs.obj
+ 0001:00005d30       __scrt_stub_for_acrt_thread_detach 0000000180006d30 f   MSVCRT:ucrt_stubs.obj
+ 0001:00005d30       __scrt_stub_for_acrt_uninitialize 0000000180006d30 f   MSVCRT:ucrt_stubs.obj
+ 0001:00005d30       __scrt_stub_for_acrt_uninitialize_critical 0000000180006d30 f   MSVCRT:ucrt_stubs.obj
+ 0001:00005d30       __vcrt_initialize          0000000180006d30 f   MSVCRT:ucrt_stubs.obj
+ 0001:00005d30       __vcrt_thread_attach       0000000180006d30 f   MSVCRT:ucrt_stubs.obj
+ 0001:00005d30       __vcrt_thread_detach       0000000180006d30 f   MSVCRT:ucrt_stubs.obj
+ 0001:00005d30       __vcrt_uninitialize        0000000180006d30 f   MSVCRT:ucrt_stubs.obj
+ 0001:00005d30       __vcrt_uninitialize_critical 0000000180006d30 f   MSVCRT:ucrt_stubs.obj
+ 0001:00005d34       __scrt_stub_for_is_c_termination_complete 0000000180006d34 f   MSVCRT:ucrt_stubs.obj
+ 0001:00005d34       _is_c_termination_complete 0000000180006d34 f   MSVCRT:ucrt_stubs.obj
+ 0001:00005d50       _guard_dispatch_icall_nop  0000000180006d50 f   MSVCRT:guard_dispatch.obj
+ 0001:00005d70       _guard_xfg_dispatch_icall_nop 0000000180006d70 f   MSVCRT:guard_xfg_dispatch.obj
+ 0002:00000000       __imp_SetUnhandledExceptionFilter 0000000180007000     kernel32:KERNEL32.dll
+ 0002:00000008       __imp_IsDebuggerPresent    0000000180007008     kernel32:KERNEL32.dll
+ 0002:00000010       __imp_InitializeSListHead  0000000180007010     kernel32:KERNEL32.dll
+ 0002:00000018       __imp_MultiByteToWideChar  0000000180007018     kernel32:KERNEL32.dll
+ 0002:00000020       __imp_WideCharToMultiByte  0000000180007020     kernel32:KERNEL32.dll
+ 0002:00000028       __imp_GetACP               0000000180007028     kernel32:KERNEL32.dll
+ 0002:00000030       __imp_GetLocaleInfoA       0000000180007030     kernel32:KERNEL32.dll
+ 0002:00000038       __imp_GetUserDefaultLCID   0000000180007038     kernel32:KERNEL32.dll
+ 0002:00000040       __imp_RtlCaptureContext    0000000180007040     kernel32:KERNEL32.dll
+ 0002:00000048       __imp_RtlLookupFunctionEntry 0000000180007048     kernel32:KERNEL32.dll
+ 0002:00000050       __imp_RtlVirtualUnwind     0000000180007050     kernel32:KERNEL32.dll
+ 0002:00000058       __imp_UnhandledExceptionFilter 0000000180007058     kernel32:KERNEL32.dll
+ 0002:00000060       __imp_GetCurrentProcess    0000000180007060     kernel32:KERNEL32.dll
+ 0002:00000068       __imp_TerminateProcess     0000000180007068     kernel32:KERNEL32.dll
+ 0002:00000070       __imp_IsProcessorFeaturePresent 0000000180007070     kernel32:KERNEL32.dll
+ 0002:00000078       __imp_QueryPerformanceCounter 0000000180007078     kernel32:KERNEL32.dll
+ 0002:00000080       __imp_GetCurrentProcessId  0000000180007080     kernel32:KERNEL32.dll
+ 0002:00000088       __imp_GetCurrentThreadId   0000000180007088     kernel32:KERNEL32.dll
+ 0002:00000090       __imp_GetSystemTimeAsFileTime 0000000180007090     kernel32:KERNEL32.dll
+ 0002:00000098       __imp_DisableThreadLibraryCalls 0000000180007098     kernel32:KERNEL32.dll
+ 0002:000000a0       \177KERNEL32_NULL_THUNK_DATA 00000001800070a0     kernel32:KERNEL32.dll
+ 0002:000000a8       __imp___C_specific_handler 00000001800070a8     vcruntime:VCRUNTIME140.dll
+ 0002:000000b0       __imp___std_type_info_destroy_list 00000001800070b0     vcruntime:VCRUNTIME140.dll
+ 0002:000000b8       __imp_memcpy               00000001800070b8     vcruntime:VCRUNTIME140.dll
+ 0002:000000c0       __imp_strchr               00000001800070c0     vcruntime:VCRUNTIME140.dll
+ 0002:000000c8       __imp_memset               00000001800070c8     vcruntime:VCRUNTIME140.dll
+ 0002:000000d0       __imp_strrchr              00000001800070d0     vcruntime:VCRUNTIME140.dll
+ 0002:000000d8       \177VCRUNTIME140_NULL_THUNK_DATA 00000001800070d8     vcruntime:VCRUNTIME140.dll
+ 0002:000000e0       __imp_atoi                 00000001800070e0     ucrt:api-ms-win-crt-convert-l1-1-0.dll
+ 0002:000000e8       \177api-ms-win-crt-convert-l1-1-0_NULL_THUNK_DATA 00000001800070e8     ucrt:api-ms-win-crt-convert-l1-1-0.dll
+ 0002:000000f0       __imp_realloc              00000001800070f0     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:000000f8       __imp_calloc               00000001800070f8     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:00000100       __imp_free                 0000000180007100     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:00000108       __imp_malloc               0000000180007108     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:00000110       \177api-ms-win-crt-heap-l1-1-0_NULL_THUNK_DATA 0000000180007110     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:00000118       __imp__execute_onexit_table 0000000180007118     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000120       __imp__initialize_narrow_environment 0000000180007120     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000128       __imp__cexit               0000000180007128     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000130       __imp__initterm            0000000180007130     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000138       __imp__initterm_e          0000000180007138     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000140       __imp__seh_filter_dll      0000000180007140     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000148       __imp__configure_narrow_argv 0000000180007148     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000150       __imp__initialize_onexit_table 0000000180007150     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000158       \177api-ms-win-crt-runtime-l1-1-0_NULL_THUNK_DATA 0000000180007158     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000160       __imp___acrt_iob_func      0000000180007160     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:00000168       __imp___stdio_common_vfprintf 0000000180007168     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:00000170       \177api-ms-win-crt-stdio-l1-1-0_NULL_THUNK_DATA 0000000180007170     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:00000178       __imp_strlen               0000000180007178     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:00000180       __imp_strcpy               0000000180007180     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:00000188       __imp_strncpy              0000000180007188     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:00000190       __imp__strdup              0000000180007190     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:00000190       __imp_strdup               0000000180007190     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:00000198       __imp__stricmp             0000000180007198     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:00000198       __imp_stricmp              0000000180007198     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:000001a0       \177api-ms-win-crt-string-l1-1-0_NULL_THUNK_DATA 00000001800071a0     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:000001a8       __imp_JDK_Canonicalize     00000001800071a8     java:java.dll
+ 0002:000001b0       \177java_NULL_THUNK_DATA   00000001800071b0     java:java.dll
+ 0002:000001b8       __imp_JLI_ManifestIterate  00000001800071b8     jli:jli.dll
+ 0002:000001c0       \177jli_NULL_THUNK_DATA    00000001800071c0     jli:jli.dll
+ 0002:000001c8       __guard_check_icall_fptr   00000001800071c8     MSVCRT:guard_support.obj
+ 0002:000001d0       __guard_xfg_check_icall_fptr 00000001800071d0     MSVCRT:guard_support.obj
+ 0002:000001d8       __guard_dispatch_icall_fptr 00000001800071d8     MSVCRT:guard_support.obj
+ 0002:000001e0       __guard_xfg_dispatch_icall_fptr 00000001800071e0     MSVCRT:guard_support.obj
+ 0002:000001e8       __guard_xfg_table_dispatch_icall_fptr 00000001800071e8     MSVCRT:guard_support.obj
+ 0002:000001f0       __castguard_check_failure_os_handled_fptr 00000001800071f0     MSVCRT:guard_support.obj
+ 0002:000001f8       __guard_memcpy_fptr        00000001800071f8     vcruntime:softmemtag.obj
+ 0002:00000200       __xc_a                     0000000180007200     MSVCRT:initializers.obj
+ 0002:00000208       __xc_z                     0000000180007208     MSVCRT:initializers.obj
+ 0002:00000210       __xi_a                     0000000180007210     MSVCRT:initializers.obj
+ 0002:00000218       __xi_z                     0000000180007218     MSVCRT:initializers.obj
+ 0002:00000220       __xp_a                     0000000180007220     MSVCRT:initializers.obj
+ 0002:00000228       __xp_z                     0000000180007228     MSVCRT:initializers.obj
+ 0002:00000230       __xt_a                     0000000180007230     MSVCRT:initializers.obj
+ 0002:00000238       __xt_z                     0000000180007238     MSVCRT:initializers.obj
+ 0002:00000240       ??_C@_0CK@PECNJIMP@OOM?5error?5in?5native?5tmp?5buffer?5@ 0000000180007240     FileSystemSupport_md.obj
+ 0002:0000026c       ??_C@_04LOAJBDKD@true@     000000018000726c     InvocationAdapter.obj
+ 0002:00000278       ??_C@_0BF@MPBBPFEA@Can?9Redefine?9Classes@ 0000000180007278     InvocationAdapter.obj
+ 0002:00000290       ??_C@_0BI@DOGNCBOD@Can?9Retransform?9Classes@ 0000000180007290     InvocationAdapter.obj
+ 0002:000002a8       ??_C@_0BN@GGMNHHCI@Can?9Set?9Native?9Method?9Prefix@ 00000001800072a8     InvocationAdapter.obj
+ 0002:000002c8       ??_C@_0CD@ONCIGEJ@Can?9Maintain?9Original?9Method?9Or@ 00000001800072c8     InvocationAdapter.obj
+ 0002:000002f0       ??_C@_0CI@HNHEPCMG@?9javaagent?3?5memory?5allocation?5f@ 00000001800072f0     InvocationAdapter.obj
+ 0002:00000318       ??_C@_0DF@GEAEBGFM@Error?5opening?5zip?5file?5or?5JAR?5m@ 0000000180007318     InvocationAdapter.obj
+ 0002:00000350       ??_C@_0O@FJIJHIPN@Premain?9Class@ 0000000180007350     InvocationAdapter.obj
+ 0002:00000360       ??_C@_0DH@NNDEJOON@Failed?5to?5find?5Premain?9Class?5ma@ 0000000180007360     InvocationAdapter.obj
+ 0002:00000398       ??_C@_0CM@BAFHELIF@?9javaagent?3?5Premain?9Class?5value@ 0000000180007398     InvocationAdapter.obj
+ 0002:000003c8       ??_C@_0CG@MGGAPOHH@?9javaagent?3?5memory?5allocation?5f@ 00000001800073c8     InvocationAdapter.obj
+ 0002:000003f0       ??_C@_0BA@EEOHCMMC@Boot?9Class?9Path@ 00000001800073f0     InvocationAdapter.obj
+ 0002:00000400       ??_C@_0DO@FCLCEKPM@java?4lang?4instrument?1?9javaagent@ 0000000180007400     InvocationAdapter.obj
+ 0002:00000440       ??_C@_0EJ@MNINEPDM@java?4lang?4instrument?1?9javaagent@ 0000000180007440     InvocationAdapter.obj
+ 0002:00000490       ??_C@_0DG@GEFLELM@java?4lang?4instrument?1?9javaagent@ 0000000180007490     InvocationAdapter.obj
+ 0002:000004c8       ??_C@_0CI@DPANPEKD@?9javaagent?3?5agent?5class?5not?5spe@ 00000001800074c8     InvocationAdapter.obj
+ 0002:000004f0       ??_C@_0DA@KPCNALNC@java?4lang?4instrument?1?9javaagent@ 00000001800074f0     InvocationAdapter.obj
+ 0002:00000520       ??_C@_0EF@HEMJBLDG@s?2src?2java?4instrument?2share?2nat@ 0000000180007520     InvocationAdapter.obj
+ 0002:00000568       ??_C@_0P@CKGKOICP@result?$DN?$DNJNI_OK@ 0000000180007568     InvocationAdapter.obj
+ 0002:00000578       ??_C@_0DE@KGGELLFG@Error?5opening?5zip?5file?5or?5JAR?5m@ 0000000180007578     InvocationAdapter.obj
+ 0002:000005b0       ??_C@_0M@HHCNJNFE@Agent?9Class@ 00000001800075b0     InvocationAdapter.obj
+ 0002:000005c0       ??_C@_0DH@DADPHJGN@Failed?5to?5find?5Agent?9Class?5mani@ 00000001800075c0     InvocationAdapter.obj
+ 0002:00000600       ??_C@_0GG@HGIJBLPF@Unable?5to?5add?5?$CFs?5to?5system?5clas@ 0000000180007600     InvocationAdapter.obj
+ 0002:00000668       ??_C@_0BO@PHLNGFOC@Agent?9Class?5value?5is?5too?5big?6@ 0000000180007668     InvocationAdapter.obj
+ 0002:00000688       ??_C@_0CB@BKJLFFB@createInstrumentationImpl?5faile@ 0000000180007688     InvocationAdapter.obj
+ 0002:000006b0       ??_C@_07IPNMCAN@success@   00000001800076b0     InvocationAdapter.obj
+ 0002:000006b8       ??_C@_0CB@MDKECFOK@setLivePhaseEventHandlers?5faile@ 00000001800076b8     InvocationAdapter.obj
+ 0002:000006e0       ??_C@_0BG@PBIGODFM@startJavaAgent?5failed@ 00000001800076e0     InvocationAdapter.obj
+ 0002:000006f8       ??_C@_0BI@FNNMMHD@Agent?5failed?5to?5start?$CB?6@ 00000001800076f8     InvocationAdapter.obj
+ 0002:00000710       ??_C@_0BF@JIBAFKML@Launcher?9Agent?9Class@ 0000000180007710     InvocationAdapter.obj
+ 0002:00000728       ??_C@_0BL@ENCPOIKC@java?1lang?1OutOfMemoryError@ 0000000180007728     InvocationAdapter.obj
+ 0002:00000743       ??_C@_00CNPNBAHC@@         0000000180007743     InvocationAdapter.obj
+ 0002:00000750       ??_C@_0EC@FMFJIMAJ@processing?5of?5?9javaagent?5failed@ 0000000180007750     InvocationAdapter.obj
+ 0002:000007a0       ??_C@_0JF@EOMLGCNE@Unable?5to?5add?5?$CFs?5to?5system?5clas@ 00000001800077a0     InvocationAdapter.obj
+ 0002:00000840       ??_C@_0EH@PGNCMPLF@processing?5of?5?9javaagent?5failed@ 0000000180007840     InvocationAdapter.obj
+ 0002:00000888       ??_C@_0DJ@BIOAMFJP@processing?5of?5?9javaagent?5failed@ 0000000180007888     InvocationAdapter.obj
+ 0002:000008c4       ??_C@_01GBGANLPD@0@        00000001800078c4     InvocationAdapter.obj
+ 0002:000008d0       ??_C@_0FE@GJAPONAI@System?5class?5loader?5does?5not?5de@ 00000001800078d0     InvocationAdapter.obj
+ 0002:00000930       ??_C@_0EA@GNNEHPOG@Unexpected?5error?5?$CI?$CFd?$CJ?5returned?5@ 0000000180007930     InvocationAdapter.obj
+ 0002:00000970       ??_C@_0BE@JIIENKGJ@path?5?$CB?$DN?5?$CIchar?$CK?$CJNULL@ 0000000180007970     InvocationAdapter.obj
+ 0002:00000988       ??_C@_0DJ@KAMKBHCJ@WARNING?3?5illegal?5character?5in?5B@ 0000000180007988     InvocationAdapter.obj
+ 0002:000009c8       ??_C@_0BL@EGNHKKEM@?$CIvoid?$CK?$CJpath?5?$CB?$DN?5?$CIvoid?$CK?$CJNULL@ 00000001800079c8     InvocationAdapter.obj
+ 0002:000009e8       ??_C@_0CE@BMNGMKPL@WARNING?3?5unable?5to?5canonicalize@ 00000001800079e8     InvocationAdapter.obj
+ 0002:00000a10       ??_C@_0BG@LFGEPDCD@parent?5?$CB?$DN?5?$CIchar?$CK?$CJNULL@ 0000000180007a10     InvocationAdapter.obj
+ 0002:00000a28       ??_C@_0DJ@BINIAAK@WARNING?3?5?$CFs?5not?5added?5to?5bootst@ 0000000180007a28     InvocationAdapter.obj
+ 0002:00000a68       ??_C@_0CC@HMBHOALF@Illegal?5argument?5or?5not?5JAR?5fil@ 0000000180007a68     InvocationAdapter.obj
+ 0002:00000a90       ??_C@_0BG@IPMFCDFJ@Unexpected?5error?3?5?$CFd?6@ 0000000180007a90     InvocationAdapter.obj
+ 0002:00000aa8       ??_C@_0DO@NEGKBKCG@s?2src?2java?4instrument?2share?2nat@ 0000000180007aa8     JPLISAgent.obj
+ 0002:00000ae8       ??_C@_0BP@JFPONFCF@jvmtierror?5?$DN?$DN?5JVMTI_ERROR_NONE@ 0000000180007ae8     JPLISAgent.obj
+ 0002:00000b08       ??_C@_0BE@JEGDIMFH@environment?5?$CB?$DN?5NULL@ 0000000180007b08     JPLISAgent.obj
+ 0002:00000b20       ??_C@_0CD@EAGMGAOH@environment?9?$DOmJVMTIEnv?5?$DN?$DN?5jvmti@ 0000000180007b20     JPLISAgent.obj
+ 0002:00000b48       ??_C@_0BF@ENNAMHOI@fallback?5init?5failed@ 0000000180007b48     JPLISAgent.obj
+ 0002:00000b60       ??_C@_06KJFADLGN@result@   0000000180007b60     JPLISAgent.obj
+ 0002:00000b68       ??_C@_0CJ@MKNLGBML@instrumentation?5instance?5creati@ 0000000180007b68     JPLISAgent.obj
+ 0002:00000b98       ??_C@_0CJ@BCMDJAKB@setting?5of?5live?5phase?5VM?5handle@ 0000000180007b98     JPLISAgent.obj
+ 0002:00000bc8       ??_C@_0BP@DKNGPINN@agent?5load?1premain?5call?5failed@ 0000000180007bc8     JPLISAgent.obj
+ 0002:00000be8       ??_C@_0CE@GJDJNDGE@commandStringIntoJavaStrings?5fa@ 0000000180007be8     JPLISAgent.obj
+ 0002:00000c10       ??_C@_0CB@MHJJDMBL@invokeJavaAgentMainMethod?5faile@ 0000000180007c10     JPLISAgent.obj
+ 0002:00000c38       ??_C@_0CD@FJABNFOF@sun?1instrument?1InstrumentationI@ 0000000180007c38     JPLISAgent.obj
+ 0002:00000c60       ??_C@_0CJ@HOIGMIGF@find?5class?5on?5InstrumentationIm@ 0000000180007c60     JPLISAgent.obj
+ 0002:00000c90       ??_C@_0BC@NFAEECCL@?$CBerrorOutstanding@ 0000000180007c90     JPLISAgent.obj
+ 0002:00000ca4       ??_C@_06DNGMMBGB@?$CIJZZ?$CJV@ 0000000180007ca4     JPLISAgent.obj
+ 0002:00000cac       ??_C@_06FALKBLGB@?$DMinit?$DO@ 0000000180007cac     JPLISAgent.obj
+ 0002:00000cb8       ??_C@_0CP@DNJEEBBF@find?5constructor?5on?5Instrumenta@ 0000000180007cb8     JPLISAgent.obj
+ 0002:00000ce8       ??_C@_0CP@HELLCCDH@call?5constructor?5on?5Instrumenta@ 0000000180007ce8     JPLISAgent.obj
+ 0002:00000d18       ??_C@_0BN@KICHEFJM@copy?5local?5ref?5to?5global?5ref@ 0000000180007d18     JPLISAgent.obj
+ 0002:00000d38       ??_C@_0CI@HEGLGDKJ@?$CILjava?1lang?1String?$DLLjava?1lang?1S@ 0000000180007d38     JPLISAgent.obj
+ 0002:00000d60       ??_C@_0BI@MHLLCGNO@loadClassAndCallPremain@ 0000000180007d60     JPLISAgent.obj
+ 0002:00000d78       ??_C@_0CE@KECKFJKE@can?8t?5find?5premain?5invoker?5meth@ 0000000180007d78     JPLISAgent.obj
+ 0002:00000da0       ??_C@_0BK@JAOFMOJK@loadClassAndCallAgentmain@ 0000000180007da0     JPLISAgent.obj
+ 0002:00000dc0       ??_C@_0CG@DOGNAPEF@can?8t?5find?5agentmain?5invoker?5me@ 0000000180007dc0     JPLISAgent.obj
+ 0002:00000df0       ??_C@_0HE@BEDHLJCA@?$CILjava?1lang?1Module?$DLLjava?1lang?1C@ 0000000180007df0     JPLISAgent.obj
+ 0002:00000e68       ??_C@_09IFONHNKG@transform@ 0000000180007e68     JPLISAgent.obj
+ 0002:00000e78       ??_C@_0BO@LKBEMJID@can?8t?5find?5transform?5methodID@ 0000000180007e78     JPLISAgent.obj
+ 0002:00000e98       ??_C@_0CE@NNNMFAHP@can?8t?5create?5class?5name?5java?5st@ 0000000180007e98     JPLISAgent.obj
+ 0002:00000ec0       ??_C@_0CB@GCBHBCEC@can?8t?5create?5options?5java?5strin@ 0000000180007ec0     JPLISAgent.obj
+ 0002:00000ee8       ??_C@_0BK@OLJIPBJG@mainCallingMethod?5?$CB?$DN?5NULL@ 0000000180007ee8     JPLISAgent.obj
+ 0002:00000f10       ??_C@_0ED@CEAHFGIB@Outstanding?5error?5when?5calling?5@ 0000000180007f10     JPLISAgent.obj
+ 0002:00000f60       ??_C@_0EK@NBNNLAGF@jvmtierror?5?$DN?$DN?5JVMTI_ERROR_NONE?5@ 0000000180007f60     JPLISAgent.obj
+ 0002:00000fb0       ??_C@_0CC@NONNBMCM@error?5in?5the?5JVMTI?5GetNamedModu@ 0000000180007fb0     JPLISAgent.obj
+ 0002:00000fd8       ??_C@_0BI@GCGOKABC@err?5?$DN?$DN?5JVMTI_ERROR_NONE@ 0000000180007fd8     JPLISAgent.obj
+ 0002:00000ff0       ??_C@_0BJ@OFPEOMG@can?8t?5create?5name?5string@ 0000000180007ff0     JPLISAgent.obj
+ 0002:00001010       ??_C@_0BI@KDNOCEBM@can?8t?5create?5byte?5array@ 0000000180008010     JPLISAgent.obj
+ 0002:00001028       ??_C@_0BM@NODFBCMB@can?8t?5set?5byte?5array?5region@ 0000000180008028     JPLISAgent.obj
+ 0002:00001048       ??_C@_0CE@NCFBINFF@agent?9?$DOmInstrumentationImpl?5?$CB?$DN?5@ 0000000180008048     JPLISAgent.obj
+ 0002:00001070       ??_C@_0BK@GEFGBHIE@agent?9?$DOmTransform?5?$CB?$DN?5NULL@ 0000000180008070     JPLISAgent.obj
+ 0002:00001090       ??_C@_0BN@JDJGIEH@transform?5method?5call?5failed@ 0000000180008090     JPLISAgent.obj
+ 0002:000010b0       ??_C@_0BH@DDPAAIBF@can?8t?5get?5array?5length@ 00000001800080b0     JPLISAgent.obj
+ 0002:000010c8       ??_C@_0BN@KNPJDEBO@can?8t?5allocate?5result?5buffer@ 00000001800080c8     JPLISAgent.obj
+ 0002:000010e8       ??_C@_0BM@CLGDMLIA@can?8t?5get?5byte?5array?5region@ 00000001800080e8     JPLISAgent.obj
+ 0002:00001108       ??_C@_0BK@JCFBFKNG@isSafeForJNICalls?$CIjnienv?$CJ@ 0000000180008108     JPLISAgent.obj
+ 0002:00001128       ??_C@_0CF@PBJJFPHF@?$CBisUnchecked?$CIjnienv?0?5throwableT@ 0000000180008128     JPLISAgent.obj
+ 0002:00001150       ??_C@_0CB@KCPANAMN@java?1lang?1ClassNotFoundExceptio@ 0000000180008150     JPLISAgent.obj
+ 0002:00001178       ??_C@_0DA@MJOAEAPC@java?1lang?1instrument?1Unmodifiab@ 0000000180008178     JPLISAgent.obj
+ 0002:000011a8       ??_C@_0BA@JJLOPNCP@java?1lang?1Class@ 00000001800081a8     JPLISAgent.obj
+ 0002:000011b8       ??_C@_0BO@GBLMHFAI@FindClass?5returned?5null?5class@ 00000001800081b8     JPLISAgent.obj
+ 0002:000011d8       ??_C@_0BI@JLMJJPLE@classArrayClass?5?$CB?$DN?5NULL@ 00000001800081d8     JPLISAgent.obj
+ 0002:000011f0       ??_C@_0CD@NMCFBNHK@NewObjectArray?5returned?5null?5ar@ 00000001800081f0     JPLISAgent.obj
+ 0002:00001218       ??_C@_0BD@BNJLEHDL@localArray?5?$CB?$DN?5NULL@ 0000000180008218     JPLISAgent.obj
+ 0002:00001230       ??_C@_0CI@MJAJKCDF@jvmtierror?5?$DN?$DN?5JVMTI_ERROR_NOT_A@ 0000000180008230     JPLISAgent.obj
+ 0002:00001258       ??_C@_0BB@DBNGJIMM@jvmtienv?5?$CB?$DN?5NULL@ 0000000180008258     JPLISAgent.obj
+ 0002:00001270       ??_C@_0BJ@EJCHPAPK@retransformerEnv?5?$CB?$DN?5NULL@ 0000000180008270     JPLISAgent.obj
+ 0002:00001290       ??_C@_0BA@DKKKAEPC@classes?5?$CB?$DN?5NULL@ 0000000180008290     JPLISAgent.obj
+ 0002:000012a0       ??_C@_0P@IBHCMEIB@?$CBerrorOccurred@ 00000001800082a0     JPLISAgent.obj
+ 0002:000012b0       ??_C@_0BA@DHKCDHMI@numClasses?5?$CB?$DN?50@ 00000001800082b0     JPLISAgent.obj
+ 0002:000012c0       ??_C@_0BK@HBLAKIEB@classArray?$FLindex?$FN?5?$CB?$DN?5NULL@ 00000001800082c0     JPLISAgent.obj
+ 0002:000012e0       ??_C@_0BJ@NGKAGHPG@classDefinitions?5?$CB?$DN?5NULL@ 00000001800082e0     JPLISAgent.obj
+ 0002:00001300       ??_C@_0M@KGLONNBG@numDefs?5?$DO?50@ 0000000180008300     JPLISAgent.obj
+ 0002:00001310       ??_C@_0CF@BGAIILOJ@java?1lang?1instrument?1ClassDefin@ 0000000180008310     JPLISAgent.obj
+ 0002:00001338       ??_C@_0BE@IIFEGCLG@?$CI?$CJLjava?1lang?1Class?$DL@ 0000000180008338     JPLISAgent.obj
+ 0002:00001350       ??_C@_0BD@FFKMDMBN@getDefinitionClass@ 0000000180008350     JPLISAgent.obj
+ 0002:00001364       ??_C@_04LHPAGAEF@?$CI?$CJ?$FLB@ 0000000180008364     JPLISAgent.obj
+ 0002:00001370       ??_C@_0BH@FOGLHNOO@getDefinitionClassFile@ 0000000180008370     JPLISAgent.obj
+ 0002:00001388       ??_C@_0BE@NLJNCPBN@prefixArray?5?$CB?$DN?5NULL@ 0000000180008388     JPLISAgent.obj
+ 0002:000013a0       ??_C@_0EE@FPMMKFJK@?$CK?$CK?$CK?5java?4lang?4instrument?5ASSERT@ 00000001800083a0     JPLISAssert.obj
+ 0002:000013f0       ??_C@_0FE@HCMNEDKA@?$CK?$CK?$CK?5java?4lang?4instrument?5ASSERT@ 00000001800083f0     JPLISAssert.obj
+ 0002:00001450       ??_C@_0EC@BMPNKMFA@s?2src?2java?4instrument?2share?2nat@ 0000000180008450     JavaExceptions.obj
+ 0002:00001498       ??_C@_0BH@EKGMOCH@throwableToMap?5?$CB?$DN?5NULL@ 0000000180008498     JavaExceptions.obj
+ 0002:000014b0       ??_C@_0BC@HKCJMFCP@className?5?$CB?$DN?5NULL@ 00000001800084b0     JavaExceptions.obj
+ 0002:000014c8       ??_C@_0BG@IKDDPPGD@?$CILjava?1lang?1String?$DL?$CJV@ 00000001800084c8     JavaExceptions.obj
+ 0002:000014e0       ??_C@_0BI@NBLNIHIB@java?1lang?1InternalError@ 00000001800084e0     JavaExceptions.obj
+ 0002:000014f8       ??_C@_0BP@GJLHLAKJ@java?1lang?1NullPointerException@ 00000001800084f8     JavaExceptions.obj
+ 0002:00001518       ??_C@_0CD@MOHADDFA@java?1lang?1IllegalArgumentExcept@ 0000000180008518     JavaExceptions.obj
+ 0002:00001540       ??_C@_0CA@OCDKFHGJ@java?1lang?1ClassCircularityError@ 0000000180008540     JavaExceptions.obj
+ 0002:00001560       ??_C@_0BG@FNCILCAN@java?1lang?1VerifyError@ 0000000180008560     JavaExceptions.obj
+ 0002:00001578       ??_C@_0CI@LDDEGNGM@java?1lang?1UnsupportedOperationE@ 0000000180008578     JavaExceptions.obj
+ 0002:000015a0       ??_C@_0DF@IFGMNJBO@class?5redefinition?5failed?3?5atte@ 00000001800085a0     JavaExceptions.obj
+ 0002:000015e0       ??_C@_0EO@LOHFEPOO@class?5redefinition?5failed?3?5atte@ 00000001800085e0     JavaExceptions.obj
+ 0002:00001630       ??_C@_0EI@PJGIIEAK@class?5redefinition?5failed?3?5atte@ 0000000180008630     JavaExceptions.obj
+ 0002:00001678       ??_C@_0DI@KJLEIONK@class?5redefinition?5failed?3?5atte@ 0000000180008678     JavaExceptions.obj
+ 0002:000016b0       ??_C@_0ED@PPHPPFFE@class?5redefinition?5failed?3?5atte@ 00000001800086b0     JavaExceptions.obj
+ 0002:00001700       ??_C@_0HJ@FGKDIDEP@class?5redefinition?5failed?3?5atte@ 0000000180008700     JavaExceptions.obj
+ 0002:00001780       ??_C@_0EA@INKOHMMN@class?5redefinition?5failed?3?5atte@ 0000000180008780     JavaExceptions.obj
+ 0002:000017c0       ??_C@_0CH@DNCLOIOF@java?1lang?1UnsupportedClassVersi@ 00000001800087c0     JavaExceptions.obj
+ 0002:000017e8       ??_C@_0BP@NAHGIHIH@java?1lang?1NoClassDefFoundError@ 00000001800087e8     JavaExceptions.obj
+ 0002:00001808       ??_C@_0BI@MAPDCENK@class?5names?5don?8t?5match@ 0000000180008808     JavaExceptions.obj
+ 0002:00001820       ??_C@_0BL@EEAIAIEG@java?1lang?1ClassFormatError@ 0000000180008820     JavaExceptions.obj
+ 0002:00001840       ??_C@_0CJ@DNCKJBBE@class?5redefinition?5failed?3?5inva@ 0000000180008840     JavaExceptions.obj
+ 0002:00001870       ??_C@_0BG@JKFIFBMN@unsupported?5operation@ 0000000180008870     JavaExceptions.obj
+ 0002:00001888       ??_C@_0CD@LAOKENHO@can?8t?5create?5exception?5java?5str@ 0000000180008888     JavaExceptions.obj
+ 0002:000018b0       ??_C@_0BF@FOHFOJOB@?$CI?$CJLjava?1lang?1String?$DL@ 00000001800088b0     JavaExceptions.obj
+ 0002:000018c8       ??_C@_08JCDFGHAO@toString@ 00000001800088c8     JavaExceptions.obj
+ 0002:000018d8       ??_C@_0BA@NOLMKEPF@java?1lang?1Error@ 00000001800088d8     JavaExceptions.obj
+ 0002:000018e8       ??_C@_0BL@IONOAEOO@java?1lang?1RuntimeException@ 00000001800088e8     JavaExceptions.obj
+ 0002:00001908       ??_C@_0CC@GKBBLNKJ@throwThrowable?5failed?5to?5re?9thr@ 0000000180008908     JavaExceptions.obj
+ 0002:00001930       ??_C@_0BB@EJBOEPOM@result?5?$DN?$DN?5JNI_OK@ 0000000180008930     JavaExceptions.obj
+ 0002:00001948       ??_C@_09HLKPJHCC@?9_?4?$CB?$HO?$CK?8?$CI?$CJ@ 0000000180008948     PathCharsValidator.obj
+ 0002:00001958       ??_C@_07DDNJCNOL@?3?$EA?$CG?$DN?$CL$?0@ 0000000180008958     PathCharsValidator.obj
+ 0002:00001960       ??_C@_02DKJMBEPB@?$DL?1@   0000000180008960     PathCharsValidator.obj
+ 0002:00001968       ??_C@_0DO@IILOFBP@s?2src?2java?4instrument?2share?2nat@ 0000000180008968     Reentrancy.obj
+ 0002:000019a8       ??_C@_0BK@PPCACBKK@error?5?$DN?$DN?5JVMTI_ERROR_NONE@ 00000001800089a8     Reentrancy.obj
+ 0002:000019c8       ??_C@_0BB@LLFPNPAC@test?5?$DN?$DN?5expected@ 00000001800089c8     Reentrancy.obj
+ 0002:000019e0       ??_C@_0DN@HOJJMEHN@s?2src?2java?4instrument?2share?2nat@ 00000001800089e0     Utilities.obj
+ 0002:00001a20       ??_C@_0BI@NNKHJJFO@Can?8t?5deallocate?5memory@ 0000000180008a20     Utilities.obj
+ 0002:00001a38       _pDefaultRawDllMain        0000000180008a38     MSVCRT:dll_dllmain.obj
+ 0002:00001a38       _pRawDllMain               0000000180008a38     MSVCRT:dll_dllmain.obj
+ 0002:00001a50       __xmm@ffffffffffffffffffffffffffffffff 0000000180008a50     MSVCRT:utility.obj
+ 0002:00001a60       _load_config_used          0000000180008a60     MSVCRT:loadcfg.obj
+ 0002:00001c80       __volatile_metadata        0000000180008c80     <linker-defined>
+ 0002:00001fa8       __rtc_iaa                  0000000180008fa8     MSVCRT:initsect.obj
+ 0002:00001fb0       __rtc_izz                  0000000180008fb0     MSVCRT:initsect.obj
+ 0002:00001fb8       __rtc_taa                  0000000180008fb8     MSVCRT:initsect.obj
+ 0002:00001fc0       __rtc_tzz                  0000000180008fc0     MSVCRT:initsect.obj
+ 0002:0000287c       __IMPORT_DESCRIPTOR_java   000000018000987c     java:java.dll
+ 0002:00002890       __IMPORT_DESCRIPTOR_jli    0000000180009890     jli:jli.dll
+ 0002:000028a4       __IMPORT_DESCRIPTOR_KERNEL32 00000001800098a4     kernel32:KERNEL32.dll
+ 0002:000028b8       __IMPORT_DESCRIPTOR_VCRUNTIME140 00000001800098b8     vcruntime:VCRUNTIME140.dll
+ 0002:000028cc       __IMPORT_DESCRIPTOR_api-ms-win-crt-heap-l1-1-0 00000001800098cc     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:000028e0       __IMPORT_DESCRIPTOR_api-ms-win-crt-convert-l1-1-0 00000001800098e0     ucrt:api-ms-win-crt-convert-l1-1-0.dll
+ 0002:000028f4       __IMPORT_DESCRIPTOR_api-ms-win-crt-stdio-l1-1-0 00000001800098f4     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:00002908       __IMPORT_DESCRIPTOR_api-ms-win-crt-string-l1-1-0 0000000180009908     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:0000291c       __IMPORT_DESCRIPTOR_api-ms-win-crt-runtime-l1-1-0 000000018000991c     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00002930       __NULL_IMPORT_DESCRIPTOR   0000000180009930     java:java.dll
+ 0003:00000000       __security_cookie_complement 000000018000a000     MSVCRT:gs_cookie.obj
+ 0003:00000008       __security_cookie          000000018000a008     MSVCRT:gs_cookie.obj
+ 0003:00000010       __scrt_native_dllmain_reason 000000018000a010     MSVCRT:utility.obj
+ 0003:00000018       __isa_available            000000018000a018     MSVCRT:cpu_disp.obj
+ 0003:0000001c       __isa_enabled              000000018000a01c     MSVCRT:cpu_disp.obj
+ 0003:00000020       __memset_fast_string_threshold 000000018000a020     MSVCRT:cpu_disp.obj
+ 0003:00000028       __memset_nt_threshold      000000018000a028     MSVCRT:cpu_disp.obj
+ 0003:00000030       __scrt_ucrt_dll_is_in_use  000000018000a030     MSVCRT:ucrt_stubs.obj
+ 0003:000005e0       ?__type_info_root_node@@3U__type_info_node@@A 000000018000a5e0     MSVCRT:tncleanup.obj
+ 0003:000005f0       ?_OptionsStorage@?1??__local_stdio_scanf_options@@9@4_KA 000000018000a5f0     MSVCRT:default_local_stdio_options.obj
+ 0003:000005f8       __scrt_current_native_startup_state 000000018000a5f8     MSVCRT:utility.obj
+ 0003:00000600       __scrt_native_startup_lock 000000018000a600     MSVCRT:utility.obj
+ 0003:00000640       __scrt_debugger_hook_flag  000000018000a640     MSVCRT:utility_desktop.obj
+ 0003:00000644       __favor                    000000018000a644     MSVCRT:cpu_disp.obj
+ 0003:00000648       ?_OptionsStorage@?1??__local_stdio_printf_options@@9@9 000000018000a648     <common>
+ 0003:00000650       __dyn_tls_init_callback    000000018000a650     <common>
+
+ entry point at        0001:00005340
+
+ Static symbols
+
+ 0000:ffff2000       .debug$S                   0000000180000000     instrument.exp
+ 0000:ffff2000       .debug$S                   0000000180000000     vcruntime:VCRUNTIME140.dll
+ 0000:ffff2000       .debug$S                   0000000180000000     vcruntime:VCRUNTIME140.dll
+ 0000:ffff2000       .debug$S                   0000000180000000     vcruntime:VCRUNTIME140.dll
+ 0000:ffff2000       .debug$S                   0000000180000000     vcruntime:VCRUNTIME140.dll
+ 0000:ffff2000       .debug$S                   0000000180000000     vcruntime:VCRUNTIME140.dll
+ 0000:ffff2000       .debug$S                   0000000180000000     vcruntime:VCRUNTIME140.dll
+ 0000:ffff2000       .debug$S                   0000000180000000     vcruntime:VCRUNTIME140.dll
+ 0000:ffff2000       .debug$S                   0000000180000000     vcruntime:VCRUNTIME140.dll
+ 0000:ffff2000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-convert-l1-1-0.dll
+ 0000:ffff2000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0000:ffff2000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0000:ffff2000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0000:ffff2000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0000:ffff2000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:ffff2000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:ffff2000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:ffff2000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:ffff2000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:ffff2000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:ffff2000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:ffff2000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:ffff2000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:ffff2000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:ffff2000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:ffff2000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:ffff2000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0000:ffff2000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0000:ffff2000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0000:ffff2000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0000:ffff2000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0000:ffff2000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0000:ffff2000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0000:ffff2000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:ffff2000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:ffff2000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:ffff2000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:ffff2000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:ffff2000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:ffff2000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:ffff2000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:ffff2000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:ffff2000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:ffff2000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:ffff2000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:ffff2000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:ffff2000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:ffff2000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:ffff2000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:ffff2000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:ffff2000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:ffff2000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:ffff2000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:ffff2000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:ffff2000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:ffff2000       .debug$S                   0000000180000000     java:java.dll
+ 0000:ffff2000       .debug$S                   0000000180000000     jli:jli.dll
+ 0001:0000063c       normalizePath              000000018000163c f   FileSystemSupport_md.obj
+ 0001:00001050       appendBootClassPath        0000000180002050 f   InvocationAdapter.obj
+ 0001:00001514       appendClassPath            0000000180002514 f   InvocationAdapter.obj
+ 0001:000019bc       parseArgumentTail          00000001800029bc f   InvocationAdapter.obj
+ 0001:00002504       getModuleObject            0000000180003504 f   JPLISAgent.obj
+ 0001:00003ed8       doAttribute                0000000180004ed8 f   JarFacade.obj
+ 0001:00004914       highMask                   0000000180005914 f   PathCharsValidator.obj
+ 0001:00004954       highMaskRange              0000000180005954 f   PathCharsValidator.obj
+ 0001:000049b0       initialize                 00000001800059b0 f   PathCharsValidator.obj
+ 0001:00004aac       lowMask                    0000000180005aac f   PathCharsValidator.obj
+ 0001:00004ff0       $$000000                   0000000180005ff0     MSVCRT:amdsecgs.obj
+ 0001:00005020       ?dllmain_crt_dispatch@@YAHQEAUHINSTANCE__@@KQEAX@Z 0000000180006020 f   MSVCRT:dll_dllmain.obj
+ 0001:00005070       ?dllmain_crt_process_attach@@YAHQEAUHINSTANCE__@@QEAX@Z 0000000180006070 f   MSVCRT:dll_dllmain.obj
+ 0001:00005188       ?dllmain_crt_process_detach@@YAH_N@Z 0000000180006188 f   MSVCRT:dll_dllmain.obj
+ 0001:0000520c       ?dllmain_dispatch@@YAHQEAUHINSTANCE__@@KQEAX@Z 000000018000620c f   MSVCRT:dll_dllmain.obj
+ 0001:00005488       capture_previous_context   0000000180006488 f   MSVCRT:gs_report.obj
+ 0001:00005d40       $$000000                   0000000180006d40     MSVCRT:guard_dispatch.obj
+ 0001:00005d60       $$000000                   0000000180006d60     MSVCRT:guard_xfg_dispatch.obj
+ 0001:00005d76       ?fin$0@?0??dllmain_crt_process_attach@@YAHQEAUHINSTANCE__@@QEAX@Z@4HA 0000000180006d76 f   MSVCRT:dll_dllmain.obj
+ 0001:00005d8d       ?fin$0@?0??dllmain_crt_process_detach@@YAH_N@Z@4HA 0000000180006d8d f   MSVCRT:dll_dllmain.obj
+ 0001:00005da6       ?fin$1@?0??dllmain_crt_process_detach@@YAH_N@Z@4HA 0000000180006da6 f   MSVCRT:dll_dllmain.obj
+ 0001:00005dba       ?filt$0@?0??dllmain_dispatch@@YAHQEAUHINSTANCE__@@KQEAX@Z@4HA 0000000180006dba f   MSVCRT:dll_dllmain.obj
+ 0001:00005df0       __scrt_is_nonwritable_in_current_image$filt$0 0000000180006df0 f   MSVCRT:utility.obj
+ 0002:00001a40       GS_ExceptionPointers       0000000180008a40     MSVCRT:gs_report.obj
+ 0002:00001fc8       $unwind$modifiedUtf8LengthOfUtf8 0000000180008fc8     EncodingSupport.obj
+ 0002:00001fd0       $unwind$convertUtf8ToModifiedUtf8 0000000180008fd0     EncodingSupport.obj
+ 0002:00001fe4       $unwind$convertUft8ToPlatformString 0000000180008fe4     EncodingSupport_md.obj
+ 0002:00002004       $unwind$fprintf            0000000180009004     FileSystemSupport_md.obj
+ 0002:00002010       $unwind$basePath           0000000180009010     FileSystemSupport_md.obj
+ 0002:00002010       $unwind$doAttribute        0000000180009010     JarFacade.obj
+ 0002:00002024       $unwind$normalizePath      0000000180009024     FileSystemSupport_md.obj
+ 0002:0000203c       $unwind$isAbsolute         000000018000903c     FileSystemSupport_md.obj
+ 0002:0000203c       $unwind$normalize          000000018000903c     FileSystemSupport_md.obj
+ 0002:0000203c       $unwind$Java_sun_instrument_InstrumentationImpl_loadAgent0 000000018000903c     InstrumentationImplNativeMethods.obj
+ 0002:0000203c       $unwind$appendClassPath    000000018000903c     InvocationAdapter.obj
+ 0002:0000203c       $unwind$getBooleanAttribute 000000018000903c     InvocationAdapter.obj
+ 0002:0000203c       $unwind$addNativeMethodPrefixCapability 000000018000903c     JPLISAgent.obj
+ 0002:0000203c       $unwind$deallocateCommandLineData 000000018000903c     JPLISAgent.obj
+ 0002:0000203c       $unwind$createAndThrowInternalError 000000018000903c     JavaExceptions.obj
+ 0002:0000203c       $unwind$createAndThrowThrowableFromJVMTIErrorCode 000000018000903c     JavaExceptions.obj
+ 0002:0000203c       $unwind$initializeFallbackError 000000018000903c     JavaExceptions.obj
+ 0002:0000203c       $unwind$logThrowable       000000018000903c     JavaExceptions.obj
+ 0002:0000203c       $unwind$highMask           000000018000903c     PathCharsValidator.obj
+ 0002:0000203c       $unwind$lowMask            000000018000903c     PathCharsValidator.obj
+ 0002:0000203c       $unwind$assertTLSValue     000000018000903c     Reentrancy.obj
+ 0002:0000203c       $unwind$__raise_securityfailure 000000018000903c     MSVCRT:gs_report.obj
+ 0002:0000203c       $unwind$__scrt_initialize_crt 000000018000903c     MSVCRT:utility.obj
+ 0002:0000203c       $unwind$__scrt_initialize_onexit_tables 000000018000903c     MSVCRT:utility.obj
+ 0002:0000203c       $unwind$__scrt_release_startup_lock 000000018000903c     MSVCRT:utility.obj
+ 0002:0000203c       $unwind$__scrt_uninitialize_crt 000000018000903c     MSVCRT:utility.obj
+ 0002:00002044       $unwind$resolve            0000000180009044     FileSystemSupport_md.obj
+ 0002:00002060       $unwind$fromURIPath        0000000180009060     FileSystemSupport_md.obj
+ 0002:00002060       $unwind$eventHandlerVMInit 0000000180009060     InvocationAdapter.obj
+ 0002:00002060       $unwind$confirmingTLSSet   0000000180009060     Reentrancy.obj
+ 0002:00002060       $unwind$__scrt_dllmain_exception_filter 0000000180009060     MSVCRT:utility.obj
+ 0002:00002074       $unwind$Agent_OnLoad       0000000180009074     InvocationAdapter.obj
+ 0002:00002090       $unwind$Agent_OnAttach     0000000180009090     InvocationAdapter.obj
+ 0002:000020a8       $unwind$eventHandlerClassFileLoadHook 00000001800090a8     InvocationAdapter.obj
+ 0002:000020c0       $unwind$appendBootClassPath 00000001800090c0     InvocationAdapter.obj
+ 0002:000020e4       $unwind$parseArgumentTail  00000001800090e4     InvocationAdapter.obj
+ 0002:000020e4       $unwind$recordCommandLineData 00000001800090e4     JPLISAgent.obj
+ 0002:000020e4       $unwind$getMessageFromThrowable 00000001800090e4     JavaExceptions.obj
+ 0002:000020fc       $unwind$convertCapabilityAttributes 00000001800090fc     InvocationAdapter.obj
+ 0002:000020fc       $unwind$getObjectSize      00000001800090fc     JPLISAgent.obj
+ 0002:000020fc       $unwind$redefineClassMapper 00000001800090fc     JPLISAgent.obj
+ 0002:000020fc       $unwind$setHasRetransformableTransformers 00000001800090fc     JPLISAgent.obj
+ 0002:000020fc       $unwind$setHasTransformers 00000001800090fc     JPLISAgent.obj
+ 0002:000020fc       $unwind$getAttribute       00000001800090fc     JarFacade.obj
+ 0002:000020fc       $unwind$checkForAndClearThrowable 00000001800090fc     JavaExceptions.obj
+ 0002:000020fc       $unwind$isUnchecked        00000001800090fc     JavaExceptions.obj
+ 0002:000020fc       $unwind$mapAllCheckedToInternalErrorMapper 00000001800090fc     JavaExceptions.obj
+ 0002:000020fc       $unwind$preserveThrowable  00000001800090fc     JavaExceptions.obj
+ 0002:000020fc       $unwind$releaseReentrancyToken 00000001800090fc     Reentrancy.obj
+ 0002:000020fc       $unwind$_RTC_Initialize    00000001800090fc     MSVCRT:initsect.obj
+ 0002:000020fc       $unwind$_RTC_Terminate     00000001800090fc     MSVCRT:initsect.obj
+ 0002:00002108       $unwind$loadAgent          0000000180009108     InvocationAdapter.obj
+ 0002:00002120       $unwind$createNewJPLISAgent 0000000180009120     JPLISAgent.obj
+ 0002:00002120       $unwind$getJPLISEnvironment 0000000180009120     JPLISAgent.obj
+ 0002:00002130       $unwind$addRedefineClassesCapability 0000000180009130     JPLISAgent.obj
+ 0002:00002130       $unwind$checkCapabilities  0000000180009130     JPLISAgent.obj
+ 0002:00002144       $unwind$addOriginalMethodOrderCapability 0000000180009144     JPLISAgent.obj
+ 0002:00002144       $unwind$enableNativeMethodPrefixCapability 0000000180009144     JPLISAgent.obj
+ 0002:00002154       $unwind$createInstrumentationImpl 0000000180009154     JPLISAgent.obj
+ 0002:00002170       $unwind$setLivePhaseEventHandlers 0000000180009170     JPLISAgent.obj
+ 0002:00002180       $unwind$startJavaAgent     0000000180009180     JPLISAgent.obj
+ 0002:00002190       $unwind$processJavaStart   0000000180009190     JPLISAgent.obj
+ 0002:00002190       $unwind$createThrowableFromJVMTIErrorCode 0000000180009190     JavaExceptions.obj
+ 0002:000021a0       $unwind$transformClassFile 00000001800091a0     JPLISAgent.obj
+ 0002:000021bc       $unwind$retransformableEnvironment 00000001800091bc     JPLISAgent.obj
+ 0002:000021dc       $unwind$isModifiableClass  00000001800091dc     JPLISAgent.obj
+ 0002:000021dc       $unwind$isSafeForJNICalls  00000001800091dc     JavaExceptions.obj
+ 0002:000021dc       $unwind$__scrt_initialize_default_local_stdio_options 00000001800091dc     MSVCRT:default_local_stdio_options.obj
+ 0002:000021dc       $unwind$?dllmain_crt_dispatch@@YAHQEAUHINSTANCE__@@KQEAX@Z 00000001800091dc     MSVCRT:dll_dllmain.obj
+ 0002:000021dc       $unwind$DllMain            00000001800091dc     MSVCRT:dll_dllmain_stub.obj
+ 0002:000021dc       $unwind$__GSHandlerCheck   00000001800091dc     MSVCRT:gshandler.obj
+ 0002:000021dc       $unwind$__scrt_acquire_startup_lock 00000001800091dc     MSVCRT:utility.obj
+ 0002:000021dc       $unwind$__scrt_dllmain_after_initialize_c 00000001800091dc     MSVCRT:utility.obj
+ 0002:000021dc       $unwind$__scrt_dllmain_before_initialize_c 00000001800091dc     MSVCRT:utility.obj
+ 0002:000021dc       $unwind$__scrt_dllmain_crt_thread_attach 00000001800091dc     MSVCRT:utility.obj
+ 0002:000021dc       $unwind$__scrt_dllmain_crt_thread_detach 00000001800091dc     MSVCRT:utility.obj
+ 0002:000021dc       $unwind$__scrt_dllmain_uninitialize_c 00000001800091dc     MSVCRT:utility.obj
+ 0002:000021dc       $unwind$__scrt_dllmain_uninitialize_critical 00000001800091dc     MSVCRT:utility.obj
+ 0002:000021e4       $unwind$retransformClasses 00000001800091e4     JPLISAgent.obj
+ 0002:000021fc       $unwind$redefineClasses    00000001800091fc     JPLISAgent.obj
+ 0002:00002214       $unwind$appendToClassLoaderSearch 0000000180009214     JPLISAgent.obj
+ 0002:00002234       $unwind$setNativeMethodPrefixes 0000000180009234     JPLISAgent.obj
+ 0002:0000224c       $unwind$initializeJPLISAgent 000000018000924c     JPLISAgent.obj
+ 0002:00002260       $unwind$commandStringIntoJavaStrings 0000000180009260     JPLISAgent.obj
+ 0002:00002278       $unwind$getObjectArrayFromClasses 0000000180009278     JPLISAgent.obj
+ 0002:00002278       $unwind$invokeJavaAgentMainMethod 0000000180009278     JPLISAgent.obj
+ 0002:00002290       $unwind$commonGetClassList 0000000180009290     JPLISAgent.obj
+ 0002:000022a0       $unwind$getModuleObject    00000001800092a0     JPLISAgent.obj
+ 0002:000022b8       $unwind$JPLISAssertCondition 00000001800092b8     JPLISAssert.obj
+ 0002:000022b8       $unwind$JPLISAssertConditionWithMessage 00000001800092b8     JPLISAssert.obj
+ 0002:000022c8       $unwind$readAttributes     00000001800092c8     JarFacade.obj
+ 0002:000022d4       $unwind$freeAttributes     00000001800092d4     JarFacade.obj
+ 0002:000022e0       $unwind$createThrowable    00000001800092e0     JavaExceptions.obj
+ 0002:000022fc       $unwind$throwThrowable     00000001800092fc     JavaExceptions.obj
+ 0002:000022fc       $unwind$deallocate         00000001800092fc     Utilities.obj
+ 0002:00002304       $unwind$mapThrownThrowableIfNecessary 0000000180009304     JavaExceptions.obj
+ 0002:00002304       $unwind$validatePathChars  0000000180009304     PathCharsValidator.obj
+ 0002:00002304       $unwind$_DllMainCRTStartup 0000000180009304     MSVCRT:dll_dllmain.obj
+ 0002:00002314       $unwind$initialize         0000000180009314     PathCharsValidator.obj
+ 0002:00002314       $unwind$isInstanceofClassName 0000000180009314     Utilities.obj
+ 0002:0000232c       $unwind$tryToAcquireReentrancyToken 000000018000932c     Reentrancy.obj
+ 0002:00002340       $unwind$allocate           0000000180009340     Utilities.obj
+ 0002:0000234c       $unwind$__GSHandlerCheckCommon 000000018000934c     MSVCRT:gshandler.obj
+ 0002:00002358       $xdatasym                  0000000180009358     MSVCRT:amdsecgs.obj
+ 0002:0000235c       $unwind$?dllmain_crt_process_attach@@YAHQEAUHINSTANCE__@@QEAX@Z 000000018000935c     MSVCRT:dll_dllmain.obj
+ 0002:00002398       $unwind$?fin$0@?0??dllmain_crt_process_attach@@YAHQEAUHINSTANCE__@@QEAX@Z@4HA 0000000180009398     MSVCRT:dll_dllmain.obj
+ 0002:00002398       $unwind$?fin$0@?0??dllmain_crt_process_detach@@YAH_N@Z@4HA 0000000180009398     MSVCRT:dll_dllmain.obj
+ 0002:00002398       $unwind$?fin$1@?0??dllmain_crt_process_detach@@YAH_N@Z@4HA 0000000180009398     MSVCRT:dll_dllmain.obj
+ 0002:000023a0       $unwind$?dllmain_crt_process_detach@@YAH_N@Z 00000001800093a0     MSVCRT:dll_dllmain.obj
+ 0002:000023f4       $unwind$?dllmain_dispatch@@YAHQEAUHINSTANCE__@@KQEAX@Z 00000001800093f4     MSVCRT:dll_dllmain.obj
+ 0002:0000241c       $unwind$?filt$0@?0??dllmain_dispatch@@YAHQEAUHINSTANCE__@@KQEAX@Z@4HA 000000018000941c     MSVCRT:dll_dllmain.obj
+ 0002:00002424       $unwind$__report_gsfailure 0000000180009424     MSVCRT:gs_report.obj
+ 0002:0000242c       $unwind$capture_previous_context 000000018000942c     MSVCRT:gs_report.obj
+ 0002:00002438       $unwind$__security_init_cookie 0000000180009438     MSVCRT:gs_support.obj
+ 0002:00002444       $unwind$__scrt_is_nonwritable_in_current_image 0000000180009444     MSVCRT:utility.obj
+ 0002:00002464       $unwind$__scrt_is_nonwritable_in_current_image$filt$0 0000000180009464     MSVCRT:utility.obj
+ 0002:0000246c       $unwind$__scrt_fastfail    000000018000946c     MSVCRT:utility_desktop.obj
+ 0002:0000247c       $unwind$__isa_available_init 000000018000947c     MSVCRT:cpu_disp.obj
+ 0002:00002490       $xdatasym                  0000000180009490     MSVCRT:guard_dispatch.obj
+ 0002:00002498       $xdatasym                  0000000180009498     MSVCRT:guard_xfg_dispatch.obj
+ 0002:000024a0       .edata                     00000001800094a0     instrument.exp
+ 0002:000024c8       rgpv                       00000001800094c8     instrument.exp
+ 0002:00002504       rgszName                   0000000180009504     instrument.exp
+ 0002:00002540       rgwOrd                     0000000180009540     instrument.exp
+ 0002:0000255e       szName                     000000018000955e     instrument.exp
+ 0002:0000256d       $N00001                    000000018000956d     instrument.exp
+ 0002:0000257c       $N00002                    000000018000957c     instrument.exp
+ 0002:00002589       $N00003                    0000000180009589     instrument.exp
+ 0002:00002598       $N00004                    0000000180009598     instrument.exp
+ 0002:000025db       $N00005                    00000001800095db     instrument.exp
+ 0002:00002618       $N00006                    0000000180009618     instrument.exp
+ 0002:00002655       $N00007                    0000000180009655     instrument.exp
+ 0002:0000268c       $N00008                    000000018000968c     instrument.exp
+ 0002:000026c7       $N00009                    00000001800096c7     instrument.exp
+ 0002:0000270e       $N00010                    000000018000970e     instrument.exp
+ 0002:00002741       $N00011                    0000000180009741     instrument.exp
+ 0002:0000277a       $N00012                    000000018000977a     instrument.exp
+ 0002:000027b6       $N00013                    00000001800097b6     instrument.exp
+ 0002:00002800       $N00014                    0000000180009800     instrument.exp
+ 0002:0000283b       $N00015                    000000018000983b     instrument.exp
+ 0002:00002b24       .idata$6                   0000000180009b24     java:java.dll
+ 0002:00002b44       .idata$6                   0000000180009b44     jli:jli.dll
+ 0002:00002d10       .idata$6                   0000000180009d10     kernel32:KERNEL32.dll
+ 0002:00002d7e       .idata$6                   0000000180009d7e     vcruntime:VCRUNTIME140.dll
+ 0002:00002ec4       .idata$6                   0000000180009ec4     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:00002ee4       .idata$6                   0000000180009ee4     ucrt:api-ms-win-crt-convert-l1-1-0.dll
+ 0002:00002f06       .idata$6                   0000000180009f06     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:00002f26       .idata$6                   0000000180009f26     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:00002f48       .idata$6                   0000000180009f48     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0003:00000040       sFallbackInternalError     000000018000a040     JavaExceptions.obj
+ 0003:00000048       L_HEX                      000000018000a048     PathCharsValidator.obj
+ 0003:00000050       H_HEX                      000000018000a050     PathCharsValidator.obj
+ 0003:00000058       L_PATH                     000000018000a058     PathCharsValidator.obj
+ 0003:00000060       H_PATH                     000000018000a060     PathCharsValidator.obj
+ 0003:00000068       ?__proc_attached@@3HA      000000018000a068     MSVCRT:dll_dllmain.obj
+ 0003:00000070       GS_ExceptionRecord         000000018000a070     MSVCRT:gs_report.obj
+ 0003:00000110       GS_ContextRecord           000000018000a110     MSVCRT:gs_report.obj
+ 0003:00000608       ?is_initialized_as_dll@@3_NA 000000018000a608     MSVCRT:utility.obj
+ 0003:00000609       ?module_local_atexit_table_initialized@@3_NA 000000018000a609     MSVCRT:utility.obj
+ 0003:00000610       ?module_local_atexit_table@@3U_onexit_table_t@@A 000000018000a610     MSVCRT:utility.obj
+ 0003:00000628       ?module_local_at_quick_exit_table@@3U_onexit_table_t@@A 000000018000a628     MSVCRT:utility.obj
+ 0005:00000060       $R000000                   000000018000c060     instrument.dll.res

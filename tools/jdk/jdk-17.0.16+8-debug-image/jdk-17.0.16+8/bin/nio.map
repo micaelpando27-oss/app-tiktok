@@ -1,0 +1,1497 @@
+ nio
+
+ Timestamp is f96904a3 (reproducible build file hash)
+
+ Preferred load address is 0000000180000000
+
+ Start         Length     Name                   Class
+ 0001:00000000 000094f0H .text$mn                CODE
+ 0001:000094f0 00000036H .text$mn$00             CODE
+ 0001:00009526 00000092H .text$x                 CODE
+ 0002:00000000 00000610H .idata$5                DATA
+ 0002:00000610 00000038H .00cfg                  DATA
+ 0002:00000648 00000008H .CRT$XCA                DATA
+ 0002:00000650 00000008H .CRT$XCZ                DATA
+ 0002:00000658 00000008H .CRT$XIA                DATA
+ 0002:00000660 00000008H .CRT$XIZ                DATA
+ 0002:00000668 00000008H .CRT$XPA                DATA
+ 0002:00000670 00000008H .CRT$XPZ                DATA
+ 0002:00000678 00000008H .CRT$XTA                DATA
+ 0002:00000680 00000010H .CRT$XTZ                DATA
+ 0002:00000688 00000000H .gehcont$y              DATA
+ 0002:00000688 00000000H .gfids$y                DATA
+ 0002:00000690 00000cf0H .rdata                  DATA
+ 0002:00001380 00000000H .rdata$CastGuardVftablesA DATA
+ 0002:00001380 00000000H .rdata$CastGuardVftablesC DATA
+ 0002:00001380 0000008cH .rdata$voltmd           DATA
+ 0002:0000140c 000002b4H .rdata$zzzdbg           DATA
+ 0002:000016c0 00000008H .rtc$IAA                DATA
+ 0002:000016c8 00000008H .rtc$IZZ                DATA
+ 0002:000016d0 00000008H .rtc$TAA                DATA
+ 0002:000016d8 00000008H .rtc$TZZ                DATA
+ 0002:000016e0 00000840H .xdata                  DATA
+ 0002:00001f20 00002dd0H .edata                  DATA
+ 0002:00004cf0 000000c8H .idata$2                DATA
+ 0002:00004db8 00000018H .idata$3                DATA
+ 0002:00004dd0 00000610H .idata$4                DATA
+ 0002:000053e0 00000dcaH .idata$6                DATA
+ 0003:00000000 000000a0H .data                   DATA
+ 0003:000000a0 000009f8H .bss                    DATA
+ 0004:00000000 00000ad4H .pdata                  DATA
+ 0005:00000000 00000060H .rsrc$01                DATA
+ 0005:00000060 00000318H .rsrc$02                DATA
+
+  Address         Publics by Value              Rva+Base               Lib:Object
+
+ 0000:00000000       __AbsoluteZero             0000000000000000     <absolute>
+ 0000:00000000       ___safe_se_handler_count   0000000000000000     <absolute>
+ 0000:00000000       ___safe_se_handler_table   0000000000000000     <absolute>
+ 0000:00000000       __arm64x_extra_rfe_table   0000000000000000     <absolute>
+ 0000:00000000       __arm64x_extra_rfe_table_size 0000000000000000     <absolute>
+ 0000:00000000       __arm64x_native_entrypoint 0000000000000000     <absolute>
+ 0000:00000000       __arm64x_redirection_metadata 0000000000000000     <absolute>
+ 0000:00000000       __arm64x_redirection_metadata_count 0000000000000000     <absolute>
+ 0000:00000000       __dynamic_value_reloc_table 0000000000000000     <absolute>
+ 0000:00000000       __enclave_config           0000000000000000     <absolute>
+ 0000:00000000       __guard_check_icall_a64n_fptr 0000000000000000     <absolute>
+ 0000:00000000       __guard_eh_cont_count      0000000000000000     <absolute>
+ 0000:00000000       __guard_eh_cont_table      0000000000000000     <absolute>
+ 0000:00000000       __guard_fids_count         0000000000000000     <absolute>
+ 0000:00000000       __guard_fids_table         0000000000000000     <absolute>
+ 0000:00000000       __guard_iat_count          0000000000000000     <absolute>
+ 0000:00000000       __guard_iat_table          0000000000000000     <absolute>
+ 0000:00000000       __guard_longjmp_count      0000000000000000     <absolute>
+ 0000:00000000       __guard_longjmp_table      0000000000000000     <absolute>
+ 0000:00000000       __hybrid_auxiliary_delayload_iat 0000000000000000     <absolute>
+ 0000:00000000       __hybrid_auxiliary_delayload_iat_copy 0000000000000000     <absolute>
+ 0000:00000000       __hybrid_auxiliary_iat     0000000000000000     <absolute>
+ 0000:00000000       __hybrid_auxiliary_iat_copy 0000000000000000     <absolute>
+ 0000:00000000       __hybrid_code_map          0000000000000000     <absolute>
+ 0000:00000000       __hybrid_code_map_count    0000000000000000     <absolute>
+ 0000:00000000       __hybrid_image_info_bitfield 0000000000000000     <absolute>
+ 0000:00000000       __x64_code_ranges_to_entry_points 0000000000000000     <absolute>
+ 0000:00000000       __x64_code_ranges_to_entry_points_count 0000000000000000     <absolute>
+ 0000:00000100       __guard_flags              0000000000000100     <absolute>
+ 0000:00000000       __ImageBase                0000000180000000     <linker-defined>
+ 0001:00000000       Java_sun_nio_ch_DatagramChannelImpl_disconnect0 0000000180001000 f   DatagramChannelImpl.obj
+ 0001:000000c8       Java_sun_nio_ch_DatagramChannelImpl_receive0 00000001800010c8 f   DatagramChannelImpl.obj
+ 0001:000001ac       Java_sun_nio_ch_DatagramChannelImpl_send0 00000001800011ac f   DatagramChannelImpl.obj
+ 0001:0000022c       purgeOutstandingICMP       000000018000122c f   DatagramChannelImpl.obj
+ 0001:00000340       Java_sun_nio_ch_DatagramDispatcher_read0 0000000180001340 f   DatagramDispatcher.obj
+ 0001:00000438       Java_sun_nio_ch_DatagramDispatcher_readv0 0000000180001438 f   DatagramDispatcher.obj
+ 0001:00000590       Java_sun_nio_ch_DatagramDispatcher_write0 0000000180001590 f   DatagramDispatcher.obj
+ 0001:00000674       Java_sun_nio_ch_DatagramDispatcher_writev0 0000000180001674 f   DatagramDispatcher.obj
+ 0001:000007b4       Java_sun_nio_ch_FileChannelImpl_initIDs 00000001800017b4 f   FileChannelImpl.obj
+ 0001:00000810       Java_sun_nio_ch_FileChannelImpl_map0 0000000180001810 f   FileChannelImpl.obj
+ 0001:00000958       Java_sun_nio_ch_FileChannelImpl_maxDirectTransferSize0 0000000180001958 f   FileChannelImpl.obj
+ 0001:00000960       Java_sun_nio_ch_FileChannelImpl_transferTo0 0000000180001960 f   FileChannelImpl.obj
+ 0001:00000a58       Java_sun_nio_ch_FileChannelImpl_unmap0 0000000180001a58 f   FileChannelImpl.obj
+ 0001:00000a8c       Java_sun_nio_ch_FileDispatcherImpl_close0 0000000180001a8c f   FileDispatcherImpl.obj
+ 0001:00000ac8       Java_sun_nio_ch_FileDispatcherImpl_duplicateHandle 0000000180001ac8 f   FileDispatcherImpl.obj
+ 0001:00000b28       Java_sun_nio_ch_FileDispatcherImpl_force0 0000000180001b28 f   FileDispatcherImpl.obj
+ 0001:00000b78       Java_sun_nio_ch_FileDispatcherImpl_lock0 0000000180001b78 f   FileDispatcherImpl.obj
+ 0001:00000c60       Java_sun_nio_ch_FileDispatcherImpl_pread0 0000000180001c60 f   FileDispatcherImpl.obj
+ 0001:00000d80       Java_sun_nio_ch_FileDispatcherImpl_pwrite0 0000000180001d80 f   FileDispatcherImpl.obj
+ 0001:00000e70       Java_sun_nio_ch_FileDispatcherImpl_read0 0000000180001e70 f   FileDispatcherImpl.obj
+ 0001:00000f0c       Java_sun_nio_ch_FileDispatcherImpl_readv0 0000000180001f0c f   FileDispatcherImpl.obj
+ 0001:00000ff8       Java_sun_nio_ch_FileDispatcherImpl_release0 0000000180001ff8 f   FileDispatcherImpl.obj
+ 0001:000010ac       Java_sun_nio_ch_FileDispatcherImpl_seek0 00000001800020ac f   FileDispatcherImpl.obj
+ 0001:00001114       Java_sun_nio_ch_FileDispatcherImpl_setDirect0 0000000180002114 f   FileDispatcherImpl.obj
+ 0001:000011a8       Java_sun_nio_ch_FileDispatcherImpl_size0 00000001800021a8 f   FileDispatcherImpl.obj
+ 0001:000011f0       Java_sun_nio_ch_FileDispatcherImpl_truncate0 00000001800021f0 f   FileDispatcherImpl.obj
+ 0001:0000124c       Java_sun_nio_ch_FileDispatcherImpl_write0 000000018000224c f   FileDispatcherImpl.obj
+ 0001:000012fc       Java_sun_nio_ch_FileDispatcherImpl_writev0 00000001800022fc f   FileDispatcherImpl.obj
+ 0001:000013f8       Java_sun_nio_ch_FileKey_init 00000001800023f8 f   FileKey.obj
+ 0001:000014ac       Java_sun_nio_ch_FileKey_initIDs 00000001800024ac f   FileKey.obj
+ 0001:00001538       Java_sun_nio_ch_IOUtil_configureBlocking 0000000180002538 f   IOUtil.obj
+ 0001:000015c4       Java_sun_nio_ch_IOUtil_drain 00000001800025c4 f   IOUtil.obj
+ 0001:00001650       Java_sun_nio_ch_IOUtil_fdVal 0000000180002650 f   IOUtil.obj
+ 0001:00001664       Java_sun_nio_ch_IOUtil_initIDs 0000000180002664 f   IOUtil.obj
+ 0001:000016e0       Java_sun_nio_ch_IOUtil_iovMax 00000001800026e0 f   IOUtil.obj
+ 0001:000016e0       Java_sun_nio_ch_NativeSocketAddress_sizeofSockAddr4 00000001800026e0 f   NativeSocketAddress.obj
+ 0001:000016e0       Java_sun_nio_ch_Net_pollconnValue 00000001800026e0 f   Net.obj
+ 0001:000016e0       Java_sun_nio_ch_Net_polloutValue 00000001800026e0 f   Net.obj
+ 0001:000016e0       Java_sun_nio_ch_WEPoll_eventSize 00000001800026e0 f   WEPollNatives.obj
+ 0001:000016e8       Java_sun_nio_ch_IOUtil_randomBytes 00000001800026e8 f   IOUtil.obj
+ 0001:000016f0       Java_sun_nio_ch_IOUtil_setfdVal 00000001800026f0 f   IOUtil.obj
+ 0001:00001704       Java_sun_nio_ch_IOUtil_write1 0000000180002704 f   IOUtil.obj
+ 0001:00001768       convertLongReturnVal       0000000180002768 f   IOUtil.obj
+ 0001:00001798       convertReturnVal           0000000180002798 f   IOUtil.obj
+ 0001:000017c4       fdval                      00000001800027c4 f   IOUtil.obj
+ 0001:000017d8       handleval                  00000001800027d8 f   IOUtil.obj
+ 0001:000017ec       setfdval                   00000001800027ec f   IOUtil.obj
+ 0001:00001800       Java_sun_nio_ch_Iocp_close0 0000000180002800 f   Iocp.obj
+ 0001:00001800       Java_sun_nio_fs_WindowsNativeDispatcher_CloseHandle 0000000180002800 f   WindowsNativeDispatcher.obj
+ 0001:0000180c       Java_sun_nio_ch_Iocp_createIoCompletionPort 000000018000280c f   Iocp.obj
+ 0001:00001858       Java_sun_nio_ch_Iocp_getErrorMessage 0000000180002858 f   Iocp.obj
+ 0001:00001858       Java_sun_nio_fs_WindowsNativeDispatcher_FormatMessage 0000000180002858 f   WindowsNativeDispatcher.obj
+ 0001:0000192c       Java_sun_nio_ch_Iocp_getQueuedCompletionStatus 000000018000292c f   Iocp.obj
+ 0001:000019f8       Java_sun_nio_ch_Iocp_initIDs 00000001800029f8 f   Iocp.obj
+ 0001:00001acc       Java_sun_nio_ch_Iocp_postQueuedCompletionStatus 0000000180002acc f   Iocp.obj
+ 0001:00001b04       Java_java_nio_MappedMemoryUtils_force0 0000000180002b04 f   MappedMemoryUtils.obj
+ 0001:00001bf0       Java_java_nio_MappedMemoryUtils_isLoaded0 0000000180002bf0 f   MappedMemoryUtils.obj
+ 0001:00001bf0       Java_sun_nio_ch_Net_canJoin6WithIPv4Group0 0000000180002bf0 f   Net.obj
+ 0001:00001bf0       Java_sun_nio_ch_Net_canUseIPv6OptionsWithIPv4LocalAddress0 0000000180002bf0 f   Net.obj
+ 0001:00001bf0       Java_sun_nio_ch_Net_isReusePortAvailable0 0000000180002bf0 f   Net.obj
+ 0001:00001bf4       Java_java_nio_MappedMemoryUtils_load0 0000000180002bf4 f   MappedMemoryUtils.obj
+ 0001:00001bf4       Java_java_nio_MappedMemoryUtils_unload0 0000000180002bf4 f   MappedMemoryUtils.obj
+ 0001:00001bf4       _guard_check_icall_nop     0000000180002bf4 f   MSVCRT:guard_support.obj
+ 0001:00001bf8       Java_sun_nio_ch_NativeSocketAddress_AFINET 0000000180002bf8 f   NativeSocketAddress.obj
+ 0001:00001bf8       Java_sun_nio_ch_NativeSocketAddress_offsetSin4Port 0000000180002bf8 f   NativeSocketAddress.obj
+ 0001:00001bf8       Java_sun_nio_ch_NativeSocketAddress_offsetSin6Port 0000000180002bf8 f   NativeSocketAddress.obj
+ 0001:00001bf8       Java_sun_nio_ch_NativeSocketAddress_sizeofFamily 0000000180002bf8 f   NativeSocketAddress.obj
+ 0001:00001bf8       Java_sun_nio_ch_Net_pollhupValue 0000000180002bf8 f   Net.obj
+ 0001:00001c00       Java_sun_nio_ch_NativeSocketAddress_AFINET6 0000000180002c00 f   NativeSocketAddress.obj
+ 0001:00001c08       Java_sun_nio_ch_NativeSocketAddress_offsetFamily 0000000180002c08 f   NativeSocketAddress.obj
+ 0001:00001c08       Java_sun_nio_ch_WEPoll_eventsOffset 0000000180002c08 f   WEPollNatives.obj
+ 0001:00001c08       __scrt_stub_for_is_c_termination_complete 0000000180002c08 f   MSVCRT:ucrt_stubs.obj
+ 0001:00001c08       _is_c_termination_complete 0000000180002c08 f   MSVCRT:ucrt_stubs.obj
+ 0001:00001c0c       Java_sun_nio_ch_NativeSocketAddress_offsetSin4Addr 0000000180002c0c f   NativeSocketAddress.obj
+ 0001:00001c0c       Java_sun_nio_ch_NativeSocketAddress_offsetSin6FlowInfo 0000000180002c0c f   NativeSocketAddress.obj
+ 0001:00001c0c       Java_sun_nio_ch_Net_pollnvalValue 0000000180002c0c f   Net.obj
+ 0001:00001c14       Java_sun_nio_ch_NativeSocketAddress_offsetSin6Addr 0000000180002c14 f   NativeSocketAddress.obj
+ 0001:00001c14       Java_sun_nio_ch_WEPoll_dataOffset 0000000180002c14 f   WEPollNatives.obj
+ 0001:00001c1c       Java_sun_nio_ch_NativeSocketAddress_offsetSin6ScopeId 0000000180002c1c f   NativeSocketAddress.obj
+ 0001:00001c24       Java_sun_nio_ch_NativeSocketAddress_sizeofSockAddr6 0000000180002c24 f   NativeSocketAddress.obj
+ 0001:00001c2c       Java_sun_nio_ch_Net_accept 0000000180002c2c f   Net.obj
+ 0001:00001d60       Java_sun_nio_ch_Net_available 0000000180002d60 f   Net.obj
+ 0001:00001db4       Java_sun_nio_ch_Net_bind0  0000000180002db4 f   Net.obj
+ 0001:00001e5c       Java_sun_nio_ch_Net_blockOrUnblock4 0000000180002e5c f   Net.obj
+ 0001:00001f34       Java_sun_nio_ch_Net_blockOrUnblock6 0000000180002f34 f   Net.obj
+ 0001:00001f8c       Java_sun_nio_ch_Net_canIPv6SocketJoinIPv4Group0 0000000180002f8c f   Net.obj
+ 0001:00001f8c       Java_sun_nio_ch_Net_shouldSetBothIPv4AndIPv6Options0 0000000180002f8c f   Net.obj
+ 0001:00001f8c       __acrt_initialize          0000000180002f8c f   MSVCRT:ucrt_stubs.obj
+ 0001:00001f8c       __acrt_thread_attach       0000000180002f8c f   MSVCRT:ucrt_stubs.obj
+ 0001:00001f8c       __acrt_thread_detach       0000000180002f8c f   MSVCRT:ucrt_stubs.obj
+ 0001:00001f8c       __acrt_uninitialize        0000000180002f8c f   MSVCRT:ucrt_stubs.obj
+ 0001:00001f8c       __acrt_uninitialize_critical 0000000180002f8c f   MSVCRT:ucrt_stubs.obj
+ 0001:00001f8c       __scrt_stub_for_acrt_initialize 0000000180002f8c f   MSVCRT:ucrt_stubs.obj
+ 0001:00001f8c       __scrt_stub_for_acrt_thread_attach 0000000180002f8c f   MSVCRT:ucrt_stubs.obj
+ 0001:00001f8c       __scrt_stub_for_acrt_thread_detach 0000000180002f8c f   MSVCRT:ucrt_stubs.obj
+ 0001:00001f8c       __scrt_stub_for_acrt_uninitialize 0000000180002f8c f   MSVCRT:ucrt_stubs.obj
+ 0001:00001f8c       __scrt_stub_for_acrt_uninitialize_critical 0000000180002f8c f   MSVCRT:ucrt_stubs.obj
+ 0001:00001f8c       __vcrt_initialize          0000000180002f8c f   MSVCRT:ucrt_stubs.obj
+ 0001:00001f8c       __vcrt_thread_attach       0000000180002f8c f   MSVCRT:ucrt_stubs.obj
+ 0001:00001f8c       __vcrt_thread_detach       0000000180002f8c f   MSVCRT:ucrt_stubs.obj
+ 0001:00001f8c       __vcrt_uninitialize        0000000180002f8c f   MSVCRT:ucrt_stubs.obj
+ 0001:00001f8c       __vcrt_uninitialize_critical 0000000180002f8c f   MSVCRT:ucrt_stubs.obj
+ 0001:00001f90       Java_sun_nio_ch_Net_connect0 0000000180002f90 f   Net.obj
+ 0001:00002198       Java_sun_nio_ch_Net_discardOOB 0000000180003198 f   Net.obj
+ 0001:00002238       Java_sun_nio_ch_Net_getIntOption0 0000000180003238 f   Net.obj
+ 0001:00002358       Java_sun_nio_ch_Net_getInterface4 0000000180003358 f   Net.obj
+ 0001:000023c4       Java_sun_nio_ch_Net_getInterface6 00000001800033c4 f   Net.obj
+ 0001:0000242c       Java_sun_nio_ch_Net_initIDs 000000018000342c f   Net.obj
+ 0001:000024b0       Java_sun_nio_ch_Net_isExclusiveBindAvailable 00000001800034b0 f   Net.obj
+ 0001:000024b0       Java_sun_nio_ch_Net_pollerrValue 00000001800034b0 f   Net.obj
+ 0001:000024b0       _get_startup_argv_mode     00000001800034b0 f   MSVCRT:argv_mode.obj
+ 0001:000024b8       Java_sun_nio_ch_Net_isIPv6Available0 00000001800034b8 f   Net.obj
+ 0001:000024cc       Java_sun_nio_ch_Net_joinOrDrop4 00000001800034cc f   Net.obj
+ 0001:000025e8       Java_sun_nio_ch_Net_joinOrDrop6 00000001800035e8 f   Net.obj
+ 0001:000026d4       Java_sun_nio_ch_Net_listen 00000001800036d4 f   Net.obj
+ 0001:00002720       Java_sun_nio_ch_Net_localInetAddress 0000000180003720 f   Net.obj
+ 0001:000027a0       Java_sun_nio_ch_Net_localPort 00000001800037a0 f   Net.obj
+ 0001:00002828       Java_sun_nio_ch_Net_poll   0000000180003828 f   Net.obj
+ 0001:000029b8       Java_sun_nio_ch_Net_pollConnect 00000001800039b8 f   Net.obj
+ 0001:00002b38       Java_sun_nio_ch_Net_pollinValue 0000000180003b38 f   Net.obj
+ 0001:00002b40       Java_sun_nio_ch_Net_remoteInetAddress 0000000180003b40 f   Net.obj
+ 0001:00002bc0       Java_sun_nio_ch_Net_remotePort 0000000180003bc0 f   Net.obj
+ 0001:00002c48       Java_sun_nio_ch_Net_sendOOB 0000000180003c48 f   Net.obj
+ 0001:00002ca8       Java_sun_nio_ch_Net_setIntOption0 0000000180003ca8 f   Net.obj
+ 0001:00002d7c       Java_sun_nio_ch_Net_setInterface4 0000000180003d7c f   Net.obj
+ 0001:00002de8       Java_sun_nio_ch_Net_setInterface6 0000000180003de8 f   Net.obj
+ 0001:00002e40       Java_sun_nio_ch_Net_shutdown 0000000180003e40 f   Net.obj
+ 0001:00002e9c       Java_sun_nio_ch_Net_socket0 0000000180003e9c f   Net.obj
+ 0001:000030c0       Java_sun_nio_fs_RegistryFileTypeDetector_queryStringValue 00000001800040c0 f   RegistryFileTypeDetector.obj
+ 0001:00003198       Java_sun_nio_ch_SocketDispatcher_close0 0000000180004198 f   SocketDispatcher.obj
+ 0001:000031c4       Java_sun_nio_ch_SocketDispatcher_read0 00000001800041c4 f   SocketDispatcher.obj
+ 0001:000032a0       Java_sun_nio_ch_SocketDispatcher_readv0 00000001800042a0 f   SocketDispatcher.obj
+ 0001:00003400       Java_sun_nio_ch_SocketDispatcher_write0 0000000180004400 f   SocketDispatcher.obj
+ 0001:000034f0       Java_sun_nio_ch_SocketDispatcher_writev0 00000001800044f0 f   SocketDispatcher.obj
+ 0001:0000368c       Java_sun_nio_ch_UnixDomainSockets_accept0 000000018000468c f   UnixDomainSockets.obj
+ 0001:00003798       Java_sun_nio_ch_UnixDomainSockets_bind0 0000000180004798 f   UnixDomainSockets.obj
+ 0001:00003834       Java_sun_nio_ch_UnixDomainSockets_connect0 0000000180004834 f   UnixDomainSockets.obj
+ 0001:000038f0       Java_sun_nio_ch_UnixDomainSockets_init 00000001800048f0 f   UnixDomainSockets.obj
+ 0001:00003b24       Java_sun_nio_ch_UnixDomainSockets_localAddress0 0000000180004b24 f   UnixDomainSockets.obj
+ 0001:00003ba8       Java_sun_nio_ch_UnixDomainSockets_socket0 0000000180004ba8 f   UnixDomainSockets.obj
+ 0001:00003c1c       sockaddrToUnixAddressBytes 0000000180004c1c f   UnixDomainSockets.obj
+ 0001:00003ca4       unixSocketAddressToSockaddr 0000000180004ca4 f   UnixDomainSockets.obj
+ 0001:00003da4       Java_sun_nio_ch_WEPoll_close 0000000180004da4 f   WEPollNatives.obj
+ 0001:00003dac       Java_sun_nio_ch_WEPoll_create 0000000180004dac f   WEPollNatives.obj
+ 0001:00003de8       Java_sun_nio_ch_WEPoll_ctl 0000000180004de8 f   WEPollNatives.obj
+ 0001:00003e24       Java_sun_nio_ch_WEPoll_wait 0000000180004e24 f   WEPollNatives.obj
+ 0001:00003e64       Java_sun_nio_ch_WindowsAsynchronousFileChannelImpl_lockFile 0000000180004e64 f   WindowsAsynchronousFileChannelImpl.obj
+ 0001:00003ef4       Java_sun_nio_ch_WindowsAsynchronousFileChannelImpl_readFile 0000000180004ef4 f   WindowsAsynchronousFileChannelImpl.obj
+ 0001:00003f74       Java_sun_nio_ch_WindowsAsynchronousFileChannelImpl_writeFile 0000000180004f74 f   WindowsAsynchronousFileChannelImpl.obj
+ 0001:00003fe8       Java_sun_nio_ch_WindowsAsynchronousServerSocketChannelImpl_accept0 0000000180004fe8 f   WindowsAsynchronousServerSocketChannelImpl.obj
+ 0001:00004094       Java_sun_nio_ch_WindowsAsynchronousServerSocketChannelImpl_closesocket0 0000000180005094 f   WindowsAsynchronousServerSocketChannelImpl.obj
+ 0001:00004094       Java_sun_nio_ch_WindowsAsynchronousSocketChannelImpl_closesocket0 0000000180005094 f   WindowsAsynchronousSocketChannelImpl.obj
+ 0001:000040c0       Java_sun_nio_ch_WindowsAsynchronousServerSocketChannelImpl_initIDs 00000001800050c0 f   WindowsAsynchronousServerSocketChannelImpl.obj
+ 0001:000041cc       Java_sun_nio_ch_WindowsAsynchronousServerSocketChannelImpl_updateAcceptContext 00000001800051cc f   WindowsAsynchronousServerSocketChannelImpl.obj
+ 0001:00004218       Java_sun_nio_ch_WindowsAsynchronousSocketChannelImpl_connect0 0000000180005218 f   WindowsAsynchronousSocketChannelImpl.obj
+ 0001:000042e8       Java_sun_nio_ch_WindowsAsynchronousSocketChannelImpl_initIDs 00000001800052e8 f   WindowsAsynchronousSocketChannelImpl.obj
+ 0001:000043f4       Java_sun_nio_ch_WindowsAsynchronousSocketChannelImpl_read0 00000001800053f4 f   WindowsAsynchronousSocketChannelImpl.obj
+ 0001:000044a0       Java_sun_nio_ch_WindowsAsynchronousSocketChannelImpl_shutdown0 00000001800054a0 f   WindowsAsynchronousSocketChannelImpl.obj
+ 0001:000044d0       Java_sun_nio_ch_WindowsAsynchronousSocketChannelImpl_updateConnectContext 00000001800054d0 f   WindowsAsynchronousSocketChannelImpl.obj
+ 0001:00004514       Java_sun_nio_ch_WindowsAsynchronousSocketChannelImpl_write0 0000000180005514 f   WindowsAsynchronousSocketChannelImpl.obj
+ 0001:000045b8       Java_sun_nio_fs_WindowsNativeDispatcher_AccessCheck 00000001800055b8 f   WindowsNativeDispatcher.obj
+ 0001:00004698       Java_sun_nio_fs_WindowsNativeDispatcher_AddAccessAllowedAceEx 0000000180005698 f   WindowsNativeDispatcher.obj
+ 0001:000046e4       Java_sun_nio_fs_WindowsNativeDispatcher_AddAccessDeniedAceEx 00000001800056e4 f   WindowsNativeDispatcher.obj
+ 0001:00004730       Java_sun_nio_fs_WindowsNativeDispatcher_AdjustTokenPrivileges 0000000180005730 f   WindowsNativeDispatcher.obj
+ 0001:000047ac       Java_sun_nio_fs_WindowsNativeDispatcher_CancelIo 00000001800057ac f   WindowsNativeDispatcher.obj
+ 0001:000047d8       Java_sun_nio_fs_WindowsNativeDispatcher_ConvertSidToStringSid 00000001800057d8 f   WindowsNativeDispatcher.obj
+ 0001:00004848       Java_sun_nio_fs_WindowsNativeDispatcher_ConvertStringSidToSid0 0000000180005848 f   WindowsNativeDispatcher.obj
+ 0001:00004880       Java_sun_nio_fs_WindowsNativeDispatcher_CopyFileEx0 0000000180005880 f   WindowsNativeDispatcher.obj
+ 0001:000048cc       Java_sun_nio_fs_WindowsNativeDispatcher_CreateDirectory0 00000001800058cc f   WindowsNativeDispatcher.obj
+ 0001:00004918       Java_sun_nio_fs_WindowsNativeDispatcher_CreateEvent 0000000180005918 f   WindowsNativeDispatcher.obj
+ 0001:00004960       Java_sun_nio_fs_WindowsNativeDispatcher_CreateFile0 0000000180005960 f   WindowsNativeDispatcher.obj
+ 0001:000049f4       Java_sun_nio_fs_WindowsNativeDispatcher_CreateHardLink0 00000001800059f4 f   WindowsNativeDispatcher.obj
+ 0001:00004a2c       Java_sun_nio_fs_WindowsNativeDispatcher_CreateIoCompletionPort 0000000180005a2c f   WindowsNativeDispatcher.obj
+ 0001:00004a78       Java_sun_nio_fs_WindowsNativeDispatcher_CreateSymbolicLink0 0000000180005a78 f   WindowsNativeDispatcher.obj
+ 0001:00004ab0       Java_sun_nio_fs_WindowsNativeDispatcher_DeleteFile0 0000000180005ab0 f   WindowsNativeDispatcher.obj
+ 0001:00004adc       Java_sun_nio_fs_WindowsNativeDispatcher_DeviceIoControlGetReparsePoint 0000000180005adc f   WindowsNativeDispatcher.obj
+ 0001:00004b34       Java_sun_nio_fs_WindowsNativeDispatcher_DeviceIoControlSetSparse 0000000180005b34 f   WindowsNativeDispatcher.obj
+ 0001:00004b88       Java_sun_nio_fs_WindowsNativeDispatcher_DuplicateTokenEx 0000000180005b88 f   WindowsNativeDispatcher.obj
+ 0001:00004bd8       Java_sun_nio_fs_WindowsNativeDispatcher_FindClose 0000000180005bd8 f   WindowsNativeDispatcher.obj
+ 0001:00004c04       Java_sun_nio_fs_WindowsNativeDispatcher_FindFirstFile0 0000000180005c04 f   WindowsNativeDispatcher.obj
+ 0001:00004cfc       Java_sun_nio_fs_WindowsNativeDispatcher_FindFirstFile1 0000000180005cfc f   WindowsNativeDispatcher.obj
+ 0001:00004d3c       Java_sun_nio_fs_WindowsNativeDispatcher_FindFirstStream0 0000000180005d3c f   WindowsNativeDispatcher.obj
+ 0001:00004e44       Java_sun_nio_fs_WindowsNativeDispatcher_FindNextFile 0000000180005e44 f   WindowsNativeDispatcher.obj
+ 0001:00004eb8       Java_sun_nio_fs_WindowsNativeDispatcher_FindNextStream 0000000180005eb8 f   WindowsNativeDispatcher.obj
+ 0001:00004f4c       Java_sun_nio_fs_WindowsNativeDispatcher_GetAce 0000000180005f4c f   WindowsNativeDispatcher.obj
+ 0001:00004f8c       Java_sun_nio_fs_WindowsNativeDispatcher_GetAclInformation0 0000000180005f8c f   WindowsNativeDispatcher.obj
+ 0001:00005010       Java_sun_nio_fs_WindowsNativeDispatcher_GetCurrentProcess 0000000180006010 f   WindowsNativeDispatcher.obj
+ 0001:00005018       Java_sun_nio_fs_WindowsNativeDispatcher_GetCurrentThread 0000000180006018 f   WindowsNativeDispatcher.obj
+ 0001:00005020       Java_sun_nio_fs_WindowsNativeDispatcher_GetDiskFreeSpace0 0000000180006020 f   WindowsNativeDispatcher.obj
+ 0001:00005090       Java_sun_nio_fs_WindowsNativeDispatcher_GetDiskFreeSpaceEx0 0000000180006090 f   WindowsNativeDispatcher.obj
+ 0001:0000512c       Java_sun_nio_fs_WindowsNativeDispatcher_GetDriveType0 000000018000612c f   WindowsNativeDispatcher.obj
+ 0001:00005138       Java_sun_nio_fs_WindowsNativeDispatcher_GetFileAttributes0 0000000180006138 f   WindowsNativeDispatcher.obj
+ 0001:00005174       Java_sun_nio_fs_WindowsNativeDispatcher_GetFileAttributesEx0 0000000180006174 f   WindowsNativeDispatcher.obj
+ 0001:000051a8       Java_sun_nio_fs_WindowsNativeDispatcher_GetFileInformationByHandle 00000001800061a8 f   WindowsNativeDispatcher.obj
+ 0001:000051d8       Java_sun_nio_fs_WindowsNativeDispatcher_GetFileSecurity0 00000001800061d8 f   WindowsNativeDispatcher.obj
+ 0001:0000523c       Java_sun_nio_fs_WindowsNativeDispatcher_GetFileSizeEx 000000018000623c f   WindowsNativeDispatcher.obj
+ 0001:00005274       Java_sun_nio_fs_WindowsNativeDispatcher_GetFinalPathNameByHandle 0000000180006274 f   WindowsNativeDispatcher.obj
+ 0001:0000538c       Java_sun_nio_fs_WindowsNativeDispatcher_GetFullPathName0 000000018000638c f   WindowsNativeDispatcher.obj
+ 0001:000054a0       Java_sun_nio_fs_WindowsNativeDispatcher_GetLengthSid 00000001800064a0 f   WindowsNativeDispatcher.obj
+ 0001:000054ac       Java_sun_nio_fs_WindowsNativeDispatcher_GetLogicalDrives 00000001800064ac f   WindowsNativeDispatcher.obj
+ 0001:000054e4       Java_sun_nio_fs_WindowsNativeDispatcher_GetOverlappedResult 00000001800064e4 f   WindowsNativeDispatcher.obj
+ 0001:0000552c       Java_sun_nio_fs_WindowsNativeDispatcher_GetQueuedCompletionStatus0 000000018000652c f   WindowsNativeDispatcher.obj
+ 0001:000055dc       Java_sun_nio_fs_WindowsNativeDispatcher_GetSecurityDescriptorDacl 00000001800065dc f   WindowsNativeDispatcher.obj
+ 0001:0000562c       Java_sun_nio_fs_WindowsNativeDispatcher_GetSecurityDescriptorOwner 000000018000662c f   WindowsNativeDispatcher.obj
+ 0001:0000566c       Java_sun_nio_fs_WindowsNativeDispatcher_GetTokenInformation 000000018000666c f   WindowsNativeDispatcher.obj
+ 0001:000056cc       Java_sun_nio_fs_WindowsNativeDispatcher_GetVolumeInformation0 00000001800066cc f   WindowsNativeDispatcher.obj
+ 0001:00005824       Java_sun_nio_fs_WindowsNativeDispatcher_GetVolumePathName0 0000000180006824 f   WindowsNativeDispatcher.obj
+ 0001:000058b8       Java_sun_nio_fs_WindowsNativeDispatcher_InitializeAcl 00000001800068b8 f   WindowsNativeDispatcher.obj
+ 0001:000058f0       Java_sun_nio_fs_WindowsNativeDispatcher_InitializeSecurityDescriptor 00000001800068f0 f   WindowsNativeDispatcher.obj
+ 0001:00005924       Java_sun_nio_fs_WindowsNativeDispatcher_LocalFree 0000000180006924 f   WindowsNativeDispatcher.obj
+ 0001:00005930       Java_sun_nio_fs_WindowsNativeDispatcher_LookupAccountName0 0000000180006930 f   WindowsNativeDispatcher.obj
+ 0001:000059cc       Java_sun_nio_fs_WindowsNativeDispatcher_LookupAccountSid0 00000001800069cc f   WindowsNativeDispatcher.obj
+ 0001:00005b14       Java_sun_nio_fs_WindowsNativeDispatcher_LookupPrivilegeValue0 0000000180006b14 f   WindowsNativeDispatcher.obj
+ 0001:00005b90       Java_sun_nio_fs_WindowsNativeDispatcher_MoveFileEx0 0000000180006b90 f   WindowsNativeDispatcher.obj
+ 0001:00005bc8       Java_sun_nio_fs_WindowsNativeDispatcher_OpenProcessToken 0000000180006bc8 f   WindowsNativeDispatcher.obj
+ 0001:00005c04       Java_sun_nio_fs_WindowsNativeDispatcher_OpenThreadToken 0000000180006c04 f   WindowsNativeDispatcher.obj
+ 0001:00005c60       Java_sun_nio_fs_WindowsNativeDispatcher_PostQueuedCompletionStatus 0000000180006c60 f   WindowsNativeDispatcher.obj
+ 0001:00005c9c       Java_sun_nio_fs_WindowsNativeDispatcher_ReadDirectoryChangesW 0000000180006c9c f   WindowsNativeDispatcher.obj
+ 0001:00005d0c       Java_sun_nio_fs_WindowsNativeDispatcher_RemoveDirectory0 0000000180006d0c f   WindowsNativeDispatcher.obj
+ 0001:00005d38       Java_sun_nio_fs_WindowsNativeDispatcher_SetEndOfFile 0000000180006d38 f   WindowsNativeDispatcher.obj
+ 0001:00005d64       Java_sun_nio_fs_WindowsNativeDispatcher_SetFileAttributes0 0000000180006d64 f   WindowsNativeDispatcher.obj
+ 0001:00005d94       Java_sun_nio_fs_WindowsNativeDispatcher_SetFileSecurity0 0000000180006d94 f   WindowsNativeDispatcher.obj
+ 0001:00005dcc       Java_sun_nio_fs_WindowsNativeDispatcher_SetFileTime 0000000180006dcc f   WindowsNativeDispatcher.obj
+ 0001:00005e38       Java_sun_nio_fs_WindowsNativeDispatcher_SetSecurityDescriptorDacl 0000000180006e38 f   WindowsNativeDispatcher.obj
+ 0001:00005e74       Java_sun_nio_fs_WindowsNativeDispatcher_SetSecurityDescriptorOwner 0000000180006e74 f   WindowsNativeDispatcher.obj
+ 0001:00005eac       Java_sun_nio_fs_WindowsNativeDispatcher_SetThreadToken 0000000180006eac f   WindowsNativeDispatcher.obj
+ 0001:00005edc       Java_sun_nio_fs_WindowsNativeDispatcher_initIDs 0000000180006edc f   WindowsNativeDispatcher.obj
+ 0001:00006344       Java_sun_nio_ch_WindowsSelectorImpl_00024SubSelector_poll0 0000000180007344 f   WindowsSelectorImpl.obj
+ 0001:00006624       Java_sun_nio_ch_WindowsSelectorImpl_resetWakeupSocket0 0000000180007624 f   WindowsSelectorImpl.obj
+ 0001:000066dc       Java_sun_nio_ch_WindowsSelectorImpl_setWakeupSocket0 00000001800076dc f   WindowsSelectorImpl.obj
+ 0001:00006700       JNI_OnLoad                 0000000180007700 f   nio_util.obj
+ 0001:000068a0       epoll_close                00000001800078a0 f   wepoll.obj
+ 0001:000069cc       epoll_create1              00000001800079cc f   wepoll.obj
+ 0001:000069f0       epoll_ctl                  00000001800079f0 f   wepoll.obj
+ 0001:00006ac4       epoll_wait                 0000000180007ac4 f   wepoll.obj
+ 0001:0000852f       __WSAFDIsSet               000000018000952f f   ws2_32:WS2_32.dll
+ 0001:00008535       JNU_ThrowByName            0000000180009535 f   java:java.dll
+ 0001:0000853b       JNU_ThrowOutOfMemoryError  000000018000953b f   java:java.dll
+ 0001:00008541       JNU_ThrowIOExceptionWithLastError 0000000180009541 f   java:java.dll
+ 0001:00008547       JNU_ThrowInternalError     0000000180009547 f   java:java.dll
+ 0001:0000854d       Java_sun_security_provider_NativeSeedGenerator_nativeGenerateSeed 000000018000954d f   java:java.dll
+ 0001:00008553       JNU_ThrowIOException       0000000180009553 f   java:java.dll
+ 0001:00008559       JNU_NewObjectByName        0000000180009559 f   java:java.dll
+ 0001:0000855f       NET_ThrowNew               000000018000955f f   net:net.dll
+ 0001:00008565       NET_WinBind                0000000180009565 f   net:net.dll
+ 0001:0000856b       NET_EnableFastTcpLoopbackConnect 000000018000956b f   net:net.dll
+ 0001:00008571       initInetAddressIDs         0000000180009571 f   net:net.dll
+ 0001:00008577       ipv6_available             0000000180009577 f   net:net.dll
+ 0001:0000857d       NET_InetAddressToSockaddr  000000018000957d f   net:net.dll
+ 0001:00008583       NET_SockaddrToInetAddress  0000000180009583 f   net:net.dll
+ 0001:00008589       NET_GetPortFromSockaddr    0000000180009589 f   net:net.dll
+ 0001:0000858f       NET_GetSockOpt             000000018000958f f   net:net.dll
+ 0001:00008595       NET_SetSockOpt             0000000180009595 f   net:net.dll
+ 0001:0000859b       NET_EnableFastTcpLoopback  000000018000959b f   net:net.dll
+ 0001:000085a1       ConvertSidToStringSidW     00000001800095a1 f   advapi32:ADVAPI32.dll
+ 0001:000085a7       ConvertStringSidToSidW     00000001800095a7 f   advapi32:ADVAPI32.dll
+ 0001:000085b0       __GSHandlerCheck           00000001800095b0 f   MSVCRT:gshandler.obj
+ 0001:000085d0       __GSHandlerCheckCommon     00000001800095d0 f   MSVCRT:gshandler.obj
+ 0001:00008640       __security_check_cookie    0000000180009640 f   MSVCRT:amdsecgs.obj
+ 0001:00008660       __raise_securityfailure    0000000180009660 f   MSVCRT:gs_report.obj
+ 0001:00008694       __report_gsfailure         0000000180009694 f   MSVCRT:gs_report.obj
+ 0001:00008768       __report_rangecheckfailure 0000000180009768 f   MSVCRT:gs_report.obj
+ 0001:0000877c       __report_securityfailure   000000018000977c f   MSVCRT:gs_report.obj
+ 0001:00008910       __chkstk                   0000000180009910 f   MSVCRT:chkstk.obj
+ 0001:00008910       _alloca_probe              0000000180009910 f   MSVCRT:chkstk.obj
+ 0001:00008c80       _DllMainCRTStartup         0000000180009c80 f   MSVCRT:dll_dllmain.obj
+ 0001:00008cc0       __security_init_cookie     0000000180009cc0 f   MSVCRT:gs_support.obj
+ 0001:00008d6c       DllMain                    0000000180009d6c f   MSVCRT:dll_dllmain_stub.obj
+ 0001:00008d90       ?__scrt_initialize_type_info@@YAXXZ 0000000180009d90 f   MSVCRT:tncleanup.obj
+ 0001:00008da0       ?__scrt_uninitialize_type_info@@YAXXZ 0000000180009da0 f   MSVCRT:tncleanup.obj
+ 0001:00008dac       __local_stdio_printf_options 0000000180009dac f i MSVCRT:default_local_stdio_options.obj
+ 0001:00008db4       __local_stdio_scanf_options 0000000180009db4 f i MSVCRT:default_local_stdio_options.obj
+ 0001:00008dbc       __scrt_initialize_default_local_stdio_options 0000000180009dbc f   MSVCRT:default_local_stdio_options.obj
+ 0001:00008dd8       __scrt_acquire_startup_lock 0000000180009dd8 f   MSVCRT:utility.obj
+ 0001:00008e14       __scrt_dllmain_after_initialize_c 0000000180009e14 f   MSVCRT:utility.obj
+ 0001:00008e48       __scrt_dllmain_before_initialize_c 0000000180009e48 f   MSVCRT:utility.obj
+ 0001:00008e60       __scrt_dllmain_crt_thread_attach 0000000180009e60 f   MSVCRT:utility.obj
+ 0001:00008e88       __scrt_dllmain_crt_thread_detach 0000000180009e88 f   MSVCRT:utility.obj
+ 0001:00008ea0       __scrt_dllmain_exception_filter 0000000180009ea0 f   MSVCRT:utility.obj
+ 0001:00008f00       __scrt_dllmain_uninitialize_c 0000000180009f00 f   MSVCRT:utility.obj
+ 0001:00008f30       __scrt_dllmain_uninitialize_critical 0000000180009f30 f   MSVCRT:utility.obj
+ 0001:00008f44       __scrt_initialize_crt      0000000180009f44 f   MSVCRT:utility.obj
+ 0001:00008f90       __scrt_initialize_onexit_tables 0000000180009f90 f   MSVCRT:utility.obj
+ 0001:0000901c       __scrt_is_nonwritable_in_current_image 000000018000a01c f   MSVCRT:utility.obj
+ 0001:000090b4       __scrt_release_startup_lock 000000018000a0b4 f   MSVCRT:utility.obj
+ 0001:000090d8       __scrt_uninitialize_crt    000000018000a0d8 f   MSVCRT:utility.obj
+ 0001:00009104       __scrt_get_dyn_tls_init_callback 000000018000a104 f   MSVCRT:dyn_tls_init.obj
+ 0001:0000910c       __crt_debugger_hook        000000018000a10c f   MSVCRT:utility_desktop.obj
+ 0001:00009114       __scrt_fastfail            000000018000a114 f   MSVCRT:utility_desktop.obj
+ 0001:00009260       _RTC_Initialize            000000018000a260 f   MSVCRT:initsect.obj
+ 0001:0000929c       _RTC_Terminate             000000018000a29c f   MSVCRT:initsect.obj
+ 0001:000092d8       __isa_available_init       000000018000a2d8 f   MSVCRT:cpu_disp.obj
+ 0001:00009484       __scrt_is_ucrt_dll_in_use  000000018000a484 f   MSVCRT:ucrt_detection.obj
+ 0001:00009490       TransmitFile               000000018000a490 f   Mswsock:MSWSOCK.dll
+ 0001:00009496       memset                     000000018000a496 f   vcruntime:VCRUNTIME140.dll
+ 0001:0000949c       __C_specific_handler       000000018000a49c f   vcruntime:VCRUNTIME140.dll
+ 0001:000094a2       __std_type_info_destroy_list 000000018000a4a2 f   vcruntime:VCRUNTIME140.dll
+ 0001:000094a8       strlen                     000000018000a4a8 f   ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0001:000094ae       _initterm                  000000018000a4ae f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:000094b4       _initterm_e                000000018000a4b4 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:000094ba       _seh_filter_dll            000000018000a4ba f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:000094c0       _configure_narrow_argv     000000018000a4c0 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:000094c6       _initialize_narrow_environment 000000018000a4c6 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:000094cc       _initialize_onexit_table   000000018000a4cc f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:000094d2       _execute_onexit_table      000000018000a4d2 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:000094d8       _cexit                     000000018000a4d8 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:000094de       memcpy                     000000018000a4de f   vcruntime:VCRUNTIME140.dll
+ 0001:00009500       _guard_dispatch_icall_nop  000000018000a500 f   MSVCRT:guard_dispatch.obj
+ 0001:00009520       _guard_xfg_dispatch_icall_nop 000000018000a520 f   MSVCRT:guard_xfg_dispatch.obj
+ 0002:00000000       __imp_GetSecurityDescriptorDacl 000000018000b000     advapi32:ADVAPI32.dll
+ 0002:00000008       __imp_ConvertStringSidToSidW 000000018000b008     advapi32:ADVAPI32.dll
+ 0002:00000010       __imp_ConvertSidToStringSidW 000000018000b010     advapi32:ADVAPI32.dll
+ 0002:00000018       __imp_LookupPrivilegeValueW 000000018000b018     advapi32:ADVAPI32.dll
+ 0002:00000020       __imp_LookupAccountNameW   000000018000b020     advapi32:ADVAPI32.dll
+ 0002:00000028       __imp_LookupAccountSidW    000000018000b028     advapi32:ADVAPI32.dll
+ 0002:00000030       __imp_SetSecurityDescriptorOwner 000000018000b030     advapi32:ADVAPI32.dll
+ 0002:00000038       __imp_SetSecurityDescriptorDacl 000000018000b038     advapi32:ADVAPI32.dll
+ 0002:00000040       __imp_SetFileSecurityW     000000018000b040     advapi32:ADVAPI32.dll
+ 0002:00000048       __imp_MapGenericMask       000000018000b048     advapi32:ADVAPI32.dll
+ 0002:00000050       __imp_InitializeSecurityDescriptor 000000018000b050     advapi32:ADVAPI32.dll
+ 0002:00000058       __imp_InitializeAcl        000000018000b058     advapi32:ADVAPI32.dll
+ 0002:00000060       __imp_GetTokenInformation  000000018000b060     advapi32:ADVAPI32.dll
+ 0002:00000068       __imp_GetSecurityDescriptorOwner 000000018000b068     advapi32:ADVAPI32.dll
+ 0002:00000070       __imp_GetLengthSid         000000018000b070     advapi32:ADVAPI32.dll
+ 0002:00000078       __imp_GetFileSecurityW     000000018000b078     advapi32:ADVAPI32.dll
+ 0002:00000080       __imp_GetAclInformation    000000018000b080     advapi32:ADVAPI32.dll
+ 0002:00000088       __imp_GetAce               000000018000b088     advapi32:ADVAPI32.dll
+ 0002:00000090       __imp_DuplicateTokenEx     000000018000b090     advapi32:ADVAPI32.dll
+ 0002:00000098       __imp_AdjustTokenPrivileges 000000018000b098     advapi32:ADVAPI32.dll
+ 0002:000000a0       __imp_AddAccessDeniedAceEx 000000018000b0a0     advapi32:ADVAPI32.dll
+ 0002:000000a8       __imp_AddAccessAllowedAceEx 000000018000b0a8     advapi32:ADVAPI32.dll
+ 0002:000000b0       __imp_AccessCheck          000000018000b0b0     advapi32:ADVAPI32.dll
+ 0002:000000b8       __imp_OpenThreadToken      000000018000b0b8     advapi32:ADVAPI32.dll
+ 0002:000000c0       __imp_OpenProcessToken     000000018000b0c0     advapi32:ADVAPI32.dll
+ 0002:000000c8       __imp_SetThreadToken       000000018000b0c8     advapi32:ADVAPI32.dll
+ 0002:000000d0       __imp_RegQueryValueExW     000000018000b0d0     advapi32:ADVAPI32.dll
+ 0002:000000d8       __imp_RegOpenKeyExW        000000018000b0d8     advapi32:ADVAPI32.dll
+ 0002:000000e0       __imp_RegCloseKey          000000018000b0e0     advapi32:ADVAPI32.dll
+ 0002:000000e8       \177ADVAPI32_NULL_THUNK_DATA 000000018000b0e8     advapi32:ADVAPI32.dll
+ 0002:000000f0       __imp_InitializeCriticalSection 000000018000b0f0     kernel32:KERNEL32.dll
+ 0002:000000f8       __imp_AcquireSRWLockShared 000000018000b0f8     kernel32:KERNEL32.dll
+ 0002:00000100       __imp_AcquireSRWLockExclusive 000000018000b100     kernel32:KERNEL32.dll
+ 0002:00000108       __imp_ReleaseSRWLockShared 000000018000b108     kernel32:KERNEL32.dll
+ 0002:00000110       __imp_ReleaseSRWLockExclusive 000000018000b110     kernel32:KERNEL32.dll
+ 0002:00000118       __imp_InitializeSRWLock    000000018000b118     kernel32:KERNEL32.dll
+ 0002:00000120       __imp_GetQueuedCompletionStatusEx 000000018000b120     kernel32:KERNEL32.dll
+ 0002:00000128       __imp_SetLastError         000000018000b128     kernel32:KERNEL32.dll
+ 0002:00000130       __imp_GetHandleInformation 000000018000b130     kernel32:KERNEL32.dll
+ 0002:00000138       __imp_EnterCriticalSection 000000018000b138     kernel32:KERNEL32.dll
+ 0002:00000140       __imp_ReadDirectoryChangesW 000000018000b140     kernel32:KERNEL32.dll
+ 0002:00000148       __imp_CreateHardLinkW      000000018000b148     kernel32:KERNEL32.dll
+ 0002:00000150       __imp_MoveFileExW          000000018000b150     kernel32:KERNEL32.dll
+ 0002:00000158       __imp_CopyFileExW          000000018000b158     kernel32:KERNEL32.dll
+ 0002:00000160       __imp_LocalFree            000000018000b160     kernel32:KERNEL32.dll
+ 0002:00000168       __imp_LocalAlloc           000000018000b168     kernel32:KERNEL32.dll
+ 0002:00000170       __imp_GetCurrentThread     000000018000b170     kernel32:KERNEL32.dll
+ 0002:00000178       __imp_CreateEventW         000000018000b178     kernel32:KERNEL32.dll
+ 0002:00000180       __imp_CancelIo             000000018000b180     kernel32:KERNEL32.dll
+ 0002:00000188       __imp_LeaveCriticalSection 000000018000b188     kernel32:KERNEL32.dll
+ 0002:00000190       __imp_DeleteCriticalSection 000000018000b190     kernel32:KERNEL32.dll
+ 0002:00000198       __imp_InitOnceExecuteOnce  000000018000b198     kernel32:KERNEL32.dll
+ 0002:000001a0       __imp_GetTickCount64       000000018000b1a0     kernel32:KERNEL32.dll
+ 0002:000001a8       __imp_GetModuleHandleW     000000018000b1a8     kernel32:KERNEL32.dll
+ 0002:000001b0       __imp_GetProcAddress       000000018000b1b0     kernel32:KERNEL32.dll
+ 0002:000001b8       __imp_SetFileCompletionNotificationModes 000000018000b1b8     kernel32:KERNEL32.dll
+ 0002:000001c0       __imp_RtlCaptureContext    000000018000b1c0     kernel32:KERNEL32.dll
+ 0002:000001c8       __imp_RtlLookupFunctionEntry 000000018000b1c8     kernel32:KERNEL32.dll
+ 0002:000001d0       __imp_RtlVirtualUnwind     000000018000b1d0     kernel32:KERNEL32.dll
+ 0002:000001d8       __imp_UnhandledExceptionFilter 000000018000b1d8     kernel32:KERNEL32.dll
+ 0002:000001e0       __imp_SetUnhandledExceptionFilter 000000018000b1e0     kernel32:KERNEL32.dll
+ 0002:000001e8       __imp_TerminateProcess     000000018000b1e8     kernel32:KERNEL32.dll
+ 0002:000001f0       __imp_IsProcessorFeaturePresent 000000018000b1f0     kernel32:KERNEL32.dll
+ 0002:000001f8       __imp_QueryPerformanceCounter 000000018000b1f8     kernel32:KERNEL32.dll
+ 0002:00000200       __imp_GetFileInformationByHandle 000000018000b200     kernel32:KERNEL32.dll
+ 0002:00000208       __imp_GetCurrentProcessId  000000018000b208     kernel32:KERNEL32.dll
+ 0002:00000210       __imp_GetCurrentThreadId   000000018000b210     kernel32:KERNEL32.dll
+ 0002:00000218       __imp_GetSystemTimeAsFileTime 000000018000b218     kernel32:KERNEL32.dll
+ 0002:00000220       __imp_DisableThreadLibraryCalls 000000018000b220     kernel32:KERNEL32.dll
+ 0002:00000228       __imp_InitializeSListHead  000000018000b228     kernel32:KERNEL32.dll
+ 0002:00000230       __imp_IsDebuggerPresent    000000018000b230     kernel32:KERNEL32.dll
+ 0002:00000238       __imp_RemoveDirectoryW     000000018000b238     kernel32:KERNEL32.dll
+ 0002:00000240       __imp_SetEndOfFile         000000018000b240     kernel32:KERNEL32.dll
+ 0002:00000248       __imp_SetFileAttributesW   000000018000b248     kernel32:KERNEL32.dll
+ 0002:00000250       __imp_SetFileTime          000000018000b250     kernel32:KERNEL32.dll
+ 0002:00000258       __imp_FindFirstStreamW     000000018000b258     kernel32:KERNEL32.dll
+ 0002:00000260       __imp_FindNextStreamW      000000018000b260     kernel32:KERNEL32.dll
+ 0002:00000268       __imp_CreateSymbolicLinkW  000000018000b268     kernel32:KERNEL32.dll
+ 0002:00000270       __imp_GetVolumePathNameW   000000018000b270     kernel32:KERNEL32.dll
+ 0002:00000278       __imp_GetVolumeInformationW 000000018000b278     kernel32:KERNEL32.dll
+ 0002:00000280       __imp_SetFilePointerEx     000000018000b280     kernel32:KERNEL32.dll
+ 0002:00000288       __imp_CloseHandle          000000018000b288     kernel32:KERNEL32.dll
+ 0002:00000290       __imp_GetLastError         000000018000b290     kernel32:KERNEL32.dll
+ 0002:00000298       __imp_GetSystemInfo        000000018000b298     kernel32:KERNEL32.dll
+ 0002:000002a0       __imp_MapViewOfFile        000000018000b2a0     kernel32:KERNEL32.dll
+ 0002:000002a8       __imp_UnmapViewOfFile      000000018000b2a8     kernel32:KERNEL32.dll
+ 0002:000002b0       __imp_CreateFileMappingA   000000018000b2b0     kernel32:KERNEL32.dll
+ 0002:000002b8       __imp_FlushFileBuffers     000000018000b2b8     kernel32:KERNEL32.dll
+ 0002:000002c0       __imp_GetDiskFreeSpaceW    000000018000b2c0     kernel32:KERNEL32.dll
+ 0002:000002c8       __imp_GetFileSizeEx        000000018000b2c8     kernel32:KERNEL32.dll
+ 0002:000002d0       __imp_LockFileEx           000000018000b2d0     kernel32:KERNEL32.dll
+ 0002:000002d8       __imp_ReadFile             000000018000b2d8     kernel32:KERNEL32.dll
+ 0002:000002e0       __imp_SetFileInformationByHandle 000000018000b2e0     kernel32:KERNEL32.dll
+ 0002:000002e8       __imp_UnlockFileEx         000000018000b2e8     kernel32:KERNEL32.dll
+ 0002:000002f0       __imp_WriteFile            000000018000b2f0     kernel32:KERNEL32.dll
+ 0002:000002f8       __imp_DuplicateHandle      000000018000b2f8     kernel32:KERNEL32.dll
+ 0002:00000300       __imp_GetOverlappedResult  000000018000b300     kernel32:KERNEL32.dll
+ 0002:00000308       __imp_GetCurrentProcess    000000018000b308     kernel32:KERNEL32.dll
+ 0002:00000310       __imp_ReOpenFile           000000018000b310     kernel32:KERNEL32.dll
+ 0002:00000318       __imp_GetLogicalDrives     000000018000b318     kernel32:KERNEL32.dll
+ 0002:00000320       __imp_CreateIoCompletionPort 000000018000b320     kernel32:KERNEL32.dll
+ 0002:00000328       __imp_GetQueuedCompletionStatus 000000018000b328     kernel32:KERNEL32.dll
+ 0002:00000330       __imp_PostQueuedCompletionStatus 000000018000b330     kernel32:KERNEL32.dll
+ 0002:00000338       __imp_FormatMessageW       000000018000b338     kernel32:KERNEL32.dll
+ 0002:00000340       __imp_FlushViewOfFile      000000018000b340     kernel32:KERNEL32.dll
+ 0002:00000348       __imp_SetHandleInformation 000000018000b348     kernel32:KERNEL32.dll
+ 0002:00000350       __imp_CreateDirectoryW     000000018000b350     kernel32:KERNEL32.dll
+ 0002:00000358       __imp_CreateFileW          000000018000b358     kernel32:KERNEL32.dll
+ 0002:00000360       __imp_DeleteFileW          000000018000b360     kernel32:KERNEL32.dll
+ 0002:00000368       __imp_FindClose            000000018000b368     kernel32:KERNEL32.dll
+ 0002:00000370       __imp_FindFirstFileW       000000018000b370     kernel32:KERNEL32.dll
+ 0002:00000378       __imp_FindNextFileW        000000018000b378     kernel32:KERNEL32.dll
+ 0002:00000380       __imp_GetDiskFreeSpaceExW  000000018000b380     kernel32:KERNEL32.dll
+ 0002:00000388       __imp_GetDriveTypeW        000000018000b388     kernel32:KERNEL32.dll
+ 0002:00000390       __imp_GetFileAttributesW   000000018000b390     kernel32:KERNEL32.dll
+ 0002:00000398       __imp_GetFileAttributesExW 000000018000b398     kernel32:KERNEL32.dll
+ 0002:000003a0       __imp_GetFinalPathNameByHandleW 000000018000b3a0     kernel32:KERNEL32.dll
+ 0002:000003a8       __imp_GetFullPathNameW     000000018000b3a8     kernel32:KERNEL32.dll
+ 0002:000003b0       __imp_DeviceIoControl      000000018000b3b0     kernel32:KERNEL32.dll
+ 0002:000003b8       \177KERNEL32_NULL_THUNK_DATA 000000018000b3b8     kernel32:KERNEL32.dll
+ 0002:000003c0       __imp_TransmitFile         000000018000b3c0     Mswsock:MSWSOCK.dll
+ 0002:000003c8       \177MSWSOCK_NULL_THUNK_DATA 000000018000b3c8     Mswsock:MSWSOCK.dll
+ 0002:000003d0       __imp_memset               000000018000b3d0     vcruntime:VCRUNTIME140.dll
+ 0002:000003d8       __imp___C_specific_handler 000000018000b3d8     vcruntime:VCRUNTIME140.dll
+ 0002:000003e0       __imp___std_type_info_destroy_list 000000018000b3e0     vcruntime:VCRUNTIME140.dll
+ 0002:000003e8       __imp_memcpy               000000018000b3e8     vcruntime:VCRUNTIME140.dll
+ 0002:000003f0       \177VCRUNTIME140_NULL_THUNK_DATA 000000018000b3f0     vcruntime:VCRUNTIME140.dll
+ 0002:000003f8       __imp___WSAFDIsSet         000000018000b3f8     ws2_32:WS2_32.dll
+ 0002:00000400       __imp_recvfrom             000000018000b400     ws2_32:WS2_32.dll
+ 0002:00000408       __imp_select               000000018000b408     ws2_32:WS2_32.dll
+ 0002:00000410       __imp_sendto               000000018000b410     ws2_32:WS2_32.dll
+ 0002:00000418       __imp_WSAGetLastError      000000018000b418     ws2_32:WS2_32.dll
+ 0002:00000420       __imp_WSAIoctl             000000018000b420     ws2_32:WS2_32.dll
+ 0002:00000428       __imp_WSARecv              000000018000b428     ws2_32:WS2_32.dll
+ 0002:00000430       __imp_WSASend              000000018000b430     ws2_32:WS2_32.dll
+ 0002:00000438       __imp_ioctlsocket          000000018000b438     ws2_32:WS2_32.dll
+ 0002:00000440       __imp_recv                 000000018000b440     ws2_32:WS2_32.dll
+ 0002:00000448       __imp_send                 000000018000b448     ws2_32:WS2_32.dll
+ 0002:00000450       __imp_WSAEventSelect       000000018000b450     ws2_32:WS2_32.dll
+ 0002:00000458       __imp_connect              000000018000b458     ws2_32:WS2_32.dll
+ 0002:00000460       __imp_accept               000000018000b460     ws2_32:WS2_32.dll
+ 0002:00000468       __imp_getpeername          000000018000b468     ws2_32:WS2_32.dll
+ 0002:00000470       __imp_getsockname          000000018000b470     ws2_32:WS2_32.dll
+ 0002:00000478       __imp_getsockopt           000000018000b478     ws2_32:WS2_32.dll
+ 0002:00000480       __imp_htonl                000000018000b480     ws2_32:WS2_32.dll
+ 0002:00000488       __imp_listen               000000018000b488     ws2_32:WS2_32.dll
+ 0002:00000490       __imp_ntohl                000000018000b490     ws2_32:WS2_32.dll
+ 0002:00000498       __imp_WSAStartup           000000018000b498     ws2_32:WS2_32.dll
+ 0002:000004a0       __imp_WSASocketW           000000018000b4a0     ws2_32:WS2_32.dll
+ 0002:000004a8       __imp_WSAEnumProtocolsW    000000018000b4a8     ws2_32:WS2_32.dll
+ 0002:000004b0       __imp_bind                 000000018000b4b0     ws2_32:WS2_32.dll
+ 0002:000004b8       __imp_closesocket          000000018000b4b8     ws2_32:WS2_32.dll
+ 0002:000004c0       __imp_socket               000000018000b4c0     ws2_32:WS2_32.dll
+ 0002:000004c8       __imp_shutdown             000000018000b4c8     ws2_32:WS2_32.dll
+ 0002:000004d0       __imp_setsockopt           000000018000b4d0     ws2_32:WS2_32.dll
+ 0002:000004d8       \177WS2_32_NULL_THUNK_DATA 000000018000b4d8     ws2_32:WS2_32.dll
+ 0002:000004e0       __imp_malloc               000000018000b4e0     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:000004e8       __imp_free                 000000018000b4e8     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:000004f0       \177api-ms-win-crt-heap-l1-1-0_NULL_THUNK_DATA 000000018000b4f0     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:000004f8       __imp__initterm            000000018000b4f8     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000500       __imp_abort                000000018000b500     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000508       __imp__errno               000000018000b508     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000510       __imp__configure_narrow_argv 000000018000b510     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000518       __imp__initialize_narrow_environment 000000018000b518     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000520       __imp__initterm_e          000000018000b520     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000528       __imp__cexit               000000018000b528     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000530       __imp__execute_onexit_table 000000018000b530     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000538       __imp__seh_filter_dll      000000018000b538     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000540       __imp__initialize_onexit_table 000000018000b540     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000548       \177api-ms-win-crt-runtime-l1-1-0_NULL_THUNK_DATA 000000018000b548     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000550       __imp_strncpy              000000018000b550     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:00000558       __imp_strlen               000000018000b558     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:00000560       __imp_wcslen               000000018000b560     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:00000568       \177api-ms-win-crt-string-l1-1-0_NULL_THUNK_DATA 000000018000b568     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:00000570       __imp_JNU_ThrowOutOfMemoryError 000000018000b570     java:java.dll
+ 0002:00000578       __imp_JNU_NewObjectByName  000000018000b578     java:java.dll
+ 0002:00000580       __imp_JNU_ThrowIOException 000000018000b580     java:java.dll
+ 0002:00000588       __imp_Java_sun_security_provider_NativeSeedGenerator_nativeGenerateSeed 000000018000b588     java:java.dll
+ 0002:00000590       __imp_JNU_ThrowInternalError 000000018000b590     java:java.dll
+ 0002:00000598       __imp_JNU_ThrowIOExceptionWithLastError 000000018000b598     java:java.dll
+ 0002:000005a0       __imp_JNU_ThrowByName      000000018000b5a0     java:java.dll
+ 0002:000005a8       \177java_NULL_THUNK_DATA   000000018000b5a8     java:java.dll
+ 0002:000005b0       __imp_NET_SetSockOpt       000000018000b5b0     net:net.dll
+ 0002:000005b8       __imp_NET_GetSockOpt       000000018000b5b8     net:net.dll
+ 0002:000005c0       __imp_NET_GetPortFromSockaddr 000000018000b5c0     net:net.dll
+ 0002:000005c8       __imp_NET_SockaddrToInetAddress 000000018000b5c8     net:net.dll
+ 0002:000005d0       __imp_NET_InetAddressToSockaddr 000000018000b5d0     net:net.dll
+ 0002:000005d8       __imp_ipv6_available       000000018000b5d8     net:net.dll
+ 0002:000005e0       __imp_initInetAddressIDs   000000018000b5e0     net:net.dll
+ 0002:000005e8       __imp_NET_EnableFastTcpLoopbackConnect 000000018000b5e8     net:net.dll
+ 0002:000005f0       __imp_NET_WinBind          000000018000b5f0     net:net.dll
+ 0002:000005f8       __imp_NET_ThrowNew         000000018000b5f8     net:net.dll
+ 0002:00000600       __imp_NET_EnableFastTcpLoopback 000000018000b600     net:net.dll
+ 0002:00000608       \177net_NULL_THUNK_DATA    000000018000b608     net:net.dll
+ 0002:00000610       __guard_check_icall_fptr   000000018000b610     MSVCRT:guard_support.obj
+ 0002:00000618       __guard_xfg_check_icall_fptr 000000018000b618     MSVCRT:guard_support.obj
+ 0002:00000620       __guard_dispatch_icall_fptr 000000018000b620     MSVCRT:guard_support.obj
+ 0002:00000628       __guard_xfg_dispatch_icall_fptr 000000018000b628     MSVCRT:guard_support.obj
+ 0002:00000630       __guard_xfg_table_dispatch_icall_fptr 000000018000b630     MSVCRT:guard_support.obj
+ 0002:00000638       __castguard_check_failure_os_handled_fptr 000000018000b638     MSVCRT:guard_support.obj
+ 0002:00000640       __guard_memcpy_fptr        000000018000b640     vcruntime:softmemtag.obj
+ 0002:00000648       __xc_a                     000000018000b648     MSVCRT:initializers.obj
+ 0002:00000650       __xc_z                     000000018000b650     MSVCRT:initializers.obj
+ 0002:00000658       __xi_a                     000000018000b658     MSVCRT:initializers.obj
+ 0002:00000660       __xi_z                     000000018000b660     MSVCRT:initializers.obj
+ 0002:00000668       __xp_a                     000000018000b668     MSVCRT:initializers.obj
+ 0002:00000670       __xp_z                     000000018000b670     MSVCRT:initializers.obj
+ 0002:00000678       __xt_a                     000000018000b678     MSVCRT:initializers.obj
+ 0002:00000680       __xt_z                     000000018000b680     MSVCRT:initializers.obj
+ 0002:00000690       ??_C@_07KAIBNCHO@connect@  000000018000b690     DatagramChannelImpl.obj
+ 0002:00000698       ??_C@_0CC@BDDMPFBF@java?1net?1PortUnreachableExcepti@ 000000018000b698     DatagramChannelImpl.obj
+ 0002:000006c0       ??_C@_08HMBBGFHE@recvfrom@ 000000018000b6c0     DatagramChannelImpl.obj
+ 0002:000006cc       ??_C@_06MEPBGKEC@sendto@   000000018000b6cc     DatagramChannelImpl.obj
+ 0002:000006d8       ??_C@_0P@DGIIHHAE@WSARecv?5failed@ 000000018000b6d8     DatagramDispatcher.obj
+ 0002:000006e8       ??_C@_0P@NKOFNKCM@WSASend?5failed@ 000000018000b6e8     DatagramDispatcher.obj
+ 0002:000006f8       ??_C@_0BJ@BDFOFHPL@Ljava?1io?1FileDescriptor?$DL@ 000000018000b6f8     FileChannelImpl.obj
+ 0002:00000714       ??_C@_02ENHFDPNM@fd@       000000018000b714     FileChannelImpl.obj
+ 0002:00000720       ??_C@_0EC@BGNPHEAP@should?5never?5call?5map?5on?5platfo@ 000000018000b720     FileChannelImpl.obj
+ 0002:00000768       ??_C@_0L@DPMFILPJ@Map?5failed@ 000000018000b768     FileChannelImpl.obj
+ 0002:00000778       ??_C@_0N@IGMMIDE@Unmap?5failed@ 000000018000b778     FileChannelImpl.obj
+ 0002:00000788       ??_C@_0BI@ICELLBHO@SetFilePointerEx?5failed@ 000000018000b788     FileChannelImpl.obj
+ 0002:000007a0       ??_C@_0BA@CJMHIODJ@transfer?5failed@ 000000018000b7a0     FileChannelImpl.obj
+ 0002:000007b0       ??_C@_0P@EFDAIKIF@Invalid?5handle@ 000000018000b7b0     FileDispatcherImpl.obj
+ 0002:000007c0       ??_C@_0M@DCKEEFAG@Read?5failed@ 000000018000b7c0     FileDispatcherImpl.obj
+ 0002:000007d0       ??_C@_0M@HPFDGGMC@Seek?5failed@ 000000018000b7d0     FileDispatcherImpl.obj
+ 0002:000007e0       ??_C@_0N@PGCLODBC@Write?5failed@ 000000018000b7e0     FileDispatcherImpl.obj
+ 0002:000007f0       ??_C@_0N@EFKIKJEB@Force?5failed@ 000000018000b7f0     FileDispatcherImpl.obj
+ 0002:00000800       ??_C@_0BC@FODOCFKM@Truncation?5failed@ 000000018000b800     FileDispatcherImpl.obj
+ 0002:00000818       ??_C@_0M@GLCOPFPC@Size?5failed@ 000000018000b818     FileDispatcherImpl.obj
+ 0002:00000828       ??_C@_0M@OOGODMIM@Lock?5failed@ 000000018000b828     FileDispatcherImpl.obj
+ 0002:00000838       ??_C@_0P@MAMCLOFD@Release?5failed@ 000000018000b838     FileDispatcherImpl.obj
+ 0002:00000848       ??_C@_0N@GNNFMAIG@Close?5failed@ 000000018000b848     FileDispatcherImpl.obj
+ 0002:00000858       ??_C@_0BH@OPJFPPPK@DuplicateHandle?5failed@ 000000018000b858     FileDispatcherImpl.obj
+ 0002:00000870       ??_C@_0BG@JDMBHIAK@DirectIO?5setup?5failed@ 000000018000b870     FileDispatcherImpl.obj
+ 0002:00000888       ??_C@_01LELAEKIP@J@        000000018000b888     FileKey.obj
+ 0002:00000890       ??_C@_0BF@GJBBDEBO@dwVolumeSerialNumber@ 000000018000b890     FileKey.obj
+ 0002:000008a8       ??_C@_0P@OJOGHFHE@nFileIndexHigh@ 000000018000b8a8     FileKey.obj
+ 0002:000008b8       ??_C@_0O@HJEFBNI@nFileIndexLow@ 000000018000b8b8     FileKey.obj
+ 0002:000008c8       ??_C@_0CC@EJDNCKME@GetFileInformationByHandle?5fail@ 000000018000b8c8     FileKey.obj
+ 0002:000008f0       ??_C@_0BH@MPHCPCAM@java?1io?1FileDescriptor@ 000000018000b8f0     IOUtil.obj
+ 0002:00000908       ??_C@_01JPJNBJEM@I@        000000018000b908     IOUtil.obj
+ 0002:0000090c       ??_C@_06NCGDPKCC@handle@   000000018000b90c     IOUtil.obj
+ 0002:00000918       ??_C@_0BC@PPBACNOJ@Read?1write?5failed@ 000000018000b918     IOUtil.obj
+ 0002:00000930       ??_C@_0M@PBPOCKDG@ioctlsocket@ 000000018000b930     IOUtil.obj
+ 0002:00000940       ??_C@_0M@KMFGCEDE@recv?5failed@ 000000018000b940     IOUtil.obj
+ 0002:00000950       ??_C@_0M@EADLIJBM@send?5failed@ 000000018000b950     IOUtil.obj
+ 0002:00000960       ??_C@_0CB@EANIAHBH@sun?1nio?1ch?1Iocp$CompletionStatu@ 000000018000b960     Iocp.obj
+ 0002:00000984       ??_C@_05KKCIMGE@error@     000000018000b984     Iocp.obj
+ 0002:00000990       ??_C@_0BB@LMCKIICB@bytesTransferred@ 000000018000b990     Iocp.obj
+ 0002:000009a8       ??_C@_0O@HHOLMKBG@completionKey@ 000000018000b9a8     Iocp.obj
+ 0002:000009b8       ??_C@_0L@GFMJGGB@overlapped@ 000000018000b9b8     Iocp.obj
+ 0002:000009c8       ??_C@_0BO@HNKCMKLP@CreateIoCompletionPort?5failed@ 000000018000b9c8     Iocp.obj
+ 0002:000009e8       ??_C@_0CB@GOEOMHMA@GetQueuedCompletionStatus?5faile@ 000000018000b9e8     Iocp.obj
+ 0002:00000a10       ??_C@_0BL@IDOBBHMP@PostQueuedCompletionStatus@ 000000018000ba10     Iocp.obj
+ 0002:00000a30       ??_C@_0N@MNOMAIIN@Flush?5failed@ 000000018000ba30     MappedMemoryUtils.obj
+ 0002:00000a40       ??_C@_0BL@HBNNAPLM@java?1net?1InetSocketAddress@ 000000018000ba40     Net.obj
+ 0002:00000a60       ??_C@_0BL@KCCEIBDI@?$CILjava?1net?1InetAddress?$DLI?$CJV@ 000000018000ba60     Net.obj
+ 0002:00000a7c       ??_C@_06FALKBLGB@?$DMinit?$DO@ 000000018000ba7c     Net.obj
+ 0002:00000a84       ??_C@_06HBELJPBO@socket@   000000018000ba84     Net.obj
+ 0002:00000a90       ??_C@_0N@JOEJINBO@fastLoopback@ 000000018000ba90     Net.obj
+ 0002:00000aa0       ??_C@_04NPNJNMMP@bind@     000000018000baa0     Net.obj
+ 0002:00000aa8       ??_C@_06OODDLKLE@listen@   000000018000baa8     Net.obj
+ 0002:00000ab0       ??_C@_0O@BMGFIIHF@Accept?5failed@ 000000018000bab0     Net.obj
+ 0002:00000ac0       ??_C@_0M@ODFENJLC@getsockname@ 000000018000bac0     Net.obj
+ 0002:00000ad0       ??_C@_0L@DEFCDCGF@getsockopt@ 000000018000bad0     Net.obj
+ 0002:00000ae0       ??_C@_0N@GIECLHOG@setsocketopt@ 000000018000bae0     Net.obj
+ 0002:00000af0       ??_C@_0L@CKHNIFCM@setsockopt@ 000000018000baf0     Net.obj
+ 0002:00000b00       ??_C@_0CI@LHHOJOJM@setsocketopt?5to?5block?5or?5unbloc@ 000000018000bb00     Net.obj
+ 0002:00000b28       ??_C@_08FIACBBDA@shutdown@ 000000018000bb28     Net.obj
+ 0002:00000b34       ??_C@_06LGNCCACI@select@   000000018000bb34     Net.obj
+ 0002:00000b40       ??_C@_0BB@KKIOKPBC@Connection?5reset@ 000000018000bb40     SocketDispatcher.obj
+ 0002:00000b58       ??_C@_0CB@LJKAIJOC@sun?1net?1ConnectionResetExceptio@ 000000018000bb58     SocketDispatcher.obj
+ 0002:00000b80       ??_C@_0BD@MOAOKNAP@Vector?5read?5failed@ 000000018000bb80     SocketDispatcher.obj
+ 0002:00000b98       ??_C@_0BJ@FJAMCHKE@Connection?5reset?5by?5peer@ 000000018000bb98     SocketDispatcher.obj
+ 0002:00000bb8       ??_C@_0BE@IPALPBFO@Vector?5write?5failed@ 000000018000bbb8     SocketDispatcher.obj
+ 0002:00000bd0       ??_C@_0BE@EFPANNNH@Socket?5close?5failed@ 000000018000bbd0     SocketDispatcher.obj
+ 0002:00000be8       ??_C@_0BN@BEOHNNJC@Unix?5domain?5path?5not?5present@ 000000018000bbe8     UnixDomainSockets.obj
+ 0002:00000c08       ??_C@_0BJ@IJNLNPKI@java?1net?1SocketException@ 000000018000bc08     UnixDomainSockets.obj
+ 0002:00000c28       ??_C@_0BK@HNBAHHNO@Unix?5domain?5path?5too?5long@ 000000018000bc28     UnixDomainSockets.obj
+ 0002:00000c48       ??_C@_0L@DCBIFDBE@WSASocketW@ 000000018000bc48     UnixDomainSockets.obj
+ 0002:00000c58       ??_C@_0BF@CMKNLFPM@epoll_create1?5failed@ 000000018000bc58     WEPollNatives.obj
+ 0002:00000c70       ??_C@_0BC@POABAMPF@epoll_wait?5failed@ 000000018000bc70     WEPollNatives.obj
+ 0002:00000c88       ??_C@_0BA@KDJDNLHD@ReadFile?5failed@ 000000018000bc88     WindowsAsynchronousFileChannelImpl.obj
+ 0002:00000c98       ??_C@_0BB@IBAPLIEE@WriteFile?5failed@ 000000018000bc98     WindowsAsynchronousFileChannelImpl.obj
+ 0002:00000cb0       ??_C@_0BA@MECHHPMI@LockFile?5failed@ 000000018000bcb0     WindowsAsynchronousFileChannelImpl.obj
+ 0002:00000cc0       ??_C@_0O@FPJGNADN@socket?5failed@ 000000018000bcc0     WindowsAsynchronousServerSocketChannelImpl.obj
+ 0002:00000cd0       ??_C@_0BA@PBEMOOLP@WSAIoctl?5failed@ 000000018000bcd0     WindowsAsynchronousServerSocketChannelImpl.obj
+ 0002:00000ce0       ??_C@_0BA@CMPAPNB@AcceptEx?5failed@ 000000018000bce0     WindowsAsynchronousServerSocketChannelImpl.obj
+ 0002:00000cf0       ??_C@_0BC@PAEKIADO@setsockopt?5failed@ 000000018000bcf0     WindowsAsynchronousServerSocketChannelImpl.obj
+ 0002:00000d08       ??_C@_0BD@FFLNFFAC@closesocket?5failed@ 000000018000bd08     WindowsAsynchronousServerSocketChannelImpl.obj
+ 0002:00000d20       ??_C@_0BB@COIIDLME@ConnectEx?5failed@ 000000018000bd20     WindowsAsynchronousSocketChannelImpl.obj
+ 0002:00000d38       ??_C@_0BA@GMHHDNNI@shutdown?5failed@ 000000018000bd38     WindowsAsynchronousSocketChannelImpl.obj
+ 0002:00000d48       ??_C@_04PFANPMCN@?$CII?$CJV@ 000000018000bd48     WindowsNativeDispatcher.obj
+ 0002:00000d50       ??_C@_0BM@FOMEEEOI@sun?1nio?1fs?1WindowsException@ 000000018000bd50     WindowsNativeDispatcher.obj
+ 0002:00000d70       ??_C@_0CN@IAHHKCCP@sun?1nio?1fs?1WindowsNativeDispatc@ 000000018000bd70     WindowsNativeDispatcher.obj
+ 0002:00000da0       ??_C@_0BD@JFADHEFE@Ljava?1lang?1String?$DL@ 000000018000bda0     WindowsNativeDispatcher.obj
+ 0002:00000db4       ??_C@_04MEMAJGDJ@name@     000000018000bdb4     WindowsNativeDispatcher.obj
+ 0002:00000dc0       ??_C@_0L@HNMJPKNA@attributes@ 000000018000bdc0     WindowsNativeDispatcher.obj
+ 0002:00000dd0       ??_C@_0CP@OGPMEFOM@sun?1nio?1fs?1WindowsNativeDispatc@ 000000018000bdd0     WindowsNativeDispatcher.obj
+ 0002:00000e00       ??_C@_0DF@OBLOOIFM@sun?1nio?1fs?1WindowsNativeDispatc@ 000000018000be00     WindowsNativeDispatcher.obj
+ 0002:00000e38       ??_C@_0P@BFNHNOMJ@fileSystemName@ 000000018000be38     WindowsNativeDispatcher.obj
+ 0002:00000e48       ??_C@_0L@HCGAGGAJ@volumeName@ 000000018000be48     WindowsNativeDispatcher.obj
+ 0002:00000e58       ??_C@_0BD@ILMPNPNH@volumeSerialNumber@ 000000018000be58     WindowsNativeDispatcher.obj
+ 0002:00000e6c       ??_C@_05GECEPKB@flags@     000000018000be6c     WindowsNativeDispatcher.obj
+ 0002:00000e78       ??_C@_0DB@OGAJBKPO@sun?1nio?1fs?1WindowsNativeDispatc@ 000000018000be78     WindowsNativeDispatcher.obj
+ 0002:00000eb0       ??_C@_0BD@LDNCHAFG@freeBytesAvailable@ 000000018000beb0     WindowsNativeDispatcher.obj
+ 0002:00000ec8       ??_C@_0BD@FIEGHADN@totalNumberOfBytes@ 000000018000bec8     WindowsNativeDispatcher.obj
+ 0002:00000ee0       ??_C@_0BH@DLDLDEPI@totalNumberOfFreeBytes@ 000000018000bee0     WindowsNativeDispatcher.obj
+ 0002:00000ef8       ??_C@_0P@EEANGJCF@bytesPerSector@ 000000018000bef8     WindowsNativeDispatcher.obj
+ 0002:00000f08       ??_C@_0CL@IEKIAJIE@sun?1nio?1fs?1WindowsNativeDispatc@ 000000018000bf08     WindowsNativeDispatcher.obj
+ 0002:00000f34       ??_C@_06LKIIGAOE@domain@   000000018000bf34     WindowsNativeDispatcher.obj
+ 0002:00000f3c       ??_C@_03MMGHDJKG@use@      000000018000bf3c     WindowsNativeDispatcher.obj
+ 0002:00000f40       ??_C@_0DC@CMOGENGN@sun?1nio?1fs?1WindowsNativeDispatc@ 000000018000bf40     WindowsNativeDispatcher.obj
+ 0002:00000f78       ??_C@_08BCFBCIIE@aceCount@ 000000018000bf78     WindowsNativeDispatcher.obj
+ 0002:00000f88       ??_C@_0DE@MGDINMHA@sun?1nio?1fs?1WindowsNativeDispatc@ 000000018000bf88     WindowsNativeDispatcher.obj
+ 0002:00000fc0       ??_C@_0CC@NMODGIKH@Unable?5to?5allocate?5LUID?5structu@ 000000018000bfc0     WindowsNativeDispatcher.obj
+ 0002:00000fe8       ??_C@_0BI@COMCEALI@GetFullPathNameW?5failed@ 000000018000bfe8     WindowsNativeDispatcher.obj
+ 0002:00001000       ??_C@_0CB@DJOGFDBC@native?5memory?5allocation?5failur@ 000000018000c000     WindowsNativeDispatcher.obj
+ 0002:00001028       ??_C@_0CB@BLMDNHEM@GetFinalPathNameByHandleW?5faile@ 000000018000c028     WindowsNativeDispatcher.obj
+ 0002:00001050       ??_C@_0O@IFFBAKPD@Select?5failed@ 000000018000c050     WindowsSelectorImpl.obj
+ 0002:00001060       ??_C@_1CG@MIHFGBDO@?$AA?2?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AA?2?$AAA?$AAf?$AAd?$AA?2?$AAW?$AAe?$AAp@ 000000018000c060     wepoll.obj
+ 0002:00001088       ??_C@_1BE@GJOFHIHD@?$AAn?$AAt?$AAd?$AAl?$AAl?$AA?4?$AAd?$AAl?$AAl@ 000000018000c088     wepoll.obj
+ 0002:000010a0       ??_C@_0BB@BIKHJNEF@NtCancelIoFileEx@ 000000018000c0a0     wepoll.obj
+ 0002:000010b8       ??_C@_0N@KPMLACHP@NtCreateFile@ 000000018000c0b8     wepoll.obj
+ 0002:000010c8       ??_C@_0BD@JHDPIODG@NtCreateKeyedEvent@ 000000018000c0c8     wepoll.obj
+ 0002:000010e0       ??_C@_0BG@PCMBHBNE@NtDeviceIoControlFile@ 000000018000c0e0     wepoll.obj
+ 0002:000010f8       ??_C@_0BE@EHEKCOOF@NtReleaseKeyedEvent@ 000000018000c0f8     wepoll.obj
+ 0002:00001110       ??_C@_0BE@KJOMDIDG@NtWaitForKeyedEvent@ 000000018000c110     wepoll.obj
+ 0002:00001128       ??_C@_0BG@NFNCIOML@RtlNtStatusToDosError@ 000000018000c128     wepoll.obj
+ 0002:00001150       _pDefaultRawDllMain        000000018000c150     MSVCRT:dll_dllmain.obj
+ 0002:00001150       _pRawDllMain               000000018000c150     MSVCRT:dll_dllmain.obj
+ 0002:00001160       __xmm@ffffffffffffffffffffffffffffffff 000000018000c160     MSVCRT:utility.obj
+ 0002:00001170       _load_config_used          000000018000c170     MSVCRT:loadcfg.obj
+ 0002:00001380       __volatile_metadata        000000018000c380     <linker-defined>
+ 0002:000016c0       __rtc_iaa                  000000018000c6c0     MSVCRT:initsect.obj
+ 0002:000016c8       __rtc_izz                  000000018000c6c8     MSVCRT:initsect.obj
+ 0002:000016d0       __rtc_taa                  000000018000c6d0     MSVCRT:initsect.obj
+ 0002:000016d8       __rtc_tzz                  000000018000c6d8     MSVCRT:initsect.obj
+ 0002:00004cf0       __IMPORT_DESCRIPTOR_WS2_32 000000018000fcf0     ws2_32:WS2_32.dll
+ 0002:00004d04       __IMPORT_DESCRIPTOR_java   000000018000fd04     java:java.dll
+ 0002:00004d18       __IMPORT_DESCRIPTOR_net    000000018000fd18     net:net.dll
+ 0002:00004d2c       __IMPORT_DESCRIPTOR_ADVAPI32 000000018000fd2c     advapi32:ADVAPI32.dll
+ 0002:00004d40       __IMPORT_DESCRIPTOR_MSWSOCK 000000018000fd40     Mswsock:MSWSOCK.dll
+ 0002:00004d54       __IMPORT_DESCRIPTOR_KERNEL32 000000018000fd54     kernel32:KERNEL32.dll
+ 0002:00004d68       __IMPORT_DESCRIPTOR_VCRUNTIME140 000000018000fd68     vcruntime:VCRUNTIME140.dll
+ 0002:00004d7c       __IMPORT_DESCRIPTOR_api-ms-win-crt-heap-l1-1-0 000000018000fd7c     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:00004d90       __IMPORT_DESCRIPTOR_api-ms-win-crt-string-l1-1-0 000000018000fd90     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:00004da4       __IMPORT_DESCRIPTOR_api-ms-win-crt-runtime-l1-1-0 000000018000fda4     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00004db8       __NULL_IMPORT_DESCRIPTOR   000000018000fdb8     ws2_32:WS2_32.dll
+ 0003:00000060       __security_cookie_complement 0000000180012060     MSVCRT:gs_cookie.obj
+ 0003:00000068       __security_cookie          0000000180012068     MSVCRT:gs_cookie.obj
+ 0003:00000070       __scrt_native_dllmain_reason 0000000180012070     MSVCRT:utility.obj
+ 0003:00000078       __isa_available            0000000180012078     MSVCRT:cpu_disp.obj
+ 0003:0000007c       __isa_enabled              000000018001207c     MSVCRT:cpu_disp.obj
+ 0003:00000080       __memset_fast_string_threshold 0000000180012080     MSVCRT:cpu_disp.obj
+ 0003:00000088       __memset_nt_threshold      0000000180012088     MSVCRT:cpu_disp.obj
+ 0003:00000090       __scrt_ucrt_dll_is_in_use  0000000180012090     MSVCRT:ucrt_stubs.obj
+ 0003:00000a20       ?__type_info_root_node@@3U__type_info_node@@A 0000000180012a20     MSVCRT:tncleanup.obj
+ 0003:00000a30       ?_OptionsStorage@?1??__local_stdio_printf_options@@9@4_KA 0000000180012a30     MSVCRT:default_local_stdio_options.obj
+ 0003:00000a38       ?_OptionsStorage@?1??__local_stdio_scanf_options@@9@4_KA 0000000180012a38     MSVCRT:default_local_stdio_options.obj
+ 0003:00000a40       __scrt_current_native_startup_state 0000000180012a40     MSVCRT:utility.obj
+ 0003:00000a48       __scrt_native_startup_lock 0000000180012a48     MSVCRT:utility.obj
+ 0003:00000a88       __scrt_debugger_hook_flag  0000000180012a88     MSVCRT:utility_desktop.obj
+ 0003:00000a8c       __favor                    0000000180012a8c     MSVCRT:cpu_disp.obj
+ 0003:00000a90       __dyn_tls_init_callback    0000000180012a90     <common>
+
+ entry point at        0001:00008c80
+
+ Static symbols
+
+ 0000:fffea000       .debug$S                   0000000180000000     nio.exp
+ 0000:fffea000       .debug$S                   0000000180000000     vcruntime:VCRUNTIME140.dll
+ 0000:fffea000       .debug$S                   0000000180000000     vcruntime:VCRUNTIME140.dll
+ 0000:fffea000       .debug$S                   0000000180000000     vcruntime:VCRUNTIME140.dll
+ 0000:fffea000       .debug$S                   0000000180000000     vcruntime:VCRUNTIME140.dll
+ 0000:fffea000       .debug$S                   0000000180000000     vcruntime:VCRUNTIME140.dll
+ 0000:fffea000       .debug$S                   0000000180000000     vcruntime:VCRUNTIME140.dll
+ 0000:fffea000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0000:fffea000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0000:fffea000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:fffea000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:fffea000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:fffea000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:fffea000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:fffea000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:fffea000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:fffea000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:fffea000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:fffea000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:fffea000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:fffea000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:fffea000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:fffea000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:fffea000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0000:fffea000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0000:fffea000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0000:fffea000       .debug$S                   0000000180000000     Mswsock:MSWSOCK.dll
+ 0000:fffea000       .debug$S                   0000000180000000     advapi32:ADVAPI32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     advapi32:ADVAPI32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     advapi32:ADVAPI32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     advapi32:ADVAPI32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     advapi32:ADVAPI32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     advapi32:ADVAPI32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     advapi32:ADVAPI32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     advapi32:ADVAPI32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     advapi32:ADVAPI32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     advapi32:ADVAPI32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     advapi32:ADVAPI32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     advapi32:ADVAPI32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     advapi32:ADVAPI32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     advapi32:ADVAPI32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     advapi32:ADVAPI32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     advapi32:ADVAPI32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     advapi32:ADVAPI32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     advapi32:ADVAPI32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     advapi32:ADVAPI32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     advapi32:ADVAPI32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     advapi32:ADVAPI32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     advapi32:ADVAPI32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     advapi32:ADVAPI32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     advapi32:ADVAPI32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     advapi32:ADVAPI32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     advapi32:ADVAPI32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     advapi32:ADVAPI32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     advapi32:ADVAPI32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     advapi32:ADVAPI32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     ws2_32:WS2_32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     ws2_32:WS2_32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     ws2_32:WS2_32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     ws2_32:WS2_32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     ws2_32:WS2_32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     ws2_32:WS2_32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     ws2_32:WS2_32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     ws2_32:WS2_32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     ws2_32:WS2_32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     ws2_32:WS2_32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     ws2_32:WS2_32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     ws2_32:WS2_32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     ws2_32:WS2_32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     ws2_32:WS2_32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     ws2_32:WS2_32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     ws2_32:WS2_32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     ws2_32:WS2_32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     ws2_32:WS2_32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     ws2_32:WS2_32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     ws2_32:WS2_32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     ws2_32:WS2_32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     ws2_32:WS2_32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     ws2_32:WS2_32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     ws2_32:WS2_32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     ws2_32:WS2_32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     ws2_32:WS2_32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     ws2_32:WS2_32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     ws2_32:WS2_32.dll
+ 0000:fffea000       .debug$S                   0000000180000000     java:java.dll
+ 0000:fffea000       .debug$S                   0000000180000000     java:java.dll
+ 0000:fffea000       .debug$S                   0000000180000000     java:java.dll
+ 0000:fffea000       .debug$S                   0000000180000000     java:java.dll
+ 0000:fffea000       .debug$S                   0000000180000000     java:java.dll
+ 0000:fffea000       .debug$S                   0000000180000000     java:java.dll
+ 0000:fffea000       .debug$S                   0000000180000000     java:java.dll
+ 0000:fffea000       .debug$S                   0000000180000000     net:net.dll
+ 0000:fffea000       .debug$S                   0000000180000000     net:net.dll
+ 0000:fffea000       .debug$S                   0000000180000000     net:net.dll
+ 0000:fffea000       .debug$S                   0000000180000000     net:net.dll
+ 0000:fffea000       .debug$S                   0000000180000000     net:net.dll
+ 0000:fffea000       .debug$S                   0000000180000000     net:net.dll
+ 0000:fffea000       .debug$S                   0000000180000000     net:net.dll
+ 0000:fffea000       .debug$S                   0000000180000000     net:net.dll
+ 0000:fffea000       .debug$S                   0000000180000000     net:net.dll
+ 0000:fffea000       .debug$S                   0000000180000000     net:net.dll
+ 0000:fffea000       .debug$S                   0000000180000000     net:net.dll
+ 0001:00002fe0       setGroupSourceReqOption    0000000180003fe0 f   Net.obj
+ 0001:0000630c       throwWindowsException      000000018000730c f   WindowsNativeDispatcher.obj
+ 0001:00006728       afd_create_device_handle   0000000180007728 f   wepoll.obj
+ 0001:00006820       epoll__create              0000000180007820 f   wepoll.obj
+ 0001:00006ba0       err__map_win_error_to_errno 0000000180007ba0 f   wepoll.obj
+ 0001:00006fd8       err_check_handle           0000000180007fd8 f   wepoll.obj
+ 0001:00007024       err_set_win_error          0000000180008024 f   wepoll.obj
+ 0001:0000704c       init                       000000018000804c f   wepoll.obj
+ 0001:00007084       init__once_callback        0000000180008084 f   wepoll.obj
+ 0001:00007130       nt_global_init             0000000180008130 f   wepoll.obj
+ 0001:00007228       poll_group__new            0000000180008228 f   wepoll.obj
+ 0001:000072d4       port__ctl_add              00000001800082d4 f   wepoll.obj
+ 0001:000074cc       port__feed_events          00000001800084cc f   wepoll.obj
+ 0001:0000762c       port_ctl                   000000018000862c f   wepoll.obj
+ 0001:00007794       port_delete                0000000180008794 f   wepoll.obj
+ 0001:0000785c       port_new                   000000018000885c f   wepoll.obj
+ 0001:00007944       port_wait                  0000000180008944 f   wepoll.obj
+ 0001:00007b40       sock__delete               0000000180008b40 f   wepoll.obj
+ 0001:00007cb4       sock_update                0000000180008cb4 f   wepoll.obj
+ 0001:00007ed8       tree_add                   0000000180008ed8 f   wepoll.obj
+ 0001:00008090       tree_del                   0000000180009090 f   wepoll.obj
+ 0001:000083e8       ts_tree_find_and_ref       00000001800093e8 f   wepoll.obj
+ 0001:00008448       ws_get_base_socket         0000000180009448 f   wepoll.obj
+ 0001:00008630       $$000000                   0000000180009630     MSVCRT:amdsecgs.obj
+ 0001:00008818       capture_current_context    0000000180009818 f   MSVCRT:gs_report.obj
+ 0001:00008888       capture_previous_context   0000000180009888 f   MSVCRT:gs_report.obj
+ 0001:00008900       $$000000                   0000000180009900     MSVCRT:chkstk.obj
+ 0001:00008960       ?dllmain_crt_dispatch@@YAHQEAUHINSTANCE__@@KQEAX@Z 0000000180009960 f   MSVCRT:dll_dllmain.obj
+ 0001:000089b0       ?dllmain_crt_process_attach@@YAHQEAUHINSTANCE__@@QEAX@Z 00000001800099b0 f   MSVCRT:dll_dllmain.obj
+ 0001:00008ac8       ?dllmain_crt_process_detach@@YAH_N@Z 0000000180009ac8 f   MSVCRT:dll_dllmain.obj
+ 0001:00008b4c       ?dllmain_dispatch@@YAHQEAUHINSTANCE__@@KQEAX@Z 0000000180009b4c f   MSVCRT:dll_dllmain.obj
+ 0001:000094f0       $$000000                   000000018000a4f0     MSVCRT:guard_dispatch.obj
+ 0001:00009510       $$000000                   000000018000a510     MSVCRT:guard_xfg_dispatch.obj
+ 0001:00009526       ?fin$0@?0??dllmain_crt_process_attach@@YAHQEAUHINSTANCE__@@QEAX@Z@4HA 000000018000a526 f   MSVCRT:dll_dllmain.obj
+ 0001:0000953d       ?fin$0@?0??dllmain_crt_process_detach@@YAH_N@Z@4HA 000000018000a53d f   MSVCRT:dll_dllmain.obj
+ 0001:00009556       ?fin$1@?0??dllmain_crt_process_detach@@YAH_N@Z@4HA 000000018000a556 f   MSVCRT:dll_dllmain.obj
+ 0001:0000956a       ?filt$0@?0??dllmain_dispatch@@YAHQEAUHINSTANCE__@@KQEAX@Z@4HA 000000018000a56a f   MSVCRT:dll_dllmain.obj
+ 0001:000095a0       __scrt_is_nonwritable_in_current_image$filt$0 000000018000a5a0 f   MSVCRT:utility.obj
+ 0002:00001140       GS_ExceptionPointers       000000018000c140     MSVCRT:gs_report.obj
+ 0002:000016e0       $unwind$purgeOutstandingICMP 000000018000c6e0     DatagramChannelImpl.obj
+ 0002:00001700       $unwind$Java_sun_nio_ch_DatagramChannelImpl_disconnect0 000000018000c700     DatagramChannelImpl.obj
+ 0002:00001714       $unwind$Java_sun_nio_ch_DatagramChannelImpl_receive0 000000018000c714     DatagramChannelImpl.obj
+ 0002:0000172c       $unwind$Java_sun_nio_ch_DatagramChannelImpl_send0 000000018000c72c     DatagramChannelImpl.obj
+ 0002:0000172c       $unwind$Java_sun_nio_ch_UnixDomainSockets_socket0 000000018000c72c     UnixDomainSockets.obj
+ 0002:0000172c       $unwind$Java_sun_nio_ch_WindowsAsynchronousFileChannelImpl_lockFile 000000018000c72c     WindowsAsynchronousFileChannelImpl.obj
+ 0002:00001738       $unwind$Java_sun_nio_ch_DatagramDispatcher_read0 000000018000c738     DatagramDispatcher.obj
+ 0002:0000174c       $unwind$Java_sun_nio_ch_DatagramDispatcher_readv0 000000018000c74c     DatagramDispatcher.obj
+ 0002:0000174c       $unwind$Java_sun_nio_ch_SocketDispatcher_readv0 000000018000c74c     SocketDispatcher.obj
+ 0002:00001764       $unwind$Java_sun_nio_ch_DatagramDispatcher_write0 000000018000c764     DatagramDispatcher.obj
+ 0002:00001778       $unwind$Java_sun_nio_ch_DatagramDispatcher_writev0 000000018000c778     DatagramDispatcher.obj
+ 0002:00001790       $unwind$Java_sun_nio_ch_FileChannelImpl_map0 000000018000c790     FileChannelImpl.obj
+ 0002:000017ac       $unwind$Java_sun_nio_ch_FileChannelImpl_unmap0 000000018000c7ac     FileChannelImpl.obj
+ 0002:000017ac       $unwind$Java_sun_nio_ch_FileDispatcherImpl_close0 000000018000c7ac     FileDispatcherImpl.obj
+ 0002:000017ac       $unwind$Java_sun_nio_ch_FileDispatcherImpl_force0 000000018000c7ac     FileDispatcherImpl.obj
+ 0002:000017ac       $unwind$Java_sun_nio_ch_FileDispatcherImpl_size0 000000018000c7ac     FileDispatcherImpl.obj
+ 0002:000017ac       $unwind$Java_sun_nio_ch_Iocp_postQueuedCompletionStatus 000000018000c7ac     Iocp.obj
+ 0002:000017ac       $unwind$Java_sun_nio_ch_Net_available 000000018000c7ac     Net.obj
+ 0002:000017ac       $unwind$Java_sun_nio_ch_SocketDispatcher_close0 000000018000c7ac     SocketDispatcher.obj
+ 0002:000017ac       $unwind$Java_sun_nio_ch_WEPoll_wait 000000018000c7ac     WEPollNatives.obj
+ 0002:000017ac       $unwind$Java_sun_nio_ch_WindowsAsynchronousServerSocketChannelImpl_closesocket0 000000018000c7ac     WindowsAsynchronousServerSocketChannelImpl.obj
+ 0002:000017ac       $unwind$Java_sun_nio_ch_WindowsAsynchronousSocketChannelImpl_closesocket0 000000018000c7ac     WindowsAsynchronousSocketChannelImpl.obj
+ 0002:000017ac       $unwind$Java_sun_nio_ch_WindowsAsynchronousSocketChannelImpl_shutdown0 000000018000c7ac     WindowsAsynchronousSocketChannelImpl.obj
+ 0002:000017ac       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_CancelIo 000000018000c7ac     WindowsNativeDispatcher.obj
+ 0002:000017ac       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_ConvertStringSidToSid0 000000018000c7ac     WindowsNativeDispatcher.obj
+ 0002:000017ac       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_CreateHardLink0 000000018000c7ac     WindowsNativeDispatcher.obj
+ 0002:000017ac       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_CreateSymbolicLink0 000000018000c7ac     WindowsNativeDispatcher.obj
+ 0002:000017ac       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_DeleteFile0 000000018000c7ac     WindowsNativeDispatcher.obj
+ 0002:000017ac       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_FindClose 000000018000c7ac     WindowsNativeDispatcher.obj
+ 0002:000017ac       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_GetAce 000000018000c7ac     WindowsNativeDispatcher.obj
+ 0002:000017ac       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_GetFileAttributesEx0 000000018000c7ac     WindowsNativeDispatcher.obj
+ 0002:000017ac       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_GetFileInformationByHandle 000000018000c7ac     WindowsNativeDispatcher.obj
+ 0002:000017ac       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_GetFileSizeEx 000000018000c7ac     WindowsNativeDispatcher.obj
+ 0002:000017ac       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_GetSecurityDescriptorOwner 000000018000c7ac     WindowsNativeDispatcher.obj
+ 0002:000017ac       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_InitializeAcl 000000018000c7ac     WindowsNativeDispatcher.obj
+ 0002:000017ac       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_InitializeSecurityDescriptor 000000018000c7ac     WindowsNativeDispatcher.obj
+ 0002:000017ac       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_MoveFileEx0 000000018000c7ac     WindowsNativeDispatcher.obj
+ 0002:000017ac       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_OpenProcessToken 000000018000c7ac     WindowsNativeDispatcher.obj
+ 0002:000017ac       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_OpenThreadToken 000000018000c7ac     WindowsNativeDispatcher.obj
+ 0002:000017ac       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_PostQueuedCompletionStatus 000000018000c7ac     WindowsNativeDispatcher.obj
+ 0002:000017ac       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_RemoveDirectory0 000000018000c7ac     WindowsNativeDispatcher.obj
+ 0002:000017ac       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_SetEndOfFile 000000018000c7ac     WindowsNativeDispatcher.obj
+ 0002:000017ac       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_SetFileAttributes0 000000018000c7ac     WindowsNativeDispatcher.obj
+ 0002:000017ac       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_SetFileSecurity0 000000018000c7ac     WindowsNativeDispatcher.obj
+ 0002:000017ac       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_SetSecurityDescriptorDacl 000000018000c7ac     WindowsNativeDispatcher.obj
+ 0002:000017ac       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_SetSecurityDescriptorOwner 000000018000c7ac     WindowsNativeDispatcher.obj
+ 0002:000017ac       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_SetThreadToken 000000018000c7ac     WindowsNativeDispatcher.obj
+ 0002:000017ac       $unwind$throwWindowsException 000000018000c7ac     WindowsNativeDispatcher.obj
+ 0002:000017ac       $unwind$err_check_handle   000000018000c7ac     wepoll.obj
+ 0002:000017ac       $unwind$err_set_win_error  000000018000c7ac     wepoll.obj
+ 0002:000017ac       $unwind$nt_global_init     000000018000c7ac     wepoll.obj
+ 0002:000017ac       $unwind$__raise_securityfailure 000000018000c7ac     MSVCRT:gs_report.obj
+ 0002:000017ac       $unwind$__scrt_initialize_crt 000000018000c7ac     MSVCRT:utility.obj
+ 0002:000017ac       $unwind$__scrt_initialize_onexit_tables 000000018000c7ac     MSVCRT:utility.obj
+ 0002:000017ac       $unwind$__scrt_release_startup_lock 000000018000c7ac     MSVCRT:utility.obj
+ 0002:000017ac       $unwind$__scrt_uninitialize_crt 000000018000c7ac     MSVCRT:utility.obj
+ 0002:000017b4       $unwind$Java_sun_nio_ch_FileChannelImpl_transferTo0 000000018000c7b4     FileChannelImpl.obj
+ 0002:000017c8       $unwind$Java_sun_nio_ch_FileChannelImpl_initIDs 000000018000c7c8     FileChannelImpl.obj
+ 0002:000017c8       $unwind$Java_sun_nio_ch_FileDispatcherImpl_lock0 000000018000c7c8     FileDispatcherImpl.obj
+ 0002:000017c8       $unwind$Java_sun_nio_ch_FileDispatcherImpl_release0 000000018000c7c8     FileDispatcherImpl.obj
+ 0002:000017d8       $unwind$Java_sun_nio_ch_FileDispatcherImpl_duplicateHandle 000000018000c7d8     FileDispatcherImpl.obj
+ 0002:000017d8       $unwind$Java_sun_nio_ch_FileDispatcherImpl_read0 000000018000c7d8     FileDispatcherImpl.obj
+ 0002:000017d8       $unwind$Java_sun_nio_ch_Net_setInterface4 000000018000c7d8     Net.obj
+ 0002:000017e4       $unwind$Java_sun_nio_ch_FileDispatcherImpl_pread0 000000018000c7e4     FileDispatcherImpl.obj
+ 0002:000017e4       $unwind$Java_sun_nio_ch_FileDispatcherImpl_pwrite0 000000018000c7e4     FileDispatcherImpl.obj
+ 0002:000017e4       $unwind$Java_sun_nio_ch_FileDispatcherImpl_write0 000000018000c7e4     FileDispatcherImpl.obj
+ 0002:000017f4       $unwind$Java_sun_nio_ch_FileDispatcherImpl_readv0 000000018000c7f4     FileDispatcherImpl.obj
+ 0002:0000180c       $unwind$Java_sun_nio_ch_FileDispatcherImpl_writev0 000000018000c80c     FileDispatcherImpl.obj
+ 0002:00001828       $unwind$Java_sun_nio_ch_FileDispatcherImpl_seek0 000000018000c828     FileDispatcherImpl.obj
+ 0002:00001828       $unwind$Java_sun_nio_ch_FileDispatcherImpl_truncate0 000000018000c828     FileDispatcherImpl.obj
+ 0002:00001828       $unwind$Java_sun_nio_ch_FileKey_initIDs 000000018000c828     FileKey.obj
+ 0002:00001828       $unwind$Java_sun_nio_ch_IOUtil_initIDs 000000018000c828     IOUtil.obj
+ 0002:00001828       $unwind$Java_sun_nio_ch_Iocp_createIoCompletionPort 000000018000c828     Iocp.obj
+ 0002:00001828       $unwind$Java_sun_nio_ch_Iocp_initIDs 000000018000c828     Iocp.obj
+ 0002:00001828       $unwind$Java_sun_nio_ch_Net_initIDs 000000018000c828     Net.obj
+ 0002:00001828       $unwind$Java_sun_nio_ch_Net_listen 000000018000c828     Net.obj
+ 0002:00001828       $unwind$Java_sun_nio_ch_Net_shutdown 000000018000c828     Net.obj
+ 0002:00001828       $unwind$Java_sun_nio_ch_WEPoll_create 000000018000c828     WEPollNatives.obj
+ 0002:00001828       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_ConvertSidToStringSid 000000018000c828     WindowsNativeDispatcher.obj
+ 0002:00001828       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_CreateEvent 000000018000c828     WindowsNativeDispatcher.obj
+ 0002:00001828       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_CreateIoCompletionPort 000000018000c828     WindowsNativeDispatcher.obj
+ 0002:00001828       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_FindFirstFile1 000000018000c828     WindowsNativeDispatcher.obj
+ 0002:00001828       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_GetFileAttributes0 000000018000c828     WindowsNativeDispatcher.obj
+ 0002:00001828       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_GetLogicalDrives 000000018000c828     WindowsNativeDispatcher.obj
+ 0002:00001828       $unwind$_RTC_Initialize    000000018000c828     MSVCRT:initsect.obj
+ 0002:00001828       $unwind$_RTC_Terminate     000000018000c828     MSVCRT:initsect.obj
+ 0002:00001834       $unwind$Java_sun_nio_ch_FileDispatcherImpl_setDirect0 000000018000c834     FileDispatcherImpl.obj
+ 0002:00001844       $unwind$Java_sun_nio_ch_FileKey_init 000000018000c844     FileKey.obj
+ 0002:00001858       $unwind$convertLongReturnVal 000000018000c858     IOUtil.obj
+ 0002:00001858       $unwind$convertReturnVal   000000018000c858     IOUtil.obj
+ 0002:00001858       $unwind$Java_sun_nio_ch_Net_isIPv6Available0 000000018000c858     Net.obj
+ 0002:00001858       $unwind$Java_sun_nio_ch_WindowsSelectorImpl_setWakeupSocket0 000000018000c858     WindowsSelectorImpl.obj
+ 0002:00001858       $unwind$JNI_OnLoad         000000018000c858     nio_util.obj
+ 0002:00001858       $unwind$epoll_create1      000000018000c858     wepoll.obj
+ 0002:00001858       $unwind$init               000000018000c858     wepoll.obj
+ 0002:00001858       $unwind$__scrt_initialize_default_local_stdio_options 000000018000c858     MSVCRT:default_local_stdio_options.obj
+ 0002:00001858       $unwind$?dllmain_crt_dispatch@@YAHQEAUHINSTANCE__@@KQEAX@Z 000000018000c858     MSVCRT:dll_dllmain.obj
+ 0002:00001858       $unwind$DllMain            000000018000c858     MSVCRT:dll_dllmain_stub.obj
+ 0002:00001858       $unwind$__report_rangecheckfailure 000000018000c858     MSVCRT:gs_report.obj
+ 0002:00001858       $unwind$__GSHandlerCheck   000000018000c858     MSVCRT:gshandler.obj
+ 0002:00001858       $unwind$__scrt_acquire_startup_lock 000000018000c858     MSVCRT:utility.obj
+ 0002:00001858       $unwind$__scrt_dllmain_after_initialize_c 000000018000c858     MSVCRT:utility.obj
+ 0002:00001858       $unwind$__scrt_dllmain_before_initialize_c 000000018000c858     MSVCRT:utility.obj
+ 0002:00001858       $unwind$__scrt_dllmain_crt_thread_attach 000000018000c858     MSVCRT:utility.obj
+ 0002:00001858       $unwind$__scrt_dllmain_crt_thread_detach 000000018000c858     MSVCRT:utility.obj
+ 0002:00001858       $unwind$__scrt_dllmain_uninitialize_c 000000018000c858     MSVCRT:utility.obj
+ 0002:00001858       $unwind$__scrt_dllmain_uninitialize_critical 000000018000c858     MSVCRT:utility.obj
+ 0002:00001860       $unwind$Java_sun_nio_ch_IOUtil_write1 000000018000c860     IOUtil.obj
+ 0002:0000186c       $unwind$Java_sun_nio_ch_IOUtil_drain 000000018000c86c     IOUtil.obj
+ 0002:00001884       $unwind$Java_sun_nio_ch_IOUtil_configureBlocking 000000018000c884     IOUtil.obj
+ 0002:00001884       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_FindNextFile 000000018000c884     WindowsNativeDispatcher.obj
+ 0002:00001884       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_LookupPrivilegeValue0 000000018000c884     WindowsNativeDispatcher.obj
+ 0002:00001884       $unwind$port_new           000000018000c884     wepoll.obj
+ 0002:00001884       $unwind$ts_tree_find_and_ref 000000018000c884     wepoll.obj
+ 0002:00001884       $unwind$_DllMainCRTStartup 000000018000c884     MSVCRT:dll_dllmain.obj
+ 0002:00001894       $unwind$Java_sun_nio_ch_Iocp_getQueuedCompletionStatus 000000018000c894     Iocp.obj
+ 0002:00001894       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_GetQueuedCompletionStatus0 000000018000c894     WindowsNativeDispatcher.obj
+ 0002:000018a0       $unwind$Java_sun_nio_ch_Iocp_getErrorMessage 000000018000c8a0     Iocp.obj
+ 0002:000018a0       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_FormatMessage 000000018000c8a0     WindowsNativeDispatcher.obj
+ 0002:000018b8       $unwind$Java_java_nio_MappedMemoryUtils_force0 000000018000c8b8     MappedMemoryUtils.obj
+ 0002:000018b8       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_initIDs 000000018000c8b8     WindowsNativeDispatcher.obj
+ 0002:000018b8       $unwind$epoll_ctl          000000018000c8b8     wepoll.obj
+ 0002:000018b8       $unwind$epoll_wait         000000018000c8b8     wepoll.obj
+ 0002:000018b8       $unwind$poll_group__new    000000018000c8b8     wepoll.obj
+ 0002:000018b8       $unwind$port__feed_events  000000018000c8b8     wepoll.obj
+ 0002:000018b8       $unwind$port_ctl           000000018000c8b8     wepoll.obj
+ 0002:000018d0       $unwind$Java_sun_nio_ch_Net_socket0 000000018000c8d0     Net.obj
+ 0002:000018e0       $unwind$Java_sun_nio_ch_Net_bind0 000000018000c8e0     Net.obj
+ 0002:000018f4       $unwind$Java_sun_nio_ch_Net_connect0 000000018000c8f4     Net.obj
+ 0002:00001914       $unwind$Java_sun_nio_ch_Net_accept 000000018000c914     Net.obj
+ 0002:0000192c       $unwind$Java_sun_nio_ch_Net_localInetAddress 000000018000c92c     Net.obj
+ 0002:0000192c       $unwind$Java_sun_nio_ch_Net_localPort 000000018000c92c     Net.obj
+ 0002:0000192c       $unwind$Java_sun_nio_ch_Net_remoteInetAddress 000000018000c92c     Net.obj
+ 0002:0000192c       $unwind$Java_sun_nio_ch_Net_remotePort 000000018000c92c     Net.obj
+ 0002:0000193c       $unwind$Java_sun_nio_ch_Net_getIntOption0 000000018000c93c     Net.obj
+ 0002:0000194c       $unwind$Java_sun_nio_ch_Net_setIntOption0 000000018000c94c     Net.obj
+ 0002:00001958       $unwind$Java_sun_nio_ch_Net_poll 000000018000c958     Net.obj
+ 0002:00001978       $unwind$Java_sun_nio_ch_Net_pollConnect 000000018000c978     Net.obj
+ 0002:00001994       $unwind$Java_sun_nio_ch_Net_sendOOB 000000018000c994     Net.obj
+ 0002:0000199c       $unwind$Java_sun_nio_ch_Net_discardOOB 000000018000c99c     Net.obj
+ 0002:000019b4       $unwind$Java_sun_nio_ch_Net_joinOrDrop4 000000018000c9b4     Net.obj
+ 0002:000019d0       $unwind$Java_sun_nio_ch_Net_blockOrUnblock4 000000018000c9d0     Net.obj
+ 0002:000019e8       $unwind$Java_sun_nio_ch_Net_joinOrDrop6 000000018000c9e8     Net.obj
+ 0002:000019fc       $unwind$Java_sun_nio_ch_Net_blockOrUnblock6 000000018000c9fc     Net.obj
+ 0002:000019fc       $unwind$Java_sun_nio_ch_WindowsAsynchronousFileChannelImpl_readFile 000000018000c9fc     WindowsAsynchronousFileChannelImpl.obj
+ 0002:000019fc       $unwind$Java_sun_nio_ch_WindowsAsynchronousFileChannelImpl_writeFile 000000018000c9fc     WindowsAsynchronousFileChannelImpl.obj
+ 0002:000019fc       $unwind$Java_sun_nio_ch_WindowsAsynchronousServerSocketChannelImpl_updateAcceptContext 000000018000c9fc     WindowsAsynchronousServerSocketChannelImpl.obj
+ 0002:000019fc       $unwind$Java_sun_nio_ch_WindowsAsynchronousSocketChannelImpl_updateConnectContext 000000018000c9fc     WindowsAsynchronousSocketChannelImpl.obj
+ 0002:000019fc       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_AddAccessAllowedAceEx 000000018000c9fc     WindowsNativeDispatcher.obj
+ 0002:000019fc       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_AddAccessDeniedAceEx 000000018000c9fc     WindowsNativeDispatcher.obj
+ 0002:000019fc       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_CopyFileEx0 000000018000c9fc     WindowsNativeDispatcher.obj
+ 0002:000019fc       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_DuplicateTokenEx 000000018000c9fc     WindowsNativeDispatcher.obj
+ 0002:000019fc       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_GetFileSecurity0 000000018000c9fc     WindowsNativeDispatcher.obj
+ 0002:000019fc       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_GetOverlappedResult 000000018000c9fc     WindowsNativeDispatcher.obj
+ 0002:000019fc       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_GetSecurityDescriptorDacl 000000018000c9fc     WindowsNativeDispatcher.obj
+ 0002:000019fc       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_GetTokenInformation 000000018000c9fc     WindowsNativeDispatcher.obj
+ 0002:00001a04       $unwind$Java_sun_nio_ch_Net_getInterface4 000000018000ca04     Net.obj
+ 0002:00001a04       $unwind$Java_sun_nio_ch_Net_getInterface6 000000018000ca04     Net.obj
+ 0002:00001a04       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_CreateDirectory0 000000018000ca04     WindowsNativeDispatcher.obj
+ 0002:00001a04       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_ReadDirectoryChangesW 000000018000ca04     WindowsNativeDispatcher.obj
+ 0002:00001a0c       $unwind$Java_sun_nio_ch_Net_setInterface6 000000018000ca0c     Net.obj
+ 0002:00001a14       $unwind$setGroupSourceReqOption 000000018000ca14     Net.obj
+ 0002:00001a30       $unwind$Java_sun_nio_fs_RegistryFileTypeDetector_queryStringValue 000000018000ca30     RegistryFileTypeDetector.obj
+ 0002:00001a48       $unwind$Java_sun_nio_ch_SocketDispatcher_read0 000000018000ca48     SocketDispatcher.obj
+ 0002:00001a54       $unwind$Java_sun_nio_ch_SocketDispatcher_write0 000000018000ca54     SocketDispatcher.obj
+ 0002:00001a68       $unwind$Java_sun_nio_ch_SocketDispatcher_writev0 000000018000ca68     SocketDispatcher.obj
+ 0002:00001a80       $unwind$sockaddrToUnixAddressBytes 000000018000ca80     UnixDomainSockets.obj
+ 0002:00001a94       $unwind$unixSocketAddressToSockaddr 000000018000ca94     UnixDomainSockets.obj
+ 0002:00001aac       $unwind$Java_sun_nio_ch_UnixDomainSockets_init 000000018000caac     UnixDomainSockets.obj
+ 0002:00001ac4       $unwind$Java_sun_nio_ch_UnixDomainSockets_bind0 000000018000cac4     UnixDomainSockets.obj
+ 0002:00001ac4       $unwind$Java_sun_nio_ch_UnixDomainSockets_connect0 000000018000cac4     UnixDomainSockets.obj
+ 0002:00001adc       $unwind$Java_sun_nio_ch_UnixDomainSockets_accept0 000000018000cadc     UnixDomainSockets.obj
+ 0002:00001af8       $unwind$Java_sun_nio_ch_UnixDomainSockets_localAddress0 000000018000caf8     UnixDomainSockets.obj
+ 0002:00001b0c       $unwind$Java_sun_nio_ch_WEPoll_ctl 000000018000cb0c     WEPollNatives.obj
+ 0002:00001b14       $unwind$Java_sun_nio_ch_WindowsAsynchronousServerSocketChannelImpl_initIDs 000000018000cb14     WindowsAsynchronousServerSocketChannelImpl.obj
+ 0002:00001b14       $unwind$Java_sun_nio_ch_WindowsAsynchronousSocketChannelImpl_initIDs 000000018000cb14     WindowsAsynchronousSocketChannelImpl.obj
+ 0002:00001b2c       $unwind$Java_sun_nio_ch_WindowsAsynchronousServerSocketChannelImpl_accept0 000000018000cb2c     WindowsAsynchronousServerSocketChannelImpl.obj
+ 0002:00001b2c       $unwind$Java_sun_nio_ch_WindowsAsynchronousSocketChannelImpl_read0 000000018000cb2c     WindowsAsynchronousSocketChannelImpl.obj
+ 0002:00001b40       $unwind$Java_sun_nio_ch_WindowsAsynchronousSocketChannelImpl_connect0 000000018000cb40     WindowsAsynchronousSocketChannelImpl.obj
+ 0002:00001b54       $unwind$Java_sun_nio_ch_WindowsAsynchronousSocketChannelImpl_write0 000000018000cb54     WindowsAsynchronousSocketChannelImpl.obj
+ 0002:00001b68       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_CreateFile0 000000018000cb68     WindowsNativeDispatcher.obj
+ 0002:00001b68       $unwind$ws_get_base_socket 000000018000cb68     wepoll.obj
+ 0002:00001b74       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_DeviceIoControlGetReparsePoint 000000018000cb74     WindowsNativeDispatcher.obj
+ 0002:00001b74       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_DeviceIoControlSetSparse 000000018000cb74     WindowsNativeDispatcher.obj
+ 0002:00001b7c       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_FindFirstFile0 000000018000cb7c     WindowsNativeDispatcher.obj
+ 0002:00001b98       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_FindFirstStream0 000000018000cb98     WindowsNativeDispatcher.obj
+ 0002:00001bb4       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_FindNextStream 000000018000cbb4     WindowsNativeDispatcher.obj
+ 0002:00001bcc       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_SetFileTime 000000018000cbcc     WindowsNativeDispatcher.obj
+ 0002:00001bd8       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_GetVolumeInformation0 000000018000cbd8     WindowsNativeDispatcher.obj
+ 0002:00001bf0       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_GetDiskFreeSpaceEx0 000000018000cbf0     WindowsNativeDispatcher.obj
+ 0002:00001bfc       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_GetDiskFreeSpace0 000000018000cbfc     WindowsNativeDispatcher.obj
+ 0002:00001c08       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_GetVolumePathName0 000000018000cc08     WindowsNativeDispatcher.obj
+ 0002:00001c20       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_GetAclInformation0 000000018000cc20     WindowsNativeDispatcher.obj
+ 0002:00001c34       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_LookupAccountSid0 000000018000cc34     WindowsNativeDispatcher.obj
+ 0002:00001c50       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_LookupAccountName0 000000018000cc50     WindowsNativeDispatcher.obj
+ 0002:00001c64       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_AdjustTokenPrivileges 000000018000cc64     WindowsNativeDispatcher.obj
+ 0002:00001c74       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_AccessCheck 000000018000cc74     WindowsNativeDispatcher.obj
+ 0002:00001c8c       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_GetFinalPathNameByHandle 000000018000cc8c     WindowsNativeDispatcher.obj
+ 0002:00001c8c       $unwind$Java_sun_nio_fs_WindowsNativeDispatcher_GetFullPathName0 000000018000cc8c     WindowsNativeDispatcher.obj
+ 0002:00001cac       $unwind$Java_sun_nio_ch_WindowsSelectorImpl_resetWakeupSocket0 000000018000ccac     WindowsSelectorImpl.obj
+ 0002:00001cc4       $unwind$Java_sun_nio_ch_WindowsSelectorImpl_00024SubSelector_poll0 000000018000ccc4     WindowsSelectorImpl.obj
+ 0002:00001cec       $unwind$epoll_close        000000018000ccec     wepoll.obj
+ 0002:00001cec       $unwind$port_delete        000000018000ccec     wepoll.obj
+ 0002:00001cec       $unwind$__scrt_dllmain_exception_filter 000000018000ccec     MSVCRT:utility.obj
+ 0002:00001d00       $unwind$afd_create_device_handle 000000018000cd00     wepoll.obj
+ 0002:00001d14       $unwind$port_wait          000000018000cd14     wepoll.obj
+ 0002:00001d34       $unwind$tree_del           000000018000cd34     wepoll.obj
+ 0002:00001d40       $unwind$epoll__create      000000018000cd40     wepoll.obj
+ 0002:00001d4c       $unwind$init__once_callback 000000018000cd4c     wepoll.obj
+ 0002:00001d5c       $unwind$sock_update        000000018000cd5c     wepoll.obj
+ 0002:00001d70       $unwind$port__ctl_add      000000018000cd70     wepoll.obj
+ 0002:00001d8c       $unwind$sock__delete       000000018000cd8c     wepoll.obj
+ 0002:00001da8       $unwind$__GSHandlerCheckCommon 000000018000cda8     MSVCRT:gshandler.obj
+ 0002:00001db0       $xdatasym                  000000018000cdb0     MSVCRT:amdsecgs.obj
+ 0002:00001db4       $unwind$__report_securityfailure 000000018000cdb4     MSVCRT:gs_report.obj
+ 0002:00001dbc       $unwind$__report_gsfailure 000000018000cdbc     MSVCRT:gs_report.obj
+ 0002:00001dc4       $unwind$capture_current_context 000000018000cdc4     MSVCRT:gs_report.obj
+ 0002:00001dd0       $unwind$capture_previous_context 000000018000cdd0     MSVCRT:gs_report.obj
+ 0002:00001de0       $xdatasym                  000000018000cde0     MSVCRT:chkstk.obj
+ 0002:00001de8       $unwind$?dllmain_crt_process_attach@@YAHQEAUHINSTANCE__@@QEAX@Z 000000018000cde8     MSVCRT:dll_dllmain.obj
+ 0002:00001e24       $unwind$?fin$0@?0??dllmain_crt_process_attach@@YAHQEAUHINSTANCE__@@QEAX@Z@4HA 000000018000ce24     MSVCRT:dll_dllmain.obj
+ 0002:00001e24       $unwind$?fin$0@?0??dllmain_crt_process_detach@@YAH_N@Z@4HA 000000018000ce24     MSVCRT:dll_dllmain.obj
+ 0002:00001e24       $unwind$?fin$1@?0??dllmain_crt_process_detach@@YAH_N@Z@4HA 000000018000ce24     MSVCRT:dll_dllmain.obj
+ 0002:00001e2c       $unwind$?dllmain_crt_process_detach@@YAH_N@Z 000000018000ce2c     MSVCRT:dll_dllmain.obj
+ 0002:00001e80       $unwind$?dllmain_dispatch@@YAHQEAUHINSTANCE__@@KQEAX@Z 000000018000ce80     MSVCRT:dll_dllmain.obj
+ 0002:00001ea8       $unwind$?filt$0@?0??dllmain_dispatch@@YAHQEAUHINSTANCE__@@KQEAX@Z@4HA 000000018000cea8     MSVCRT:dll_dllmain.obj
+ 0002:00001eb0       $unwind$__security_init_cookie 000000018000ceb0     MSVCRT:gs_support.obj
+ 0002:00001ebc       $unwind$__scrt_is_nonwritable_in_current_image 000000018000cebc     MSVCRT:utility.obj
+ 0002:00001edc       $unwind$__scrt_is_nonwritable_in_current_image$filt$0 000000018000cedc     MSVCRT:utility.obj
+ 0002:00001ee4       $unwind$__scrt_fastfail    000000018000cee4     MSVCRT:utility_desktop.obj
+ 0002:00001ef4       $unwind$__isa_available_init 000000018000cef4     MSVCRT:cpu_disp.obj
+ 0002:00001f08       $xdatasym                  000000018000cf08     MSVCRT:guard_dispatch.obj
+ 0002:00001f10       $xdatasym                  000000018000cf10     MSVCRT:guard_xfg_dispatch.obj
+ 0002:00001f20       .edata                     000000018000cf20     nio.exp
+ 0002:00001f48       rgpv                       000000018000cf48     nio.exp
+ 0002:00002278       rgszName                   000000018000d278     nio.exp
+ 0002:000025a8       rgwOrd                     000000018000d5a8     nio.exp
+ 0002:00002740       szName                     000000018000d740     nio.exp
+ 0002:00002748       $N00001                    000000018000d748     nio.exp
+ 0002:00002753       $N00002                    000000018000d753     nio.exp
+ 0002:0000277a       $N00003                    000000018000d77a     nio.exp
+ 0002:000027a4       $N00004                    000000018000d7a4     nio.exp
+ 0002:000027ca       $N00005                    000000018000d7ca     nio.exp
+ 0002:000027f2       $N00006                    000000018000d7f2     nio.exp
+ 0002:00002822       $N00007                    000000018000d822     nio.exp
+ 0002:0000284f       $N00008                    000000018000d84f     nio.exp
+ 0002:00002879       $N00009                    000000018000d879     nio.exp
+ 0002:000028a2       $N00010                    000000018000d8a2     nio.exp
+ 0002:000028cc       $N00011                    000000018000d8cc     nio.exp
+ 0002:000028f6       $N00012                    000000018000d8f6     nio.exp
+ 0002:00002921       $N00013                    000000018000d921     nio.exp
+ 0002:00002949       $N00014                    000000018000d949     nio.exp
+ 0002:0000296e       $N00015                    000000018000d96e     nio.exp
+ 0002:000029a5       $N00016                    000000018000d9a5     nio.exp
+ 0002:000029d1       $N00017                    000000018000d9d1     nio.exp
+ 0002:000029f8       $N00018                    000000018000d9f8     nio.exp
+ 0002:00002a22       $N00019                    000000018000da22     nio.exp
+ 0002:00002a55       $N00020                    000000018000da55     nio.exp
+ 0002:00002a7f       $N00021                    000000018000da7f     nio.exp
+ 0002:00002aa8       $N00022                    000000018000daa8     nio.exp
+ 0002:00002ad2       $N00023                    000000018000dad2     nio.exp
+ 0002:00002afd       $N00024                    000000018000dafd     nio.exp
+ 0002:00002b26       $N00025                    000000018000db26     nio.exp
+ 0002:00002b50       $N00026                    000000018000db50     nio.exp
+ 0002:00002b7c       $N00027                    000000018000db7c     nio.exp
+ 0002:00002ba5       $N00028                    000000018000dba5     nio.exp
+ 0002:00002bd3       $N00029                    000000018000dbd3     nio.exp
+ 0002:00002bfc       $N00030                    000000018000dbfc     nio.exp
+ 0002:00002c29       $N00031                    000000018000dc29     nio.exp
+ 0002:00002c53       $N00032                    000000018000dc53     nio.exp
+ 0002:00002c7e       $N00033                    000000018000dc7e     nio.exp
+ 0002:00002c9b       $N00034                    000000018000dc9b     nio.exp
+ 0002:00002cbb       $N00035                    000000018000dcbb     nio.exp
+ 0002:00002ce4       $N00036                    000000018000dce4     nio.exp
+ 0002:00002d01       $N00037                    000000018000dd01     nio.exp
+ 0002:00002d1e       $N00038                    000000018000dd1e     nio.exp
+ 0002:00002d3d       $N00039                    000000018000dd3d     nio.exp
+ 0002:00002d5b       $N00040                    000000018000dd5b     nio.exp
+ 0002:00002d7e       $N00041                    000000018000dd7e     nio.exp
+ 0002:00002d9e       $N00042                    000000018000dd9e     nio.exp
+ 0002:00002dbc       $N00043                    000000018000ddbc     nio.exp
+ 0002:00002dd8       $N00044                    000000018000ddd8     nio.exp
+ 0002:00002e04       $N00045                    000000018000de04     nio.exp
+ 0002:00002e29       $N00046                    000000018000de29     nio.exp
+ 0002:00002e58       $N00047                    000000018000de58     nio.exp
+ 0002:00002e75       $N00048                    000000018000de75     nio.exp
+ 0002:00002ea5       $N00049                    000000018000dea5     nio.exp
+ 0002:00002ed0       $N00050                    000000018000ded0     nio.exp
+ 0002:00002efc       $N00051                    000000018000defc     nio.exp
+ 0002:00002f2d       $N00052                    000000018000df2d     nio.exp
+ 0002:00002f60       $N00053                    000000018000df60     nio.exp
+ 0002:00002f93       $N00054                    000000018000df93     nio.exp
+ 0002:00002fc6       $N00055                    000000018000dfc6     nio.exp
+ 0002:00002ffd       $N00056                    000000018000dffd     nio.exp
+ 0002:00003030       $N00057                    000000018000e030     nio.exp
+ 0002:00003066       $N00058                    000000018000e066     nio.exp
+ 0002:00003097       $N00059                    000000018000e097     nio.exp
+ 0002:000030cb       $N00060                    000000018000e0cb     nio.exp
+ 0002:000030ff       $N00061                    000000018000e0ff     nio.exp
+ 0002:0000311a       $N00062                    000000018000e11a     nio.exp
+ 0002:00003138       $N00063                    000000018000e138     nio.exp
+ 0002:00003152       $N00064                    000000018000e152     nio.exp
+ 0002:00003176       $N00065                    000000018000e176     nio.exp
+ 0002:0000319a       $N00066                    000000018000e19a     nio.exp
+ 0002:000031ca       $N00067                    000000018000e1ca     nio.exp
+ 0002:000031f5       $N00068                    000000018000e1f5     nio.exp
+ 0002:00003230       $N00069                    000000018000e230     nio.exp
+ 0002:0000324d       $N00070                    000000018000e24d     nio.exp
+ 0002:0000326c       $N00071                    000000018000e26c     nio.exp
+ 0002:0000328e       $N00072                    000000018000e28e     nio.exp
+ 0002:000032b0       $N00073                    000000018000e2b0     nio.exp
+ 0002:000032d2       $N00074                    000000018000e2d2     nio.exp
+ 0002:000032ee       $N00075                    000000018000e2ee     nio.exp
+ 0002:0000331b       $N00076                    000000018000e31b     nio.exp
+ 0002:00003340       $N00077                    000000018000e340     nio.exp
+ 0002:0000336a       $N00078                    000000018000e36a     nio.exp
+ 0002:0000338a       $N00079                    000000018000e38a     nio.exp
+ 0002:000033aa       $N00080                    000000018000e3aa     nio.exp
+ 0002:000033c5       $N00081                    000000018000e3c5     nio.exp
+ 0002:000033ea       $N00082                    000000018000e3ea     nio.exp
+ 0002:00003408       $N00083                    000000018000e408     nio.exp
+ 0002:00003421       $N00084                    000000018000e421     nio.exp
+ 0002:00003441       $N00085                    000000018000e441     nio.exp
+ 0002:00003463       $N00086                    000000018000e463     nio.exp
+ 0002:00003484       $N00087                    000000018000e484     nio.exp
+ 0002:000034a5       $N00088                    000000018000e4a5     nio.exp
+ 0002:000034c5       $N00089                    000000018000e4c5     nio.exp
+ 0002:000034e7       $N00090                    000000018000e4e7     nio.exp
+ 0002:00003508       $N00091                    000000018000e508     nio.exp
+ 0002:0000352e       $N00092                    000000018000e52e     nio.exp
+ 0002:0000354d       $N00093                    000000018000e54d     nio.exp
+ 0002:00003569       $N00094                    000000018000e569     nio.exp
+ 0002:0000358b       $N00095                    000000018000e58b     nio.exp
+ 0002:000035ad       $N00096                    000000018000e5ad     nio.exp
+ 0002:000035cf       $N00097                    000000018000e5cf     nio.exp
+ 0002:00003604       $N00098                    000000018000e604     nio.exp
+ 0002:00003621       $N00099                    000000018000e621     nio.exp
+ 0002:0000363d       $N00100                    000000018000e63d     nio.exp
+ 0002:00003665       $N00101                    000000018000e665     nio.exp
+ 0002:0000368c       $N00102                    000000018000e68c     nio.exp
+ 0002:000036b4       $N00103                    000000018000e6b4     nio.exp
+ 0002:000036dc       $N00104                    000000018000e6dc     nio.exp
+ 0002:00003705       $N00105                    000000018000e705     nio.exp
+ 0002:0000372f       $N00106                    000000018000e72f     nio.exp
+ 0002:00003757       $N00107                    000000018000e757     nio.exp
+ 0002:00003782       $N00108                    000000018000e782     nio.exp
+ 0002:000037a9       $N00109                    000000018000e7a9     nio.exp
+ 0002:000037d9       $N00110                    000000018000e7d9     nio.exp
+ 0002:00003803       $N00111                    000000018000e803     nio.exp
+ 0002:00003820       $N00112                    000000018000e820     nio.exp
+ 0002:0000383e       $N00113                    000000018000e83e     nio.exp
+ 0002:00003859       $N00114                    000000018000e859     nio.exp
+ 0002:0000387b       $N00115                    000000018000e87b     nio.exp
+ 0002:0000389c       $N00116                    000000018000e89c     nio.exp
+ 0002:000038c0       $N00117                    000000018000e8c0     nio.exp
+ 0002:000038dc       $N00118                    000000018000e8dc     nio.exp
+ 0002:00003918       $N00119                    000000018000e918     nio.exp
+ 0002:00003954       $N00120                    000000018000e954     nio.exp
+ 0002:00003991       $N00121                    000000018000e991     nio.exp
+ 0002:000039d4       $N00122                    000000018000e9d4     nio.exp
+ 0002:00003a1c       $N00123                    000000018000ea1c     nio.exp
+ 0002:00003a5f       $N00124                    000000018000ea5f     nio.exp
+ 0002:00003aae       $N00125                    000000018000eaae     nio.exp
+ 0002:00003af0       $N00126                    000000018000eaf0     nio.exp
+ 0002:00003b2e       $N00127                    000000018000eb2e     nio.exp
+ 0002:00003b6b       $N00128                    000000018000eb6b     nio.exp
+ 0002:00003ba6       $N00129                    000000018000eba6     nio.exp
+ 0002:00003be5       $N00130                    000000018000ebe5     nio.exp
+ 0002:00003c2f       $N00131                    000000018000ec2f     nio.exp
+ 0002:00003c6b       $N00132                    000000018000ec6b     nio.exp
+ 0002:00003ca6       $N00133                    000000018000eca6     nio.exp
+ 0002:00003cdd       $N00134                    000000018000ecdd     nio.exp
+ 0002:00003d12       $N00135                    000000018000ed12     nio.exp
+ 0002:00003d4c       $N00136                    000000018000ed4c     nio.exp
+ 0002:00003d80       $N00137                    000000018000ed80     nio.exp
+ 0002:00003dbe       $N00138                    000000018000edbe     nio.exp
+ 0002:00003dfb       $N00139                    000000018000edfb     nio.exp
+ 0002:00003e39       $N00140                    000000018000ee39     nio.exp
+ 0002:00003e6a       $N00141                    000000018000ee6a     nio.exp
+ 0002:00003e9e       $N00142                    000000018000ee9e     nio.exp
+ 0002:00003edc       $N00143                    000000018000eedc     nio.exp
+ 0002:00003f1b       $N00144                    000000018000ef1b     nio.exp
+ 0002:00003f4f       $N00145                    000000018000ef4f     nio.exp
+ 0002:00003f88       $N00146                    000000018000ef88     nio.exp
+ 0002:00003fbc       $N00147                    000000018000efbc     nio.exp
+ 0002:00003ff0       $N00148                    000000018000eff0     nio.exp
+ 0002:00004028       $N00149                    000000018000f028     nio.exp
+ 0002:00004067       $N00150                    000000018000f067     nio.exp
+ 0002:000040a3       $N00151                    000000018000f0a3     nio.exp
+ 0002:000040d7       $N00152                    000000018000f0d7     nio.exp
+ 0002:0000411e       $N00153                    000000018000f11e     nio.exp
+ 0002:0000415f       $N00154                    000000018000f15f     nio.exp
+ 0002:00004198       $N00155                    000000018000f198     nio.exp
+ 0002:000041ca       $N00156                    000000018000f1ca     nio.exp
+ 0002:00004201       $N00157                    000000018000f201     nio.exp
+ 0002:00004238       $N00158                    000000018000f238     nio.exp
+ 0002:00004271       $N00159                    000000018000f271     nio.exp
+ 0002:000042a6       $N00160                    000000018000f2a6     nio.exp
+ 0002:000042dd       $N00161                    000000018000f2dd     nio.exp
+ 0002:00004313       $N00162                    000000018000f313     nio.exp
+ 0002:00004342       $N00163                    000000018000f342     nio.exp
+ 0002:0000437d       $N00164                    000000018000f37d     nio.exp
+ 0002:000043b7       $N00165                    000000018000f3b7     nio.exp
+ 0002:000043f0       $N00166                    000000018000f3f0     nio.exp
+ 0002:0000442a       $N00167                    000000018000f42a     nio.exp
+ 0002:00004466       $N00168                    000000018000f466     nio.exp
+ 0002:0000449c       $N00169                    000000018000f49c     nio.exp
+ 0002:000044d7       $N00170                    000000018000f4d7     nio.exp
+ 0002:00004514       $N00171                    000000018000f514     nio.exp
+ 0002:00004557       $N00172                    000000018000f557     nio.exp
+ 0002:00004590       $N00173                    000000018000f590     nio.exp
+ 0002:000045c6       $N00174                    000000018000f5c6     nio.exp
+ 0002:00004607       $N00175                    000000018000f607     nio.exp
+ 0002:00004640       $N00176                    000000018000f640     nio.exp
+ 0002:00004675       $N00177                    000000018000f675     nio.exp
+ 0002:000046ae       $N00178                    000000018000f6ae     nio.exp
+ 0002:000046ea       $N00179                    000000018000f6ea     nio.exp
+ 0002:0000472d       $N00180                    000000018000f72d     nio.exp
+ 0002:0000476f       $N00181                    000000018000f76f     nio.exp
+ 0002:000047b2       $N00182                    000000018000f7b2     nio.exp
+ 0002:000047ee       $N00183                    000000018000f7ee     nio.exp
+ 0002:0000482c       $N00184                    000000018000f82c     nio.exp
+ 0002:00004867       $N00185                    000000018000f867     nio.exp
+ 0002:0000489d       $N00186                    000000018000f89d     nio.exp
+ 0002:000048e2       $N00187                    000000018000f8e2     nio.exp
+ 0002:00004914       $N00188                    000000018000f914     nio.exp
+ 0002:0000494f       $N00189                    000000018000f94f     nio.exp
+ 0002:00004989       $N00190                    000000018000f989     nio.exp
+ 0002:000049c7       $N00191                    000000018000f9c7     nio.exp
+ 0002:000049fb       $N00192                    000000018000f9fb     nio.exp
+ 0002:00004a34       $N00193                    000000018000fa34     nio.exp
+ 0002:00004a6c       $N00194                    000000018000fa6c     nio.exp
+ 0002:00004aaf       $N00195                    000000018000faaf     nio.exp
+ 0002:00004aed       $N00196                    000000018000faed     nio.exp
+ 0002:00004b26       $N00197                    000000018000fb26     nio.exp
+ 0002:00004b5b       $N00198                    000000018000fb5b     nio.exp
+ 0002:00004b96       $N00199                    000000018000fb96     nio.exp
+ 0002:00004bcf       $N00200                    000000018000fbcf     nio.exp
+ 0002:00004c03       $N00201                    000000018000fc03     nio.exp
+ 0002:00004c45       $N00202                    000000018000fc45     nio.exp
+ 0002:00004c88       $N00203                    000000018000fc88     nio.exp
+ 0002:00004cbf       $N00204                    000000018000fcbf     nio.exp
+ 0002:00005434       .idata$6                   0000000180010434     ws2_32:WS2_32.dll
+ 0002:0000551e       .idata$6                   000000018001051e     java:java.dll
+ 0002:00005624       .idata$6                   0000000180010624     net:net.dll
+ 0002:00005898       .idata$6                   0000000180010898     advapi32:ADVAPI32.dll
+ 0002:000058b6       .idata$6                   00000001800108b6     Mswsock:MSWSOCK.dll
+ 0002:00005ff2       .idata$6                   0000000180010ff2     kernel32:KERNEL32.dll
+ 0002:00006042       .idata$6                   0000000180011042     vcruntime:VCRUNTIME140.dll
+ 0002:0000613c       .idata$6                   000000018001113c     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:0000615c       .idata$6                   000000018001115c     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:0000617e       .idata$6                   000000018001117e     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0003:00000000       ?loopback_available@?6??Java_sun_nio_ch_Net_socket0@@9@9 0000000180012000     Net.obj
+ 0003:00000008       MS_PROVIDER_ID             0000000180012008     UnixDomainSockets.obj
+ 0003:00000018       afd__device_name           0000000180012018     wepoll.obj
+ 0003:00000028       afd__device_attributes     0000000180012028     wepoll.obj
+ 0003:000000a0       chan_fd                    00000001800120a0     FileChannelImpl.obj
+ 0003:000000a8       key_volumeSN               00000001800120a8     FileKey.obj
+ 0003:000000b0       key_indexHigh              00000001800120b0     FileKey.obj
+ 0003:000000b8       key_indexLow               00000001800120b8     FileKey.obj
+ 0003:000000c0       handle_fdID                00000001800120c0     IOUtil.obj
+ 0003:000000c8       fd_fdID                    00000001800120c8     IOUtil.obj
+ 0003:000000d0       completionStatus_error     00000001800120d0     Iocp.obj
+ 0003:000000d8       completionStatus_bytesTransferred 00000001800120d8     Iocp.obj
+ 0003:000000e0       completionStatus_completionKey 00000001800120e0     Iocp.obj
+ 0003:000000e8       completionStatus_overlapped 00000001800120e8     Iocp.obj
+ 0003:000000f0       ?handle_fdID@?3??Java_java_nio_MappedMemoryUtils_force0@@9@9 00000001800120f0     MappedMemoryUtils.obj
+ 0003:000000f8       isa_class                  00000001800120f8     Net.obj
+ 0003:00000100       isa_ctorID                 0000000180012100     Net.obj
+ 0003:00000110       provider                   0000000180012110     UnixDomainSockets.obj
+ 0003:00000388       AcceptEx_func              0000000180012388     WindowsAsynchronousServerSocketChannelImpl.obj
+ 0003:00000390       ConnectEx_func             0000000180012390     WindowsAsynchronousSocketChannelImpl.obj
+ 0003:00000398       findFirst_handle           0000000180012398     WindowsNativeDispatcher.obj
+ 0003:000003a0       findFirst_name             00000001800123a0     WindowsNativeDispatcher.obj
+ 0003:000003a8       findFirst_attributes       00000001800123a8     WindowsNativeDispatcher.obj
+ 0003:000003b0       findStream_handle          00000001800123b0     WindowsNativeDispatcher.obj
+ 0003:000003b8       findStream_name            00000001800123b8     WindowsNativeDispatcher.obj
+ 0003:000003c0       volumeInfo_fsName          00000001800123c0     WindowsNativeDispatcher.obj
+ 0003:000003c8       volumeInfo_volName         00000001800123c8     WindowsNativeDispatcher.obj
+ 0003:000003d0       volumeInfo_volSN           00000001800123d0     WindowsNativeDispatcher.obj
+ 0003:000003d8       volumeInfo_flags           00000001800123d8     WindowsNativeDispatcher.obj
+ 0003:000003e0       diskSpace_bytesAvailable   00000001800123e0     WindowsNativeDispatcher.obj
+ 0003:000003e8       diskSpace_totalBytes       00000001800123e8     WindowsNativeDispatcher.obj
+ 0003:000003f0       diskSpace_totalFree        00000001800123f0     WindowsNativeDispatcher.obj
+ 0003:000003f8       diskSpace_bytesPerSector   00000001800123f8     WindowsNativeDispatcher.obj
+ 0003:00000400       account_domain             0000000180012400     WindowsNativeDispatcher.obj
+ 0003:00000408       account_name               0000000180012408     WindowsNativeDispatcher.obj
+ 0003:00000410       account_use                0000000180012410     WindowsNativeDispatcher.obj
+ 0003:00000418       aclInfo_aceCount           0000000180012418     WindowsNativeDispatcher.obj
+ 0003:00000420       completionStatus_error     0000000180012420     WindowsNativeDispatcher.obj
+ 0003:00000428       completionStatus_bytesTransferred 0000000180012428     WindowsNativeDispatcher.obj
+ 0003:00000430       completionStatus_completionKey 0000000180012430     WindowsNativeDispatcher.obj
+ 0003:00000438       ?zerotime@?1??Java_sun_nio_ch_WindowsSelectorImpl_00024SubSelector_poll0@@9@9 0000000180012438     WindowsSelectorImpl.obj
+ 0003:00000440       NtCancelIoFileEx           0000000180012440     wepoll.obj
+ 0003:00000448       NtCreateFile               0000000180012448     wepoll.obj
+ 0003:00000450       NtCreateKeyedEvent         0000000180012450     wepoll.obj
+ 0003:00000458       NtDeviceIoControlFile      0000000180012458     wepoll.obj
+ 0003:00000460       NtReleaseKeyedEvent        0000000180012460     wepoll.obj
+ 0003:00000468       NtWaitForKeyedEvent        0000000180012468     wepoll.obj
+ 0003:00000470       RtlNtStatusToDosError      0000000180012470     wepoll.obj
+ 0003:00000478       epoll__handle_tree         0000000180012478     wepoll.obj
+ 0003:00000488       init__done                 0000000180012488     wepoll.obj
+ 0003:00000490       init__once                 0000000180012490     wepoll.obj
+ 0003:00000498       reflock__keyed_event       0000000180012498     wepoll.obj
+ 0003:000004a0       GS_ExceptionRecord         00000001800124a0     MSVCRT:gs_report.obj
+ 0003:00000540       GS_ContextRecord           0000000180012540     MSVCRT:gs_report.obj
+ 0003:00000a10       ?__proc_attached@@3HA      0000000180012a10     MSVCRT:dll_dllmain.obj
+ 0003:00000a50       ?is_initialized_as_dll@@3_NA 0000000180012a50     MSVCRT:utility.obj
+ 0003:00000a51       ?module_local_atexit_table_initialized@@3_NA 0000000180012a51     MSVCRT:utility.obj
+ 0003:00000a58       ?module_local_atexit_table@@3U_onexit_table_t@@A 0000000180012a58     MSVCRT:utility.obj
+ 0003:00000a70       ?module_local_at_quick_exit_table@@3U_onexit_table_t@@A 0000000180012a70     MSVCRT:utility.obj
+ 0005:00000060       $R000000                   0000000180014060     nio.dll.res

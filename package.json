@@ -1,0 +1,20 @@
+{
+  "name": "mini-tiktok",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build:web": "echo Building web assets... && mkdir -p www && cp -r index.html style.css scrypt.js manifest.json icons sw.js preview.html www/ || powershell -Command \"New-Item -ItemType Directory -Force www; Copy-Item index.html,style.css,scrypt.js,manifest.json,icons,sw.js,preview.html -Destination www -Recurse\"",
+    "cap:android": "powershell -ExecutionPolicy Bypass -File scripts\\capacitor-build.ps1",
+    "prepare:android": "powershell -ExecutionPolicy Bypass -File scripts\\build-and-prepare-android.ps1",
+    "test": "jest"
+  },
+  "devDependencies": {
+    "@capacitor/android": "^7.4.3",
+    "@capacitor/cli": "^7.4.3",
+    "@capacitor/core": "^7.4.3",
+    "jest": "^29.0.0"
+  },
+  "jest": {
+    "testEnvironment": "jsdom"
+  }
+}

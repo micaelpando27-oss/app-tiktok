@@ -1,0 +1,1247 @@
+ jsvml
+
+ Timestamp is 5108979e (reproducible build file hash)
+
+ Preferred load address is 0000000180000000
+
+ Start         Length     Name                   Class
+ 0001:00000000 000479c0H .text$mn                CODE
+ 0001:000479c0 00000036H .text$mn$00             CODE
+ 0001:000479f6 00000092H .text$x                 CODE
+ 0002:00000000 000000e0H .idata$5                DATA
+ 0002:000000e0 00000038H .00cfg                  DATA
+ 0002:00000118 00000008H .CRT$XCA                DATA
+ 0002:00000120 00000008H .CRT$XCZ                DATA
+ 0002:00000128 00000008H .CRT$XIA                DATA
+ 0002:00000130 00000008H .CRT$XIZ                DATA
+ 0002:00000138 00000008H .CRT$XPA                DATA
+ 0002:00000140 00000008H .CRT$XPZ                DATA
+ 0002:00000148 00000008H .CRT$XTA                DATA
+ 0002:00000150 00000010H .CRT$XTZ                DATA
+ 0002:00000158 00000000H .gehcont$y              DATA
+ 0002:00000158 00000000H .gfids$y                DATA
+ 0002:00000160 00000220H .rdata                  DATA
+ 0002:00000380 00000000H .rdata$CastGuardVftablesA DATA
+ 0002:00000380 00000000H .rdata$CastGuardVftablesC DATA
+ 0002:00000380 00000050H .rdata$voltmd           DATA
+ 0002:000003d0 000002c8H .rdata$zzzdbg           DATA
+ 0002:00000698 00000008H .rtc$IAA                DATA
+ 0002:000006a0 00000008H .rtc$IZZ                DATA
+ 0002:000006a8 00000008H .rtc$TAA                DATA
+ 0002:000006b0 00000008H .rtc$TZZ                DATA
+ 0002:000006b8 000045b8H .xdata                  DATA
+ 0002:00004c70 00002048H .edata                  DATA
+ 0002:00006cb8 0000003cH .idata$2                DATA
+ 0002:00006cf4 00000014H .idata$3                DATA
+ 0002:00006d08 000000e0H .idata$4                DATA
+ 0002:00006de8 00000272H .idata$6                DATA
+ 0003:00000000 00000060H .data                   DATA
+ 0003:00000060 00000088H .bss                    DATA
+ 0004:00000000 000019ecH .pdata                  DATA
+ 0005:00000000 00080988H _RDATA                  DATA
+ 0006:00000000 00000060H .rsrc$01                DATA
+ 0006:00000060 00000320H .rsrc$02                DATA
+
+  Address         Publics by Value              Rva+Base               Lib:Object
+
+ 0000:00000000       __AbsoluteZero             0000000000000000     <absolute>
+ 0000:00000000       ___safe_se_handler_count   0000000000000000     <absolute>
+ 0000:00000000       ___safe_se_handler_table   0000000000000000     <absolute>
+ 0000:00000000       __arm64x_extra_rfe_table   0000000000000000     <absolute>
+ 0000:00000000       __arm64x_extra_rfe_table_size 0000000000000000     <absolute>
+ 0000:00000000       __arm64x_native_entrypoint 0000000000000000     <absolute>
+ 0000:00000000       __arm64x_redirection_metadata 0000000000000000     <absolute>
+ 0000:00000000       __arm64x_redirection_metadata_count 0000000000000000     <absolute>
+ 0000:00000000       __dynamic_value_reloc_table 0000000000000000     <absolute>
+ 0000:00000000       __enclave_config           0000000000000000     <absolute>
+ 0000:00000000       __guard_check_icall_a64n_fptr 0000000000000000     <absolute>
+ 0000:00000000       __guard_eh_cont_count      0000000000000000     <absolute>
+ 0000:00000000       __guard_eh_cont_table      0000000000000000     <absolute>
+ 0000:00000000       __guard_fids_count         0000000000000000     <absolute>
+ 0000:00000000       __guard_fids_table         0000000000000000     <absolute>
+ 0000:00000000       __guard_iat_count          0000000000000000     <absolute>
+ 0000:00000000       __guard_iat_table          0000000000000000     <absolute>
+ 0000:00000000       __guard_longjmp_count      0000000000000000     <absolute>
+ 0000:00000000       __guard_longjmp_table      0000000000000000     <absolute>
+ 0000:00000000       __hybrid_auxiliary_delayload_iat 0000000000000000     <absolute>
+ 0000:00000000       __hybrid_auxiliary_delayload_iat_copy 0000000000000000     <absolute>
+ 0000:00000000       __hybrid_auxiliary_iat     0000000000000000     <absolute>
+ 0000:00000000       __hybrid_auxiliary_iat_copy 0000000000000000     <absolute>
+ 0000:00000000       __hybrid_code_map          0000000000000000     <absolute>
+ 0000:00000000       __hybrid_code_map_count    0000000000000000     <absolute>
+ 0000:00000000       __hybrid_image_info_bitfield 0000000000000000     <absolute>
+ 0000:00000000       __x64_code_ranges_to_entry_points 0000000000000000     <absolute>
+ 0000:00000000       __x64_code_ranges_to_entry_points_count 0000000000000000     <absolute>
+ 0000:00000100       __guard_flags              0000000000000100     <absolute>
+ 0000:00000000       __ImageBase                0000000180000000     <linker-defined>
+ 0001:00000000       __jsvml_acos2_ha_l9        0000000180001000 f   jsvml_d_acos_windows_x86.obj
+ 0001:00000280       __jsvml_acos1_ha_ex        0000000180001280 f   jsvml_d_acos_windows_x86.obj
+ 0001:00000590       __jsvml_acos1_ha_e9        0000000180001590 f   jsvml_d_acos_windows_x86.obj
+ 0001:00000840       __jsvml_acos4_ha_l9        0000000180001840 f   jsvml_d_acos_windows_x86.obj
+ 0001:00000b00       __jsvml_acos2_ha_e9        0000000180001b00 f   jsvml_d_acos_windows_x86.obj
+ 0001:00000db0       __jsvml_acos4_ha_e9        0000000180001db0 f   jsvml_d_acos_windows_x86.obj
+ 0001:000010b0       __jsvml_acos8_ha_z0        00000001800020b0 f   jsvml_d_acos_windows_x86.obj
+ 0001:000012f0       __jsvml_acos2_ha_ex        00000001800022f0 f   jsvml_d_acos_windows_x86.obj
+ 0001:000015f0       __jsvml_acos1_ha_l9        00000001800025f0 f   jsvml_d_acos_windows_x86.obj
+ 0001:00001890       __jsvml_dacos_ha_cout_rare_internal 0000000180002890 f   jsvml_d_acos_windows_x86.obj
+ 0001:00002300       __jsvml_asin2_ha_e9        0000000180003300 f   jsvml_d_asin_windows_x86.obj
+ 0001:000025a0       __jsvml_asin2_ha_l9        00000001800035a0 f   jsvml_d_asin_windows_x86.obj
+ 0001:00002810       __jsvml_asin4_ha_l9        0000000180003810 f   jsvml_d_asin_windows_x86.obj
+ 0001:00002ad0       __jsvml_asin1_ha_ex        0000000180003ad0 f   jsvml_d_asin_windows_x86.obj
+ 0001:00002da0       __jsvml_asin4_ha_e9        0000000180003da0 f   jsvml_d_asin_windows_x86.obj
+ 0001:00003090       __jsvml_asin2_ha_ex        0000000180004090 f   jsvml_d_asin_windows_x86.obj
+ 0001:00003380       __jsvml_asin8_ha_z0        0000000180004380 f   jsvml_d_asin_windows_x86.obj
+ 0001:00003590       __jsvml_asin1_ha_l9        0000000180004590 f   jsvml_d_asin_windows_x86.obj
+ 0001:00003820       __jsvml_asin1_ha_e9        0000000180004820 f   jsvml_d_asin_windows_x86.obj
+ 0001:00003ac0       __jsvml_dasin_ha_cout_rare_internal 0000000180004ac0 f   jsvml_d_asin_windows_x86.obj
+ 0001:000044e0       __jsvml_atan22_ha_ex       00000001800054e0 f   jsvml_d_atan2_windows_x86.obj
+ 0001:00004bd0       __jsvml_atan21_ha_ex       0000000180005bd0 f   jsvml_d_atan2_windows_x86.obj
+ 0001:00005260       __jsvml_atan24_ha_l9       0000000180006260 f   jsvml_d_atan2_windows_x86.obj
+ 0001:000057f0       __jsvml_atan24_ha_e9       00000001800067f0 f   jsvml_d_atan2_windows_x86.obj
+ 0001:00005ec0       __jsvml_atan22_ha_l9       0000000180006ec0 f   jsvml_d_atan2_windows_x86.obj
+ 0001:000063b0       __jsvml_atan22_ha_e9       00000001800073b0 f   jsvml_d_atan2_windows_x86.obj
+ 0001:000069d0       __jsvml_atan28_ha_z0       00000001800079d0 f   jsvml_d_atan2_windows_x86.obj
+ 0001:000070c0       __jsvml_atan21_ha_e9       00000001800080c0 f   jsvml_d_atan2_windows_x86.obj
+ 0001:00007680       __jsvml_atan21_ha_l9       0000000180008680 f   jsvml_d_atan2_windows_x86.obj
+ 0001:00007b20       __jsvml_datan2_ha_cout_rare_internal 0000000180008b20 f   jsvml_d_atan2_windows_x86.obj
+ 0001:00008bd0       __jsvml_atan2_ha_e9        0000000180009bd0 f   jsvml_d_atan_windows_x86.obj
+ 0001:00008f80       __jsvml_atan1_ha_e9        0000000180009f80 f   jsvml_d_atan_windows_x86.obj
+ 0001:000092c0       __jsvml_atan4_ha_e9        000000018000a2c0 f   jsvml_d_atan_windows_x86.obj
+ 0001:000096f0       __jsvml_atan8_ha_z0        000000018000a6f0 f   jsvml_d_atan_windows_x86.obj
+ 0001:000098d0       __jsvml_atan2_ha_ex        000000018000a8d0 f   jsvml_d_atan_windows_x86.obj
+ 0001:00009cd0       __jsvml_atan1_ha_l9        000000018000acd0 f   jsvml_d_atan_windows_x86.obj
+ 0001:00009f30       __jsvml_atan2_ha_l9        000000018000af30 f   jsvml_d_atan_windows_x86.obj
+ 0001:0000a1f0       __jsvml_atan1_ha_ex        000000018000b1f0 f   jsvml_d_atan_windows_x86.obj
+ 0001:0000a590       __jsvml_atan4_ha_l9        000000018000b590 f   jsvml_d_atan_windows_x86.obj
+ 0001:0000a930       __jsvml_datan_ha_cout_rare_internal 000000018000b930 f   jsvml_d_atan_windows_x86.obj
+ 0001:0000af30       __jsvml_cbrt1_ha_e9        000000018000bf30 f   jsvml_d_cbrt_windows_x86.obj
+ 0001:0000b150       __jsvml_cbrt4_ha_l9        000000018000c150 f   jsvml_d_cbrt_windows_x86.obj
+ 0001:0000b480       __jsvml_cbrt8_ha_z0        000000018000c480 f   jsvml_d_cbrt_windows_x86.obj
+ 0001:0000b620       __jsvml_cbrt1_ha_l9        000000018000c620 f   jsvml_d_cbrt_windows_x86.obj
+ 0001:0000b830       __jsvml_cbrt2_ha_l9        000000018000c830 f   jsvml_d_cbrt_windows_x86.obj
+ 0001:0000ba90       __jsvml_cbrt2_ha_e9        000000018000ca90 f   jsvml_d_cbrt_windows_x86.obj
+ 0001:0000bd00       __jsvml_cbrt1_ha_ex        000000018000cd00 f   jsvml_d_cbrt_windows_x86.obj
+ 0001:0000bf20       __jsvml_cbrt4_ha_e9        000000018000cf20 f   jsvml_d_cbrt_windows_x86.obj
+ 0001:0000c260       __jsvml_cbrt2_ha_ex        000000018000d260 f   jsvml_d_cbrt_windows_x86.obj
+ 0001:0000c4e0       __jsvml_dcbrt_ha_cout_rare_internal 000000018000d4e0 f   jsvml_d_cbrt_windows_x86.obj
+ 0001:0000cb20       __jsvml_cos2_ha_ex         000000018000db20 f   jsvml_d_cos_windows_x86.obj
+ 0001:0000d2b0       __jsvml_cos8_ha_z0         000000018000e2b0 f   jsvml_d_cos_windows_x86.obj
+ 0001:0000dbb0       __jsvml_cos1_ha_l9         000000018000ebb0 f   jsvml_d_cos_windows_x86.obj
+ 0001:0000e150       __jsvml_cos2_ha_e9         000000018000f150 f   jsvml_d_cos_windows_x86.obj
+ 0001:0000e7d0       __jsvml_cos4_ha_l9         000000018000f7d0 f   jsvml_d_cos_windows_x86.obj
+ 0001:0000ef80       __jsvml_cos2_ha_l9         000000018000ff80 f   jsvml_d_cos_windows_x86.obj
+ 0001:0000f5b0       __jsvml_cos1_ha_ex         00000001800105b0 f   jsvml_d_cos_windows_x86.obj
+ 0001:0000fc80       __jsvml_cos1_ha_e9         0000000180010c80 f   jsvml_d_cos_windows_x86.obj
+ 0001:00010270       __jsvml_cos4_ha_e9         0000000180011270 f   jsvml_d_cos_windows_x86.obj
+ 0001:00010c90       __jsvml_dcos_ha_cout_rare_internal 0000000180011c90 f   jsvml_d_cos_windows_x86.obj
+ 0001:00010d10       __jsvml_cosh1_ha_e9        0000000180011d10 f   jsvml_d_cosh_windows_x86.obj
+ 0001:00010f00       __jsvml_cosh4_ha_l9        0000000180011f00 f   jsvml_d_cosh_windows_x86.obj
+ 0001:000111c0       __jsvml_cosh8_ha_z0        00000001800121c0 f   jsvml_d_cosh_windows_x86.obj
+ 0001:000115f0       __jsvml_cosh2_ha_l9        00000001800125f0 f   jsvml_d_cosh_windows_x86.obj
+ 0001:000117f0       __jsvml_cosh1_ha_l9        00000001800127f0 f   jsvml_d_cosh_windows_x86.obj
+ 0001:000119d0       __jsvml_cosh4_ha_e9        00000001800129d0 f   jsvml_d_cosh_windows_x86.obj
+ 0001:00011cc0       __jsvml_cosh1_ha_ex        0000000180012cc0 f   jsvml_d_cosh_windows_x86.obj
+ 0001:00011ed0       __jsvml_cosh2_ha_ex        0000000180012ed0 f   jsvml_d_cosh_windows_x86.obj
+ 0001:00012130       __jsvml_cosh2_ha_e9        0000000180013130 f   jsvml_d_cosh_windows_x86.obj
+ 0001:00012340       __jsvml_dcosh_ha_cout_rare_internal 0000000180013340 f   jsvml_d_cosh_windows_x86.obj
+ 0001:00012780       __jsvml_exp1_ha_e9         0000000180013780 f   jsvml_d_exp_windows_x86.obj
+ 0001:000128f0       __jsvml_exp8_ha_z0         00000001800138f0 f   jsvml_d_exp_windows_x86.obj
+ 0001:000129e0       __jsvml_exp1_ha_l9         00000001800139e0 f   jsvml_d_exp_windows_x86.obj
+ 0001:00012b50       __jsvml_exp2_ha_ex         0000000180013b50 f   jsvml_d_exp_windows_x86.obj
+ 0001:00012d90       __jsvml_exp4_ha_e9         0000000180013d90 f   jsvml_d_exp_windows_x86.obj
+ 0001:00013040       __jsvml_exp2_ha_l9         0000000180014040 f   jsvml_d_exp_windows_x86.obj
+ 0001:00013210       __jsvml_exp1_ha_ex         0000000180014210 f   jsvml_d_exp_windows_x86.obj
+ 0001:000133c0       __jsvml_exp4_ha_l9         00000001800143c0 f   jsvml_d_exp_windows_x86.obj
+ 0001:00013640       __jsvml_exp2_ha_e9         0000000180014640 f   jsvml_d_exp_windows_x86.obj
+ 0001:00013810       __jsvml_dexp_ha_cout_rare_internal 0000000180014810 f   jsvml_d_exp_windows_x86.obj
+ 0001:00013b90       __jsvml_expm14_ha_l9       0000000180014b90 f   jsvml_d_expm1_windows_x86.obj
+ 0001:00013e60       __jsvml_expm12_ha_e9       0000000180014e60 f   jsvml_d_expm1_windows_x86.obj
+ 0001:000140a0       __jsvml_expm12_ha_l9       00000001800150a0 f   jsvml_d_expm1_windows_x86.obj
+ 0001:000142d0       __jsvml_expm11_ha_ex       00000001800152d0 f   jsvml_d_expm1_windows_x86.obj
+ 0001:00014540       __jsvml_expm12_ha_ex       0000000180015540 f   jsvml_d_expm1_windows_x86.obj
+ 0001:000147e0       __jsvml_expm11_ha_l9       00000001800157e0 f   jsvml_d_expm1_windows_x86.obj
+ 0001:00014a00       __jsvml_expm14_ha_e9       0000000180015a00 f   jsvml_d_expm1_windows_x86.obj
+ 0001:00014d00       __jsvml_expm18_ha_z0       0000000180015d00 f   jsvml_d_expm1_windows_x86.obj
+ 0001:00015190       __jsvml_expm11_ha_e9       0000000180016190 f   jsvml_d_expm1_windows_x86.obj
+ 0001:000153c0       __jsvml_dexpm1_ha_cout_rare_internal 00000001800163c0 f   jsvml_d_expm1_windows_x86.obj
+ 0001:00015770       __jsvml_hypot2_ha_e9       0000000180016770 f   jsvml_d_hypot_windows_x86.obj
+ 0001:00015990       __jsvml_hypot4_ha_e9       0000000180016990 f   jsvml_d_hypot_windows_x86.obj
+ 0001:00015c30       __jsvml_hypot1_ha_l9       0000000180016c30 f   jsvml_d_hypot_windows_x86.obj
+ 0001:00015e30       __jsvml_hypot2_ha_l9       0000000180016e30 f   jsvml_d_hypot_windows_x86.obj
+ 0001:00016060       __jsvml_hypot4_ha_l9       0000000180017060 f   jsvml_d_hypot_windows_x86.obj
+ 0001:000162e0       __jsvml_hypot2_ha_ex       00000001800172e0 f   jsvml_d_hypot_windows_x86.obj
+ 0001:00016530       __jsvml_hypot1_ha_ex       0000000180017530 f   jsvml_d_hypot_windows_x86.obj
+ 0001:00016780       __jsvml_hypot8_ha_z0       0000000180017780 f   jsvml_d_hypot_windows_x86.obj
+ 0001:00016b30       __jsvml_hypot1_ha_e9       0000000180017b30 f   jsvml_d_hypot_windows_x86.obj
+ 0001:00016d50       __jsvml_dhypot_ha_cout_rare_internal 0000000180017d50 f   jsvml_d_hypot_windows_x86.obj
+ 0001:00017260       __jsvml_log102_ha_ex       0000000180018260 f   jsvml_d_log10_windows_x86.obj
+ 0001:00017490       __jsvml_log101_ha_l9       0000000180018490 f   jsvml_d_log10_windows_x86.obj
+ 0001:00017640       __jsvml_log101_ha_e9       0000000180018640 f   jsvml_d_log10_windows_x86.obj
+ 0001:00017810       __jsvml_log104_ha_e9       0000000180018810 f   jsvml_d_log10_windows_x86.obj
+ 0001:00017ae0       __jsvml_log108_ha_z0       0000000180018ae0 f   jsvml_d_log10_windows_x86.obj
+ 0001:00017c60       __jsvml_log101_ha_ex       0000000180018c60 f   jsvml_d_log10_windows_x86.obj
+ 0001:00017e50       __jsvml_log102_ha_e9       0000000180018e50 f   jsvml_d_log10_windows_x86.obj
+ 0001:00018040       __jsvml_log102_ha_l9       0000000180019040 f   jsvml_d_log10_windows_x86.obj
+ 0001:00018210       __jsvml_log104_ha_l9       0000000180019210 f   jsvml_d_log10_windows_x86.obj
+ 0001:000184a0       __jsvml_dlog10_ha_cout_rare_internal 00000001800194a0 f   jsvml_d_log10_windows_x86.obj
+ 0001:000187a0       __jsvml_log1p4_ha_l9       00000001800197a0 f   jsvml_d_log1p_windows_x86.obj
+ 0001:00018a90       __jsvml_log1p2_ha_ex       0000000180019a90 f   jsvml_d_log1p_windows_x86.obj
+ 0001:00018d30       __jsvml_log1p1_ha_l9       0000000180019d30 f   jsvml_d_log1p_windows_x86.obj
+ 0001:00018f60       __jsvml_log1p1_ha_e9       0000000180019f60 f   jsvml_d_log1p_windows_x86.obj
+ 0001:000191a0       __jsvml_log1p4_ha_e9       000000018001a1a0 f   jsvml_d_log1p_windows_x86.obj
+ 0001:000194c0       __jsvml_log1p1_ha_ex       000000018001a4c0 f   jsvml_d_log1p_windows_x86.obj
+ 0001:00019730       __jsvml_log1p2_ha_e9       000000018001a730 f   jsvml_d_log1p_windows_x86.obj
+ 0001:00019980       __jsvml_log1p2_ha_l9       000000018001a980 f   jsvml_d_log1p_windows_x86.obj
+ 0001:00019bb0       __jsvml_log1p8_ha_z0       000000018001abb0 f   jsvml_d_log1p_windows_x86.obj
+ 0001:0001a030       __jsvml_dlog1p_ha_cout_rare_internal 000000018001b030 f   jsvml_d_log1p_windows_x86.obj
+ 0001:0001a300       __jsvml_log1_ha_e9         000000018001b300 f   jsvml_d_log_windows_x86.obj
+ 0001:0001a480       __jsvml_log1_ha_ex         000000018001b480 f   jsvml_d_log_windows_x86.obj
+ 0001:0001a610       __jsvml_log2_ha_ex         000000018001b610 f   jsvml_d_log_windows_x86.obj
+ 0001:0001a820       __jsvml_log4_ha_l9         000000018001b820 f   jsvml_d_log_windows_x86.obj
+ 0001:0001aaa0       __jsvml_log2_ha_l9         000000018001baa0 f   jsvml_d_log_windows_x86.obj
+ 0001:0001ac50       __jsvml_log1_ha_l9         000000018001bc50 f   jsvml_d_log_windows_x86.obj
+ 0001:0001adb0       __jsvml_log4_ha_e9         000000018001bdb0 f   jsvml_d_log_windows_x86.obj
+ 0001:0001b060       __jsvml_log2_ha_e9         000000018001c060 f   jsvml_d_log_windows_x86.obj
+ 0001:0001b230       __jsvml_log8_ha_z0         000000018001c230 f   jsvml_d_log_windows_x86.obj
+ 0001:0001b390       __jsvml_dlog_ha_cout_rare_internal 000000018001c390 f   jsvml_d_log_windows_x86.obj
+ 0001:0001b660       __jsvml_pow2_ha_e9         000000018001c660 f   jsvml_d_pow_windows_x86.obj
+ 0001:0001bae0       __jsvml_pow8_ha_z0         000000018001cae0 f   jsvml_d_pow_windows_x86.obj
+ 0001:0001c0a0       __jsvml_pow1_ha_ex         000000018001d0a0 f   jsvml_d_pow_windows_x86.obj
+ 0001:0001c530       __jsvml_pow2_ha_ex         000000018001d530 f   jsvml_d_pow_windows_x86.obj
+ 0001:0001ca20       __jsvml_pow4_ha_e9         000000018001da20 f   jsvml_d_pow_windows_x86.obj
+ 0001:0001cf10       __jsvml_pow1_ha_e9         000000018001df10 f   jsvml_d_pow_windows_x86.obj
+ 0001:0001d320       __jsvml_pow4_ha_l9         000000018001e320 f   jsvml_d_pow_windows_x86.obj
+ 0001:0001d7e0       __jsvml_pow2_ha_l9         000000018001e7e0 f   jsvml_d_pow_windows_x86.obj
+ 0001:0001dc30       __jsvml_pow1_ha_l9         000000018001ec30 f   jsvml_d_pow_windows_x86.obj
+ 0001:0001e020       __jsvml_dpow_ha_cout_rare_internal 000000018001f020 f   jsvml_d_pow_windows_x86.obj
+ 0001:0001eb10       __jsvml_sin2_ha_e9         000000018001fb10 f   jsvml_d_sin_windows_x86.obj
+ 0001:0001f1d0       __jsvml_sin4_ha_l9         00000001800201d0 f   jsvml_d_sin_windows_x86.obj
+ 0001:0001f9b0       __jsvml_sin1_ha_e9         00000001800209b0 f   jsvml_d_sin_windows_x86.obj
+ 0001:0001ffb0       __jsvml_sin4_ha_e9         0000000180020fb0 f   jsvml_d_sin_windows_x86.obj
+ 0001:00020a00       __jsvml_sin1_ha_ex         0000000180021a00 f   jsvml_d_sin_windows_x86.obj
+ 0001:00021100       __jsvml_sin2_ha_l9         0000000180022100 f   jsvml_d_sin_windows_x86.obj
+ 0001:00021760       __jsvml_sin1_ha_l9         0000000180022760 f   jsvml_d_sin_windows_x86.obj
+ 0001:00021d30       __jsvml_sin2_ha_ex         0000000180022d30 f   jsvml_d_sin_windows_x86.obj
+ 0001:000224d0       __jsvml_sin8_ha_z0         00000001800234d0 f   jsvml_d_sin_windows_x86.obj
+ 0001:00022df0       __jsvml_dsin_ha_cout_rare_internal 0000000180023df0 f   jsvml_d_sin_windows_x86.obj
+ 0001:00022e70       __jsvml_sinh1_ha_e9        0000000180023e70 f   jsvml_d_sinh_windows_x86.obj
+ 0001:000230f0       __jsvml_sinh4_ha_e9        00000001800240f0 f   jsvml_d_sinh_windows_x86.obj
+ 0001:00023490       __jsvml_sinh2_ha_ex        0000000180024490 f   jsvml_d_sinh_windows_x86.obj
+ 0001:000237a0       __jsvml_sinh1_ha_l9        00000001800247a0 f   jsvml_d_sinh_windows_x86.obj
+ 0001:000239f0       __jsvml_sinh2_ha_l9        00000001800249f0 f   jsvml_d_sinh_windows_x86.obj
+ 0001:00023c90       __jsvml_sinh1_ha_ex        0000000180024c90 f   jsvml_d_sinh_windows_x86.obj
+ 0001:00023f40       __jsvml_sinh4_ha_l9        0000000180024f40 f   jsvml_d_sinh_windows_x86.obj
+ 0001:00024280       __jsvml_sinh2_ha_e9        0000000180025280 f   jsvml_d_sinh_windows_x86.obj
+ 0001:00024510       __jsvml_sinh8_ha_z0        0000000180025510 f   jsvml_d_sinh_windows_x86.obj
+ 0001:000249c0       __jsvml_dsinh_ha_cout_rare_internal 00000001800259c0 f   jsvml_d_sinh_windows_x86.obj
+ 0001:00025220       __jsvml_tan1_ha_ex         0000000180026220 f   jsvml_d_tan_windows_x86.obj
+ 0001:00025ad0       __jsvml_tan1_ha_e9         0000000180026ad0 f   jsvml_d_tan_windows_x86.obj
+ 0001:00026250       __jsvml_tan4_ha_e9         0000000180027250 f   jsvml_d_tan_windows_x86.obj
+ 0001:000270e0       __jsvml_tan1_ha_l9         00000001800280e0 f   jsvml_d_tan_windows_x86.obj
+ 0001:00027650       __jsvml_tan8_ha_z0         0000000180028650 f   jsvml_d_tan_windows_x86.obj
+ 0001:00027ea0       __jsvml_tan2_ha_ex         0000000180028ea0 f   jsvml_d_tan_windows_x86.obj
+ 0001:00028910       __jsvml_tan2_ha_l9         0000000180029910 f   jsvml_d_tan_windows_x86.obj
+ 0001:00028ed0       __jsvml_tan2_ha_e9         0000000180029ed0 f   jsvml_d_tan_windows_x86.obj
+ 0001:00029810       __jsvml_tan4_ha_l9         000000018002a810 f   jsvml_d_tan_windows_x86.obj
+ 0001:00029ea0       __jsvml_dtan_ha_cout_rare_internal 000000018002aea0 f   jsvml_d_tan_windows_x86.obj
+ 0001:00029f20       __jsvml_tanh4_ha_e9        000000018002af20 f   jsvml_d_tanh_windows_x86.obj
+ 0001:0002a320       __jsvml_tanh4_ha_l9        000000018002b320 f   jsvml_d_tanh_windows_x86.obj
+ 0001:0002a6c0       __jsvml_tanh1_ha_ex        000000018002b6c0 f   jsvml_d_tanh_windows_x86.obj
+ 0001:0002aa00       __jsvml_tanh2_ha_l9        000000018002ba00 f   jsvml_d_tanh_windows_x86.obj
+ 0001:0002ad10       __jsvml_tanh1_ha_l9        000000018002bd10 f   jsvml_d_tanh_windows_x86.obj
+ 0001:0002afb0       __jsvml_tanh2_ha_ex        000000018002bfb0 f   jsvml_d_tanh_windows_x86.obj
+ 0001:0002b360       __jsvml_tanh2_ha_e9        000000018002c360 f   jsvml_d_tanh_windows_x86.obj
+ 0001:0002b6d0       __jsvml_tanh1_ha_e9        000000018002c6d0 f   jsvml_d_tanh_windows_x86.obj
+ 0001:0002b9d0       __jsvml_tanh8_ha_z0        000000018002c9d0 f   jsvml_d_tanh_windows_x86.obj
+ 0001:0002bf00       __jsvml_dtanh_ha_cout_rare_internal 000000018002cf00 f   jsvml_d_tanh_windows_x86.obj
+ 0001:0002bf80       __jsvml_acosf16_ha_z0      000000018002cf80 f   jsvml_s_acos_windows_x86.obj
+ 0001:0002c150       __jsvml_acosf4_ha_ex       000000018002d150 f   jsvml_s_acos_windows_x86.obj
+ 0001:0002c3a0       __jsvml_acosf8_ha_e9       000000018002d3a0 f   jsvml_s_acos_windows_x86.obj
+ 0001:0002c650       __jsvml_acosf8_ha_l9       000000018002d650 f   jsvml_s_acos_windows_x86.obj
+ 0001:0002c8c0       __jsvml_acosf4_ha_l9       000000018002d8c0 f   jsvml_s_acos_windows_x86.obj
+ 0001:0002cae0       __jsvml_acosf4_ha_e9       000000018002dae0 f   jsvml_s_acos_windows_x86.obj
+ 0001:0002cd20       __jsvml_sacos_ha_cout_rare_internal 000000018002dd20 f   jsvml_s_acos_windows_x86.obj
+ 0001:0002d7d0       __jsvml_asinf8_ha_l9       000000018002e7d0 f   jsvml_s_asin_windows_x86.obj
+ 0001:0002da30       __jsvml_asinf16_ha_z0      000000018002ea30 f   jsvml_s_asin_windows_x86.obj
+ 0001:0002dbd0       __jsvml_asinf8_ha_e9       000000018002ebd0 f   jsvml_s_asin_windows_x86.obj
+ 0001:0002de60       __jsvml_asinf4_ha_l9       000000018002ee60 f   jsvml_s_asin_windows_x86.obj
+ 0001:0002e050       __jsvml_asinf4_ha_e9       000000018002f050 f   jsvml_s_asin_windows_x86.obj
+ 0001:0002e280       __jsvml_asinf4_ha_ex       000000018002f280 f   jsvml_s_asin_windows_x86.obj
+ 0001:0002e4d0       __jsvml_sasin_ha_cout_rare_internal 000000018002f4d0 f   jsvml_s_asin_windows_x86.obj
+ 0001:0002efb0       __jsvml_atan2f4_ha_l9      000000018002ffb0 f   jsvml_s_atan2_windows_x86.obj
+ 0001:0002f410       __jsvml_atan2f4_ha_e9      0000000180030410 f   jsvml_s_atan2_windows_x86.obj
+ 0001:0002f8a0       __jsvml_atan2f16_ha_z0     00000001800308a0 f   jsvml_s_atan2_windows_x86.obj
+ 0001:0002fee0       __jsvml_atan2f8_ha_e9      0000000180030ee0 f   jsvml_s_atan2_windows_x86.obj
+ 0001:000304f0       __jsvml_atan2f4_ha_ex      00000001800314f0 f   jsvml_s_atan2_windows_x86.obj
+ 0001:00030a80       __jsvml_atan2f8_ha_l9      0000000180031a80 f   jsvml_s_atan2_windows_x86.obj
+ 0001:00030ed0       __jsvml_satan2_ha_cout_rare_internal 0000000180031ed0 f   jsvml_s_atan2_windows_x86.obj
+ 0001:00032020       __jsvml_atanf8_ha_e9       0000000180033020 f   jsvml_s_atan_windows_x86.obj
+ 0001:00032450       __jsvml_atanf4_ha_e9       0000000180033450 f   jsvml_s_atan_windows_x86.obj
+ 0001:000327b0       __jsvml_atanf4_ha_l9       00000001800337b0 f   jsvml_s_atan_windows_x86.obj
+ 0001:00032ac0       __jsvml_atanf4_ha_ex       0000000180033ac0 f   jsvml_s_atan_windows_x86.obj
+ 0001:00032ec0       __jsvml_atanf8_ha_l9       0000000180033ec0 f   jsvml_s_atan_windows_x86.obj
+ 0001:000331e0       __jsvml_atanf16_ha_z0      00000001800341e0 f   jsvml_s_atan_windows_x86.obj
+ 0001:00033340       __jsvml_satan_ha_cout_rare_internal 0000000180034340 f   jsvml_s_atan_windows_x86.obj
+ 0001:00033980       __jsvml_cbrtf4_ha_l9       0000000180034980 f   jsvml_s_cbrt_windows_x86.obj
+ 0001:00033bd0       __jsvml_cbrtf4_ha_ex       0000000180034bd0 f   jsvml_s_cbrt_windows_x86.obj
+ 0001:00033eb0       __jsvml_cbrtf4_ha_e9       0000000180034eb0 f   jsvml_s_cbrt_windows_x86.obj
+ 0001:00034100       __jsvml_cbrtf16_ha_z0      0000000180035100 f   jsvml_s_cbrt_windows_x86.obj
+ 0001:00034220       __jsvml_cbrtf8_ha_l9       0000000180035220 f   jsvml_s_cbrt_windows_x86.obj
+ 0001:000345d0       __jsvml_cbrtf8_ha_e9       00000001800355d0 f   jsvml_s_cbrt_windows_x86.obj
+ 0001:00034a20       __jsvml_scbrt_ha_cout_rare_internal 0000000180035a20 f   jsvml_s_cbrt_windows_x86.obj
+ 0001:00034bf0       __jsvml_cosf8_ha_e9        0000000180035bf0 f   jsvml_s_cos_windows_x86.obj
+ 0001:00034e70       __jsvml_cosf4_ha_ex        0000000180035e70 f   jsvml_s_cos_windows_x86.obj
+ 0001:00035080       __jsvml_cosf4_ha_l9        0000000180036080 f   jsvml_s_cos_windows_x86.obj
+ 0001:000351a0       __jsvml_cosf4_ha_e9        00000001800361a0 f   jsvml_s_cos_windows_x86.obj
+ 0001:000352d0       __jsvml_cosf8_ha_l9        00000001800362d0 f   jsvml_s_cos_windows_x86.obj
+ 0001:00035500       __jsvml_cosf16_ha_z0       0000000180036500 f   jsvml_s_cos_windows_x86.obj
+ 0001:00035940       __jsvml_scos_ha_cout_rare_internal 0000000180036940 f   jsvml_s_cos_windows_x86.obj
+ 0001:00036340       __jsvml_coshf16_ha_z0      0000000180037340 f   jsvml_s_cosh_windows_x86.obj
+ 0001:00036740       __jsvml_coshf8_ha_e9       0000000180037740 f   jsvml_s_cosh_windows_x86.obj
+ 0001:00036b30       __jsvml_coshf4_ha_l9       0000000180037b30 f   jsvml_s_cosh_windows_x86.obj
+ 0001:00036d50       __jsvml_coshf8_ha_l9       0000000180037d50 f   jsvml_s_cosh_windows_x86.obj
+ 0001:000370d0       __jsvml_coshf4_ha_ex       00000001800380d0 f   jsvml_s_cosh_windows_x86.obj
+ 0001:00037340       __jsvml_coshf4_ha_e9       0000000180038340 f   jsvml_s_cosh_windows_x86.obj
+ 0001:00037570       __jsvml_scosh_ha_cout_rare_internal 0000000180038570 f   jsvml_s_cosh_windows_x86.obj
+ 0001:000379d0       __jsvml_expf4_ha_l9        00000001800389d0 f   jsvml_s_exp_windows_x86.obj
+ 0001:00037b40       __jsvml_expf4_ha_e9        0000000180038b40 f   jsvml_s_exp_windows_x86.obj
+ 0001:00037cb0       __jsvml_expf8_ha_l9        0000000180038cb0 f   jsvml_s_exp_windows_x86.obj
+ 0001:00037ec0       __jsvml_expf16_ha_z0       0000000180038ec0 f   jsvml_s_exp_windows_x86.obj
+ 0001:00037f80       __jsvml_expf8_ha_e9        0000000180038f80 f   jsvml_s_exp_windows_x86.obj
+ 0001:000381e0       __jsvml_expf4_ha_ex        00000001800391e0 f   jsvml_s_exp_windows_x86.obj
+ 0001:00038410       __jsvml_sexp_ha_cout_rare_internal 0000000180039410 f   jsvml_s_exp_windows_x86.obj
+ 0001:000387b0       __jsvml_expm1f4_ha_e9      00000001800397b0 f   jsvml_s_expm1_windows_x86.obj
+ 0001:00038a20       __jsvml_expm1f4_ha_ex      0000000180039a20 f   jsvml_s_expm1_windows_x86.obj
+ 0001:00038cc0       __jsvml_expm1f8_ha_l9      0000000180039cc0 f   jsvml_s_expm1_windows_x86.obj
+ 0001:00038fd0       __jsvml_expm1f16_ha_z0     0000000180039fd0 f   jsvml_s_expm1_windows_x86.obj
+ 0001:00039400       __jsvml_expm1f4_ha_l9      000000018003a400 f   jsvml_s_expm1_windows_x86.obj
+ 0001:00039660       __jsvml_expm1f8_ha_e9      000000018003a660 f   jsvml_s_expm1_windows_x86.obj
+ 0001:000399c0       __jsvml_sexpm1_ha_cout_rare_internal 000000018003a9c0 f   jsvml_s_expm1_windows_x86.obj
+ 0001:00039d70       __jsvml_hypotf8_ha_l9      000000018003ad70 f   jsvml_s_hypot_windows_x86.obj
+ 0001:00039f90       __jsvml_hypotf4_ha_l9      000000018003af90 f   jsvml_s_hypot_windows_x86.obj
+ 0001:0003a150       __jsvml_hypotf8_ha_e9      000000018003b150 f   jsvml_s_hypot_windows_x86.obj
+ 0001:0003a3f0       __jsvml_hypotf4_ha_ex      000000018003b3f0 f   jsvml_s_hypot_windows_x86.obj
+ 0001:0003a5e0       __jsvml_hypotf16_ha_z0     000000018003b5e0 f   jsvml_s_hypot_windows_x86.obj
+ 0001:0003a980       __jsvml_hypotf4_ha_e9      000000018003b980 f   jsvml_s_hypot_windows_x86.obj
+ 0001:0003ab70       __jsvml_shypot_ha_cout_rare_internal 000000018003bb70 f   jsvml_s_hypot_windows_x86.obj
+ 0001:0003b060       __jsvml_log10f4_ha_e9      000000018003c060 f   jsvml_s_log10_windows_x86.obj
+ 0001:0003b220       __jsvml_log10f8_ha_l9      000000018003c220 f   jsvml_s_log10_windows_x86.obj
+ 0001:0003b4d0       __jsvml_log10f4_ha_l9      000000018003c4d0 f   jsvml_s_log10_windows_x86.obj
+ 0001:0003b670       __jsvml_log10f4_ha_ex      000000018003c670 f   jsvml_s_log10_windows_x86.obj
+ 0001:0003b850       __jsvml_log10f16_ha_z0     000000018003c850 f   jsvml_s_log10_windows_x86.obj
+ 0001:0003b970       __jsvml_log10f8_ha_e9      000000018003c970 f   jsvml_s_log10_windows_x86.obj
+ 0001:0003bc70       __jsvml_slog10_ha_cout_rare_internal 000000018003cc70 f   jsvml_s_log10_windows_x86.obj
+ 0001:0003bf50       __jsvml_log1pf4_ha_e9      000000018003cf50 f   jsvml_s_log1p_windows_x86.obj
+ 0001:0003c1a0       __jsvml_log1pf8_ha_l9      000000018003d1a0 f   jsvml_s_log1p_windows_x86.obj
+ 0001:0003c4b0       __jsvml_log1pf4_ha_l9      000000018003d4b0 f   jsvml_s_log1p_windows_x86.obj
+ 0001:0003c6f0       __jsvml_log1pf4_ha_ex      000000018003d6f0 f   jsvml_s_log1p_windows_x86.obj
+ 0001:0003c960       __jsvml_log1pf16_ha_z0     000000018003d960 f   jsvml_s_log1p_windows_x86.obj
+ 0001:0003cd80       __jsvml_log1pf8_ha_e9      000000018003dd80 f   jsvml_s_log1p_windows_x86.obj
+ 0001:0003d0e0       __jsvml_slog1p_ha_cout_rare_internal 000000018003e0e0 f   jsvml_s_log1p_windows_x86.obj
+ 0001:0003d450       __jsvml_logf4_ha_ex        000000018003e450 f   jsvml_s_log_windows_x86.obj
+ 0001:0003d5a0       __jsvml_logf4_ha_e9        000000018003e5a0 f   jsvml_s_log_windows_x86.obj
+ 0001:0003d6f0       __jsvml_logf16_ha_z0       000000018003e6f0 f   jsvml_s_log_windows_x86.obj
+ 0001:0003d890       __jsvml_logf4_ha_l9        000000018003e890 f   jsvml_s_log_windows_x86.obj
+ 0001:0003d9d0       __jsvml_logf8_ha_e9        000000018003e9d0 f   jsvml_s_log_windows_x86.obj
+ 0001:0003dc20       __jsvml_logf8_ha_l9        000000018003ec20 f   jsvml_s_log_windows_x86.obj
+ 0001:0003de10       __jsvml_slog_ha_cout_rare_internal 000000018003ee10 f   jsvml_s_log_windows_x86.obj
+ 0001:0003e0f0       __jsvml_powf16_ha_z0       000000018003f0f0 f   jsvml_s_pow_windows_x86.obj
+ 0001:0003e5f0       __jsvml_powf8_ha_l9        000000018003f5f0 f   jsvml_s_pow_windows_x86.obj
+ 0001:0003eb10       __jsvml_powf4_ha_e9        000000018003fb10 f   jsvml_s_pow_windows_x86.obj
+ 0001:0003ee70       __jsvml_powf8_ha_e9        000000018003fe70 f   jsvml_s_pow_windows_x86.obj
+ 0001:0003f480       __jsvml_powf4_ha_l9        0000000180040480 f   jsvml_s_pow_windows_x86.obj
+ 0001:0003f7b0       __jsvml_powf4_ha_ex        00000001800407b0 f   jsvml_s_pow_windows_x86.obj
+ 0001:0003fc70       __jsvml_spow_ha_cout_rare_internal 0000000180040c70 f   jsvml_s_pow_windows_x86.obj
+ 0001:000407b0       __jsvml_sinf16_ha_z0       00000001800417b0 f   jsvml_s_sin_windows_x86.obj
+ 0001:00040bd0       __jsvml_sinf8_ha_l9        0000000180041bd0 f   jsvml_s_sin_windows_x86.obj
+ 0001:00040e00       __jsvml_sinf4_ha_e9        0000000180041e00 f   jsvml_s_sin_windows_x86.obj
+ 0001:00040f40       __jsvml_sinf8_ha_e9        0000000180041f40 f   jsvml_s_sin_windows_x86.obj
+ 0001:000411d0       __jsvml_sinf4_ha_l9        00000001800421d0 f   jsvml_s_sin_windows_x86.obj
+ 0001:00041310       __jsvml_sinf4_ha_ex        0000000180042310 f   jsvml_s_sin_windows_x86.obj
+ 0001:00041530       __jsvml_ssin_ha_cout_rare_internal 0000000180042530 f   jsvml_s_sin_windows_x86.obj
+ 0001:00041f20       __jsvml_sinhf4_ha_l9       0000000180042f20 f   jsvml_s_sinh_windows_x86.obj
+ 0001:00042190       __jsvml_sinhf16_ha_z0      0000000180043190 f   jsvml_s_sinh_windows_x86.obj
+ 0001:00042600       __jsvml_sinhf4_ha_e9       0000000180043600 f   jsvml_s_sinh_windows_x86.obj
+ 0001:00042880       __jsvml_sinhf8_ha_e9       0000000180043880 f   jsvml_s_sinh_windows_x86.obj
+ 0001:00042c90       __jsvml_sinhf8_ha_l9       0000000180043c90 f   jsvml_s_sinh_windows_x86.obj
+ 0001:00043030       __jsvml_sinhf4_ha_ex       0000000180044030 f   jsvml_s_sinh_windows_x86.obj
+ 0001:00043300       __jsvml_ssinh_ha_cout_rare_internal 0000000180044300 f   jsvml_s_sinh_windows_x86.obj
+ 0001:00043ba0       __jsvml_tanf4_ha_ex        0000000180044ba0 f   jsvml_s_tan_windows_x86.obj
+ 0001:00043e40       __jsvml_tanf4_ha_e9        0000000180044e40 f   jsvml_s_tan_windows_x86.obj
+ 0001:00043fb0       __jsvml_tanf16_ha_z0       0000000180044fb0 f   jsvml_s_tan_windows_x86.obj
+ 0001:00044410       __jsvml_tanf8_ha_e9        0000000180045410 f   jsvml_s_tan_windows_x86.obj
+ 0001:000446d0       __jsvml_tanf4_ha_l9        00000001800456d0 f   jsvml_s_tan_windows_x86.obj
+ 0001:00044980       __jsvml_tanf8_ha_l9        0000000180045980 f   jsvml_s_tan_windows_x86.obj
+ 0001:00044ce0       __jsvml_stan_ha_cout_rare_internal 0000000180045ce0 f   jsvml_s_tan_windows_x86.obj
+ 0001:00045870       __jsvml_tanhf4_ha_l9       0000000180046870 f   jsvml_s_tanh_windows_x86.obj
+ 0001:00045ae0       __jsvml_tanhf4_ha_e9       0000000180046ae0 f   jsvml_s_tanh_windows_x86.obj
+ 0001:00045d70       __jsvml_tanhf16_ha_z0      0000000180046d70 f   jsvml_s_tanh_windows_x86.obj
+ 0001:000461a0       __jsvml_tanhf8_ha_l9       00000001800471a0 f   jsvml_s_tanh_windows_x86.obj
+ 0001:000465a0       __jsvml_tanhf8_ha_e9       00000001800475a0 f   jsvml_s_tanh_windows_x86.obj
+ 0001:00046a10       __jsvml_tanhf4_ha_ex       0000000180047a10 f   jsvml_s_tanh_windows_x86.obj
+ 0001:00046dd0       __jsvml_stanh_ha_cout_rare_internal 0000000180047dd0 f   jsvml_s_tanh_windows_x86.obj
+ 0001:00047140       _DllMainCRTStartup         0000000180048140 f   msvcrt:dll_dllmain.obj
+ 0001:00047180       __security_init_cookie     0000000180048180 f   msvcrt:gs_support.obj
+ 0001:0004722c       DllMain                    000000018004822c f   msvcrt:dll_dllmain_stub.obj
+ 0001:00047250       ?__scrt_initialize_type_info@@YAXXZ 0000000180048250 f   msvcrt:tncleanup.obj
+ 0001:00047260       ?__scrt_uninitialize_type_info@@YAXXZ 0000000180048260 f   msvcrt:tncleanup.obj
+ 0001:0004726c       __local_stdio_printf_options 000000018004826c f i msvcrt:default_local_stdio_options.obj
+ 0001:00047274       __local_stdio_scanf_options 0000000180048274 f i msvcrt:default_local_stdio_options.obj
+ 0001:0004727c       __scrt_initialize_default_local_stdio_options 000000018004827c f   msvcrt:default_local_stdio_options.obj
+ 0001:00047298       __scrt_acquire_startup_lock 0000000180048298 f   msvcrt:utility.obj
+ 0001:000472d4       __scrt_dllmain_after_initialize_c 00000001800482d4 f   msvcrt:utility.obj
+ 0001:00047308       __scrt_dllmain_before_initialize_c 0000000180048308 f   msvcrt:utility.obj
+ 0001:00047320       __scrt_dllmain_crt_thread_attach 0000000180048320 f   msvcrt:utility.obj
+ 0001:00047348       __scrt_dllmain_crt_thread_detach 0000000180048348 f   msvcrt:utility.obj
+ 0001:00047360       __scrt_dllmain_exception_filter 0000000180048360 f   msvcrt:utility.obj
+ 0001:000473c0       __scrt_dllmain_uninitialize_c 00000001800483c0 f   msvcrt:utility.obj
+ 0001:000473f0       __scrt_dllmain_uninitialize_critical 00000001800483f0 f   msvcrt:utility.obj
+ 0001:00047404       __scrt_initialize_crt      0000000180048404 f   msvcrt:utility.obj
+ 0001:00047450       __scrt_initialize_onexit_tables 0000000180048450 f   msvcrt:utility.obj
+ 0001:000474dc       __scrt_is_nonwritable_in_current_image 00000001800484dc f   msvcrt:utility.obj
+ 0001:00047574       __scrt_release_startup_lock 0000000180048574 f   msvcrt:utility.obj
+ 0001:00047598       __scrt_uninitialize_crt    0000000180048598 f   msvcrt:utility.obj
+ 0001:000475c4       __scrt_get_dyn_tls_init_callback 00000001800485c4 f   msvcrt:dyn_tls_init.obj
+ 0001:000475cc       __crt_debugger_hook        00000001800485cc f   msvcrt:utility_desktop.obj
+ 0001:000475d4       __scrt_fastfail            00000001800485d4 f   msvcrt:utility_desktop.obj
+ 0001:00047720       _RTC_Initialize            0000000180048720 f   msvcrt:initsect.obj
+ 0001:0004775c       _RTC_Terminate             000000018004875c f   msvcrt:initsect.obj
+ 0001:00047798       _guard_check_icall_nop     0000000180048798 f i msvcrt:guard_support.obj
+ 0001:0004779c       __isa_available_init       000000018004879c f   msvcrt:cpu_disp.obj
+ 0001:00047948       _get_startup_argv_mode     0000000180048948 f   msvcrt:argv_mode.obj
+ 0001:00047950       __scrt_is_ucrt_dll_in_use  0000000180048950 f   msvcrt:ucrt_detection.obj
+ 0001:00047960       __C_specific_handler       0000000180048960 f   vcruntime:VCRUNTIME140.dll
+ 0001:00047966       __std_type_info_destroy_list 0000000180048966 f   vcruntime:VCRUNTIME140.dll
+ 0001:0004796c       memset                     000000018004896c f   vcruntime:VCRUNTIME140.dll
+ 0001:00047972       _initterm                  0000000180048972 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:00047978       _initterm_e                0000000180048978 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:0004797e       _seh_filter_dll            000000018004897e f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:00047984       _configure_narrow_argv     0000000180048984 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:0004798a       _initialize_narrow_environment 000000018004898a f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:00047990       _initialize_onexit_table   0000000180048990 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:00047996       _execute_onexit_table      0000000180048996 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:0004799c       _cexit                     000000018004899c f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:000479a4       __acrt_initialize          00000001800489a4 f   msvcrt:ucrt_stubs.obj
+ 0001:000479a4       __acrt_thread_attach       00000001800489a4 f   msvcrt:ucrt_stubs.obj
+ 0001:000479a4       __acrt_thread_detach       00000001800489a4 f   msvcrt:ucrt_stubs.obj
+ 0001:000479a4       __acrt_uninitialize        00000001800489a4 f   msvcrt:ucrt_stubs.obj
+ 0001:000479a4       __acrt_uninitialize_critical 00000001800489a4 f   msvcrt:ucrt_stubs.obj
+ 0001:000479a4       __scrt_stub_for_acrt_initialize 00000001800489a4 f   msvcrt:ucrt_stubs.obj
+ 0001:000479a4       __scrt_stub_for_acrt_thread_attach 00000001800489a4 f   msvcrt:ucrt_stubs.obj
+ 0001:000479a4       __scrt_stub_for_acrt_thread_detach 00000001800489a4 f   msvcrt:ucrt_stubs.obj
+ 0001:000479a4       __scrt_stub_for_acrt_uninitialize 00000001800489a4 f   msvcrt:ucrt_stubs.obj
+ 0001:000479a4       __scrt_stub_for_acrt_uninitialize_critical 00000001800489a4 f   msvcrt:ucrt_stubs.obj
+ 0001:000479a4       __vcrt_initialize          00000001800489a4 f   msvcrt:ucrt_stubs.obj
+ 0001:000479a4       __vcrt_thread_attach       00000001800489a4 f   msvcrt:ucrt_stubs.obj
+ 0001:000479a4       __vcrt_thread_detach       00000001800489a4 f   msvcrt:ucrt_stubs.obj
+ 0001:000479a4       __vcrt_uninitialize        00000001800489a4 f   msvcrt:ucrt_stubs.obj
+ 0001:000479a4       __vcrt_uninitialize_critical 00000001800489a4 f   msvcrt:ucrt_stubs.obj
+ 0001:000479a8       __scrt_stub_for_is_c_termination_complete 00000001800489a8 f   msvcrt:ucrt_stubs.obj
+ 0001:000479a8       _is_c_termination_complete 00000001800489a8 f   msvcrt:ucrt_stubs.obj
+ 0001:000479ab       memcpy                     00000001800489ab f   vcruntime:VCRUNTIME140.dll
+ 0001:000479d0       _guard_dispatch_icall_nop  00000001800489d0 f   msvcrt:guard_dispatch.obj
+ 0001:000479f0       _guard_xfg_dispatch_icall_nop 00000001800489f0 f   msvcrt:guard_xfg_dispatch.obj
+ 0002:00000000       __imp_QueryPerformanceCounter 0000000180049000     kernel32:KERNEL32.dll
+ 0002:00000008       __imp_GetCurrentProcessId  0000000180049008     kernel32:KERNEL32.dll
+ 0002:00000010       __imp_GetCurrentThreadId   0000000180049010     kernel32:KERNEL32.dll
+ 0002:00000018       __imp_GetSystemTimeAsFileTime 0000000180049018     kernel32:KERNEL32.dll
+ 0002:00000020       __imp_DisableThreadLibraryCalls 0000000180049020     kernel32:KERNEL32.dll
+ 0002:00000028       __imp_InitializeSListHead  0000000180049028     kernel32:KERNEL32.dll
+ 0002:00000030       __imp_RtlCaptureContext    0000000180049030     kernel32:KERNEL32.dll
+ 0002:00000038       __imp_RtlLookupFunctionEntry 0000000180049038     kernel32:KERNEL32.dll
+ 0002:00000040       __imp_RtlVirtualUnwind     0000000180049040     kernel32:KERNEL32.dll
+ 0002:00000048       __imp_IsDebuggerPresent    0000000180049048     kernel32:KERNEL32.dll
+ 0002:00000050       __imp_UnhandledExceptionFilter 0000000180049050     kernel32:KERNEL32.dll
+ 0002:00000058       __imp_SetUnhandledExceptionFilter 0000000180049058     kernel32:KERNEL32.dll
+ 0002:00000060       __imp_IsProcessorFeaturePresent 0000000180049060     kernel32:KERNEL32.dll
+ 0002:00000068       \177KERNEL32_NULL_THUNK_DATA 0000000180049068     kernel32:KERNEL32.dll
+ 0002:00000070       __imp___C_specific_handler 0000000180049070     vcruntime:VCRUNTIME140.dll
+ 0002:00000078       __imp___std_type_info_destroy_list 0000000180049078     vcruntime:VCRUNTIME140.dll
+ 0002:00000080       __imp_memset               0000000180049080     vcruntime:VCRUNTIME140.dll
+ 0002:00000088       __imp_memcpy               0000000180049088     vcruntime:VCRUNTIME140.dll
+ 0002:00000090       \177VCRUNTIME140_NULL_THUNK_DATA 0000000180049090     vcruntime:VCRUNTIME140.dll
+ 0002:00000098       __imp__initterm_e          0000000180049098     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:000000a0       __imp__seh_filter_dll      00000001800490a0     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:000000a8       __imp__configure_narrow_argv 00000001800490a8     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:000000b0       __imp__initialize_narrow_environment 00000001800490b0     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:000000b8       __imp__initialize_onexit_table 00000001800490b8     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:000000c0       __imp__initterm            00000001800490c0     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:000000c8       __imp__execute_onexit_table 00000001800490c8     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:000000d0       __imp__cexit               00000001800490d0     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:000000d8       \177api-ms-win-crt-runtime-l1-1-0_NULL_THUNK_DATA 00000001800490d8     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:000000e0       __guard_check_icall_fptr   00000001800490e0     msvcrt:guard_support.obj
+ 0002:000000e8       __guard_xfg_check_icall_fptr 00000001800490e8     msvcrt:guard_support.obj
+ 0002:000000f0       __guard_dispatch_icall_fptr 00000001800490f0     msvcrt:guard_support.obj
+ 0002:000000f8       __guard_xfg_dispatch_icall_fptr 00000001800490f8     msvcrt:guard_support.obj
+ 0002:00000100       __guard_xfg_table_dispatch_icall_fptr 0000000180049100     msvcrt:guard_support.obj
+ 0002:00000108       __castguard_check_failure_os_handled_fptr 0000000180049108     msvcrt:guard_support.obj
+ 0002:00000110       __guard_memcpy_fptr        0000000180049110     vcruntime:softmemtag.obj
+ 0002:00000118       __xc_a                     0000000180049118     msvcrt:initializers.obj
+ 0002:00000120       __xc_z                     0000000180049120     msvcrt:initializers.obj
+ 0002:00000128       __xi_a                     0000000180049128     msvcrt:initializers.obj
+ 0002:00000130       __xi_z                     0000000180049130     msvcrt:initializers.obj
+ 0002:00000138       __xp_a                     0000000180049138     msvcrt:initializers.obj
+ 0002:00000140       __xp_z                     0000000180049140     msvcrt:initializers.obj
+ 0002:00000148       __xt_a                     0000000180049148     msvcrt:initializers.obj
+ 0002:00000150       __xt_z                     0000000180049150     msvcrt:initializers.obj
+ 0002:00000160       _pDefaultRawDllMain        0000000180049160     msvcrt:dll_dllmain.obj
+ 0002:00000160       _pRawDllMain               0000000180049160     msvcrt:dll_dllmain.obj
+ 0002:00000170       __xmm@ffffffffffffffffffffffffffffffff 0000000180049170     msvcrt:utility.obj
+ 0002:00000180       _load_config_used          0000000180049180     msvcrt:loadcfg.obj
+ 0002:00000380       __volatile_metadata        0000000180049380     <linker-defined>
+ 0002:00000698       __rtc_iaa                  0000000180049698     msvcrt:initsect.obj
+ 0002:000006a0       __rtc_izz                  00000001800496a0     msvcrt:initsect.obj
+ 0002:000006a8       __rtc_taa                  00000001800496a8     msvcrt:initsect.obj
+ 0002:000006b0       __rtc_tzz                  00000001800496b0     msvcrt:initsect.obj
+ 0002:00006cb8       __IMPORT_DESCRIPTOR_KERNEL32 000000018004fcb8     kernel32:KERNEL32.dll
+ 0002:00006ccc       __IMPORT_DESCRIPTOR_VCRUNTIME140 000000018004fccc     vcruntime:VCRUNTIME140.dll
+ 0002:00006ce0       __IMPORT_DESCRIPTOR_api-ms-win-crt-runtime-l1-1-0 000000018004fce0     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00006cf4       __NULL_IMPORT_DESCRIPTOR   000000018004fcf4     kernel32:KERNEL32.dll
+ 0003:00000020       _fltused                   0000000180051020     msvcrt:fltused.obj
+ 0003:00000024       __scrt_native_dllmain_reason 0000000180051024     msvcrt:utility.obj
+ 0003:00000028       __security_cookie_complement 0000000180051028     msvcrt:gs_cookie.obj
+ 0003:00000030       __security_cookie          0000000180051030     msvcrt:gs_cookie.obj
+ 0003:00000038       __isa_available            0000000180051038     msvcrt:cpu_disp.obj
+ 0003:0000003c       __isa_enabled              000000018005103c     msvcrt:cpu_disp.obj
+ 0003:00000040       __memset_fast_string_threshold 0000000180051040     msvcrt:cpu_disp.obj
+ 0003:00000048       __memset_nt_threshold      0000000180051048     msvcrt:cpu_disp.obj
+ 0003:00000050       __scrt_ucrt_dll_is_in_use  0000000180051050     msvcrt:ucrt_stubs.obj
+ 0003:00000070       ?__type_info_root_node@@3U__type_info_node@@A 0000000180051070     msvcrt:tncleanup.obj
+ 0003:00000080       ?_OptionsStorage@?1??__local_stdio_printf_options@@9@4_KA 0000000180051080     msvcrt:default_local_stdio_options.obj
+ 0003:00000088       ?_OptionsStorage@?1??__local_stdio_scanf_options@@9@4_KA 0000000180051088     msvcrt:default_local_stdio_options.obj
+ 0003:00000090       __scrt_current_native_startup_state 0000000180051090     msvcrt:utility.obj
+ 0003:00000098       __scrt_native_startup_lock 0000000180051098     msvcrt:utility.obj
+ 0003:000000d8       __scrt_debugger_hook_flag  00000001800510d8     msvcrt:utility_desktop.obj
+ 0003:000000dc       __favor                    00000001800510dc     msvcrt:cpu_disp.obj
+ 0003:000000e0       __dyn_tls_init_callback    00000001800510e0     <common>
+ 0005:00000000       __jsvml_dacos_ha_data_internal 0000000180054000     jsvml_d_acos_windows_x86.obj
+ 0005:00001c00       __jsvml_dasin_ha_data_internal 0000000180055c00     jsvml_d_asin_windows_x86.obj
+ 0005:00003700       __jsvml_datan2_ha_data_internal 0000000180057700     jsvml_d_atan2_windows_x86.obj
+ 0005:00004c00       __jsvml_datan_ha_data_internal_avx512 0000000180058c00     jsvml_d_atan_windows_x86.obj
+ 0005:00005200       __jsvml_datan_ha_data_internal 0000000180059200     jsvml_d_atan_windows_x86.obj
+ 0005:00006580       __jsvml_dcbrt_ha_data_internal_avx512 000000018005a580     jsvml_d_cbrt_windows_x86.obj
+ 0005:00006b00       __jsvml_dcbrt_ha_data_internal 000000018005ab00     jsvml_d_cbrt_windows_x86.obj
+ 0005:00007a00       __jsvml_dcos_ha_reduction_data_internal 000000018005ba00     jsvml_d_cos_windows_x86.obj
+ 0005:00013c00       __jsvml_dcos_ha_data_internal_ha 0000000180067c00     jsvml_d_cos_windows_x86.obj
+ 0005:00017f80       __jsvml_dcos_ha_data_internal 000000018006bf80     jsvml_d_cos_windows_x86.obj
+ 0005:00018a00       __jsvml_dcosh_ha_data_internal 000000018006ca00     jsvml_d_cosh_windows_x86.obj
+ 0005:0001a200       __jsvml_dexp_ha_data_internal_avx512 000000018006e200     jsvml_d_exp_windows_x86.obj
+ 0005:0001a700       __jsvml_dexp_ha_data_internal 000000018006e700     jsvml_d_exp_windows_x86.obj
+ 0005:0001b500       __jsvml_dexpm1_ha_data_internal_avx512 000000018006f500     jsvml_d_expm1_windows_x86.obj
+ 0005:0001ba40       __jsvml_dexpm1_ha_data_internal 000000018006fa40     jsvml_d_expm1_windows_x86.obj
+ 0005:0001cc00       __jsvml_dhypot_ha_data_internal 0000000180070c00     jsvml_d_hypot_windows_x86.obj
+ 0005:0001e000       __jsvml_dlog10_ha_data_internal_avx512 0000000180072000     jsvml_d_log10_windows_x86.obj
+ 0005:0001e540       __jsvml_dlog10_ha_data_internal 0000000180072540     jsvml_d_log10_windows_x86.obj
+ 0005:00021400       __jsvml_dlog1p_ha_data_internal_avx512 0000000180075400     jsvml_d_log1p_windows_x86.obj
+ 0005:00021900       __jsvml_dlog1p_ha_data_internal 0000000180075900     jsvml_d_log1p_windows_x86.obj
+ 0005:00025700       __jsvml_dlog_ha_data_internal_avx512 0000000180079700     jsvml_d_log_windows_x86.obj
+ 0005:00025bc0       __jsvml_dlog_ha_data_internal 0000000180079bc0     jsvml_d_log_windows_x86.obj
+ 0005:00029800       __jsvml_dpow_ha_data_internal_avx512 000000018007d800     jsvml_d_pow_windows_x86.obj
+ 0005:0002a200       __jsvml_dpow_ha_data_internal 000000018007e200     jsvml_d_pow_windows_x86.obj
+ 0005:00032f00       __jsvml_dsin_ha_reduction_data_internal 0000000180086f00     jsvml_d_sin_windows_x86.obj
+ 0005:0003f100       __jsvml_dsin_ha_data_internal_ha 0000000180093100     jsvml_d_sin_windows_x86.obj
+ 0005:00043480       __jsvml_dsin_ha_data_internal 0000000180097480     jsvml_d_sin_windows_x86.obj
+ 0005:00043f00       __jsvml_dsinh_ha_data_internal 0000000180097f00     jsvml_d_sinh_windows_x86.obj
+ 0005:00048b80       __jsvml_dtan_ha_reduction_data_internal 000000018009cb80     jsvml_d_tan_windows_x86.obj
+ 0005:00054d80       __jsvml_dtan_ha_data_internal 00000001800a8d80     jsvml_d_tan_windows_x86.obj
+ 0005:0005c500       __jsvml_dtanh_ha_data_internal 00000001800b0500     jsvml_d_tanh_windows_x86.obj
+ 0005:0005f000       __jsvml_sacos_ha_data_internal 00000001800b3000     jsvml_s_acos_windows_x86.obj
+ 0005:00060900       __jsvml_sasin_ha_data_internal 00000001800b4900     jsvml_s_asin_windows_x86.obj
+ 0005:00062100       __jsvml_satan2_ha_data_internal 00000001800b6100     jsvml_s_atan2_windows_x86.obj
+ 0005:00063100       __jsvml_satan_ha_data_internal_avx512 00000001800b7100     jsvml_s_atan_windows_x86.obj
+ 0005:00063500       __jsvml_satan_ha_data_internal 00000001800b7500     jsvml_s_atan_windows_x86.obj
+ 0005:00064c80       __jsvml_scbrt_ha_data_internal_avx512 00000001800b8c80     jsvml_s_cbrt_windows_x86.obj
+ 0005:00065040       __jsvml_scbrt_ha_data_internal 00000001800b9040     jsvml_s_cbrt_windows_x86.obj
+ 0005:00065900       __jsvml_scos_ha_data_internal 00000001800b9900     jsvml_s_cos_windows_x86.obj
+ 0005:00067a00       __jsvml_scosh_ha_data_internal 00000001800bba00     jsvml_s_cosh_windows_x86.obj
+ 0005:00069500       __jsvml_sexp_ha_data_internal_avx512 00000001800bd500     jsvml_s_exp_windows_x86.obj
+ 0005:000698c0       __jsvml_sexp_ha_data_internal 00000001800bd8c0     jsvml_s_exp_windows_x86.obj
+ 0005:0006a900       __jsvml_sexpm1_ha_data_internal_avx512 00000001800be900     jsvml_s_expm1_windows_x86.obj
+ 0005:0006acc0       __jsvml_sexpm1_ha_data_internal 00000001800becc0     jsvml_s_expm1_windows_x86.obj
+ 0005:0006b900       __jsvml_shypot_ha_data_internal 00000001800bf900     jsvml_s_hypot_windows_x86.obj
+ 0005:0006cc00       __jsvml_slog10_ha_data_internal_avx512 00000001800c0c00     jsvml_s_log10_windows_x86.obj
+ 0005:0006cfc0       __jsvml_slog10_ha_data_internal 00000001800c0fc0     jsvml_s_log10_windows_x86.obj
+ 0005:0006e000       __jsvml_slog1p_ha_data_internal_avx512 00000001800c2000     jsvml_s_log1p_windows_x86.obj
+ 0005:0006e300       __jsvml_slog1p_ha_data_internal 00000001800c2300     jsvml_s_log1p_windows_x86.obj
+ 0005:0006f400       __jsvml_slog_ha_data_internal_avx512 00000001800c3400     jsvml_s_log_windows_x86.obj
+ 0005:0006fb80       __jsvml_slog_ha_data_internal 00000001800c3b80     jsvml_s_log_windows_x86.obj
+ 0005:00070780       __jsvml_spow_ha_data_internal_avx512 00000001800c4780     jsvml_s_pow_windows_x86.obj
+ 0005:00070e80       __jsvml_spow_ha_data_internal 00000001800c4e80     jsvml_s_pow_windows_x86.obj
+ 0005:00078e00       __jsvml_ssin_ha_data_internal 00000001800cce00     jsvml_s_sin_windows_x86.obj
+ 0005:0007af00       __jsvml_ssinh_ha_data_internal 00000001800cef00     jsvml_s_sinh_windows_x86.obj
+ 0005:0007ca00       __jsvml_stan_ha_data_internal 00000001800d0a00     jsvml_s_tan_windows_x86.obj
+ 0005:0007fc00       __jsvml_stanh_ha_data_internal 00000001800d3c00     jsvml_s_tanh_windows_x86.obj
+
+ entry point at        0001:00047140
+
+ Static symbols
+
+ 0000:fff29000       .debug$S                   0000000180000000     jsvml.exp
+ 0000:fff29000       .debug$S                   0000000180000000     vcruntime:VCRUNTIME140.dll
+ 0000:fff29000       .debug$S                   0000000180000000     vcruntime:VCRUNTIME140.dll
+ 0000:fff29000       .debug$S                   0000000180000000     vcruntime:VCRUNTIME140.dll
+ 0000:fff29000       .debug$S                   0000000180000000     vcruntime:VCRUNTIME140.dll
+ 0000:fff29000       .debug$S                   0000000180000000     vcruntime:VCRUNTIME140.dll
+ 0000:fff29000       .debug$S                   0000000180000000     vcruntime:VCRUNTIME140.dll
+ 0000:fff29000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:fff29000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:fff29000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:fff29000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:fff29000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:fff29000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:fff29000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:fff29000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:fff29000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:fff29000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:fff29000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:fff29000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:fff29000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fff29000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fff29000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fff29000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fff29000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fff29000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fff29000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fff29000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fff29000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fff29000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fff29000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fff29000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fff29000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fff29000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fff29000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0001:00046e20       ?dllmain_crt_dispatch@@YAHQEAUHINSTANCE__@@KQEAX@Z 0000000180047e20 f   msvcrt:dll_dllmain.obj
+ 0001:00046e70       ?dllmain_crt_process_attach@@YAHQEAUHINSTANCE__@@QEAX@Z 0000000180047e70 f   msvcrt:dll_dllmain.obj
+ 0001:00046f88       ?dllmain_crt_process_detach@@YAH_N@Z 0000000180047f88 f   msvcrt:dll_dllmain.obj
+ 0001:0004700c       ?dllmain_dispatch@@YAHQEAUHINSTANCE__@@KQEAX@Z 000000018004800c f   msvcrt:dll_dllmain.obj
+ 0001:000479c0       $$000000                   00000001800489c0     msvcrt:guard_dispatch.obj
+ 0001:000479e0       $$000000                   00000001800489e0     msvcrt:guard_xfg_dispatch.obj
+ 0001:000479f6       ?fin$0@?0??dllmain_crt_process_attach@@YAHQEAUHINSTANCE__@@QEAX@Z@4HA 00000001800489f6 f   msvcrt:dll_dllmain.obj
+ 0001:00047a0d       ?fin$0@?0??dllmain_crt_process_detach@@YAH_N@Z@4HA 0000000180048a0d f   msvcrt:dll_dllmain.obj
+ 0001:00047a26       ?fin$1@?0??dllmain_crt_process_detach@@YAH_N@Z@4HA 0000000180048a26 f   msvcrt:dll_dllmain.obj
+ 0001:00047a3a       ?filt$0@?0??dllmain_dispatch@@YAHQEAUHINSTANCE__@@KQEAX@Z@4HA 0000000180048a3a f   msvcrt:dll_dllmain.obj
+ 0001:00047a70       __scrt_is_nonwritable_in_current_image$filt$0 0000000180048a70 f   msvcrt:utility.obj
+ 0002:00004af8       $unwind$?dllmain_crt_process_attach@@YAHQEAUHINSTANCE__@@QEAX@Z 000000018004daf8     msvcrt:dll_dllmain.obj
+ 0002:00004b34       $unwind$?fin$0@?0??dllmain_crt_process_attach@@YAHQEAUHINSTANCE__@@QEAX@Z@4HA 000000018004db34     msvcrt:dll_dllmain.obj
+ 0002:00004b34       $unwind$?fin$0@?0??dllmain_crt_process_detach@@YAH_N@Z@4HA 000000018004db34     msvcrt:dll_dllmain.obj
+ 0002:00004b34       $unwind$?fin$1@?0??dllmain_crt_process_detach@@YAH_N@Z@4HA 000000018004db34     msvcrt:dll_dllmain.obj
+ 0002:00004b3c       $unwind$?dllmain_crt_process_detach@@YAH_N@Z 000000018004db3c     msvcrt:dll_dllmain.obj
+ 0002:00004b90       $unwind$__scrt_initialize_default_local_stdio_options 000000018004db90     msvcrt:default_local_stdio_options.obj
+ 0002:00004b90       $unwind$?dllmain_crt_dispatch@@YAHQEAUHINSTANCE__@@KQEAX@Z 000000018004db90     msvcrt:dll_dllmain.obj
+ 0002:00004b90       $unwind$DllMain            000000018004db90     msvcrt:dll_dllmain_stub.obj
+ 0002:00004b90       $unwind$__scrt_acquire_startup_lock 000000018004db90     msvcrt:utility.obj
+ 0002:00004b90       $unwind$__scrt_dllmain_after_initialize_c 000000018004db90     msvcrt:utility.obj
+ 0002:00004b90       $unwind$__scrt_dllmain_before_initialize_c 000000018004db90     msvcrt:utility.obj
+ 0002:00004b90       $unwind$__scrt_dllmain_crt_thread_attach 000000018004db90     msvcrt:utility.obj
+ 0002:00004b90       $unwind$__scrt_dllmain_crt_thread_detach 000000018004db90     msvcrt:utility.obj
+ 0002:00004b90       $unwind$__scrt_dllmain_uninitialize_c 000000018004db90     msvcrt:utility.obj
+ 0002:00004b90       $unwind$__scrt_dllmain_uninitialize_critical 000000018004db90     msvcrt:utility.obj
+ 0002:00004b98       $unwind$?dllmain_dispatch@@YAHQEAUHINSTANCE__@@KQEAX@Z 000000018004db98     msvcrt:dll_dllmain.obj
+ 0002:00004bc0       $unwind$?filt$0@?0??dllmain_dispatch@@YAHQEAUHINSTANCE__@@KQEAX@Z@4HA 000000018004dbc0     msvcrt:dll_dllmain.obj
+ 0002:00004bc8       $unwind$_DllMainCRTStartup 000000018004dbc8     msvcrt:dll_dllmain.obj
+ 0002:00004bd8       $unwind$__security_init_cookie 000000018004dbd8     msvcrt:gs_support.obj
+ 0002:00004be4       $unwind$__scrt_is_nonwritable_in_current_image 000000018004dbe4     msvcrt:utility.obj
+ 0002:00004c04       $unwind$__scrt_is_nonwritable_in_current_image$filt$0 000000018004dc04     msvcrt:utility.obj
+ 0002:00004c0c       $unwind$__scrt_initialize_crt 000000018004dc0c     msvcrt:utility.obj
+ 0002:00004c0c       $unwind$__scrt_initialize_onexit_tables 000000018004dc0c     msvcrt:utility.obj
+ 0002:00004c0c       $unwind$__scrt_release_startup_lock 000000018004dc0c     msvcrt:utility.obj
+ 0002:00004c0c       $unwind$__scrt_uninitialize_crt 000000018004dc0c     msvcrt:utility.obj
+ 0002:00004c14       $unwind$__scrt_dllmain_exception_filter 000000018004dc14     msvcrt:utility.obj
+ 0002:00004c28       $unwind$__scrt_fastfail    000000018004dc28     msvcrt:utility_desktop.obj
+ 0002:00004c38       $unwind$_RTC_Initialize    000000018004dc38     msvcrt:initsect.obj
+ 0002:00004c38       $unwind$_RTC_Terminate     000000018004dc38     msvcrt:initsect.obj
+ 0002:00004c44       $unwind$__isa_available_init 000000018004dc44     msvcrt:cpu_disp.obj
+ 0002:00004c58       $xdatasym                  000000018004dc58     msvcrt:guard_dispatch.obj
+ 0002:00004c60       $xdatasym                  000000018004dc60     msvcrt:guard_xfg_dispatch.obj
+ 0002:00004c70       .edata                     000000018004dc70     jsvml.exp
+ 0002:00004c98       rgpv                       000000018004dc98     jsvml.exp
+ 0002:000050d0       rgszName                   000000018004e0d0     jsvml.exp
+ 0002:00005508       rgwOrd                     000000018004e508     jsvml.exp
+ 0002:00005724       szName                     000000018004e724     jsvml.exp
+ 0002:0000572e       $N00001                    000000018004e72e     jsvml.exp
+ 0002:00005742       $N00002                    000000018004e742     jsvml.exp
+ 0002:00005756       $N00003                    000000018004e756     jsvml.exp
+ 0002:0000576a       $N00004                    000000018004e76a     jsvml.exp
+ 0002:0000577e       $N00005                    000000018004e77e     jsvml.exp
+ 0002:00005792       $N00006                    000000018004e792     jsvml.exp
+ 0002:000057a6       $N00007                    000000018004e7a6     jsvml.exp
+ 0002:000057ba       $N00008                    000000018004e7ba     jsvml.exp
+ 0002:000057ce       $N00009                    000000018004e7ce     jsvml.exp
+ 0002:000057e2       $N00010                    000000018004e7e2     jsvml.exp
+ 0002:000057f8       $N00011                    000000018004e7f8     jsvml.exp
+ 0002:0000580d       $N00012                    000000018004e80d     jsvml.exp
+ 0002:00005822       $N00013                    000000018004e822     jsvml.exp
+ 0002:00005837       $N00014                    000000018004e837     jsvml.exp
+ 0002:0000584c       $N00015                    000000018004e84c     jsvml.exp
+ 0002:00005861       $N00016                    000000018004e861     jsvml.exp
+ 0002:00005875       $N00017                    000000018004e875     jsvml.exp
+ 0002:00005889       $N00018                    000000018004e889     jsvml.exp
+ 0002:0000589d       $N00019                    000000018004e89d     jsvml.exp
+ 0002:000058b1       $N00020                    000000018004e8b1     jsvml.exp
+ 0002:000058c5       $N00021                    000000018004e8c5     jsvml.exp
+ 0002:000058d9       $N00022                    000000018004e8d9     jsvml.exp
+ 0002:000058ed       $N00023                    000000018004e8ed     jsvml.exp
+ 0002:00005901       $N00024                    000000018004e901     jsvml.exp
+ 0002:00005915       $N00025                    000000018004e915     jsvml.exp
+ 0002:0000592b       $N00026                    000000018004e92b     jsvml.exp
+ 0002:00005940       $N00027                    000000018004e940     jsvml.exp
+ 0002:00005955       $N00028                    000000018004e955     jsvml.exp
+ 0002:0000596a       $N00029                    000000018004e96a     jsvml.exp
+ 0002:0000597f       $N00030                    000000018004e97f     jsvml.exp
+ 0002:00005994       $N00031                    000000018004e994     jsvml.exp
+ 0002:000059a8       $N00032                    000000018004e9a8     jsvml.exp
+ 0002:000059bc       $N00033                    000000018004e9bc     jsvml.exp
+ 0002:000059d0       $N00034                    000000018004e9d0     jsvml.exp
+ 0002:000059e5       $N00035                    000000018004e9e5     jsvml.exp
+ 0002:000059fa       $N00036                    000000018004e9fa     jsvml.exp
+ 0002:00005a0f       $N00037                    000000018004ea0f     jsvml.exp
+ 0002:00005a24       $N00038                    000000018004ea24     jsvml.exp
+ 0002:00005a39       $N00039                    000000018004ea39     jsvml.exp
+ 0002:00005a4e       $N00040                    000000018004ea4e     jsvml.exp
+ 0002:00005a63       $N00041                    000000018004ea63     jsvml.exp
+ 0002:00005a78       $N00042                    000000018004ea78     jsvml.exp
+ 0002:00005a8d       $N00043                    000000018004ea8d     jsvml.exp
+ 0002:00005aa1       $N00044                    000000018004eaa1     jsvml.exp
+ 0002:00005ab5       $N00045                    000000018004eab5     jsvml.exp
+ 0002:00005ac9       $N00046                    000000018004eac9     jsvml.exp
+ 0002:00005ae0       $N00047                    000000018004eae0     jsvml.exp
+ 0002:00005af6       $N00048                    000000018004eaf6     jsvml.exp
+ 0002:00005b0c       $N00049                    000000018004eb0c     jsvml.exp
+ 0002:00005b22       $N00050                    000000018004eb22     jsvml.exp
+ 0002:00005b38       $N00051                    000000018004eb38     jsvml.exp
+ 0002:00005b4e       $N00052                    000000018004eb4e     jsvml.exp
+ 0002:00005b62       $N00053                    000000018004eb62     jsvml.exp
+ 0002:00005b76       $N00054                    000000018004eb76     jsvml.exp
+ 0002:00005b8a       $N00055                    000000018004eb8a     jsvml.exp
+ 0002:00005ba0       $N00056                    000000018004eba0     jsvml.exp
+ 0002:00005bb5       $N00057                    000000018004ebb5     jsvml.exp
+ 0002:00005bca       $N00058                    000000018004ebca     jsvml.exp
+ 0002:00005bdf       $N00059                    000000018004ebdf     jsvml.exp
+ 0002:00005bf4       $N00060                    000000018004ebf4     jsvml.exp
+ 0002:00005c09       $N00061                    000000018004ec09     jsvml.exp
+ 0002:00005c1d       $N00062                    000000018004ec1d     jsvml.exp
+ 0002:00005c31       $N00063                    000000018004ec31     jsvml.exp
+ 0002:00005c45       $N00064                    000000018004ec45     jsvml.exp
+ 0002:00005c59       $N00065                    000000018004ec59     jsvml.exp
+ 0002:00005c6d       $N00066                    000000018004ec6d     jsvml.exp
+ 0002:00005c81       $N00067                    000000018004ec81     jsvml.exp
+ 0002:00005c95       $N00068                    000000018004ec95     jsvml.exp
+ 0002:00005ca9       $N00069                    000000018004eca9     jsvml.exp
+ 0002:00005cbd       $N00070                    000000018004ecbd     jsvml.exp
+ 0002:00005cd3       $N00071                    000000018004ecd3     jsvml.exp
+ 0002:00005ce8       $N00072                    000000018004ece8     jsvml.exp
+ 0002:00005cfd       $N00073                    000000018004ecfd     jsvml.exp
+ 0002:00005d12       $N00074                    000000018004ed12     jsvml.exp
+ 0002:00005d27       $N00075                    000000018004ed27     jsvml.exp
+ 0002:00005d3c       $N00076                    000000018004ed3c     jsvml.exp
+ 0002:00005d4f       $N00077                    000000018004ed4f     jsvml.exp
+ 0002:00005d62       $N00078                    000000018004ed62     jsvml.exp
+ 0002:00005d75       $N00079                    000000018004ed75     jsvml.exp
+ 0002:00005d88       $N00080                    000000018004ed88     jsvml.exp
+ 0002:00005d9b       $N00081                    000000018004ed9b     jsvml.exp
+ 0002:00005dae       $N00082                    000000018004edae     jsvml.exp
+ 0002:00005dc1       $N00083                    000000018004edc1     jsvml.exp
+ 0002:00005dd4       $N00084                    000000018004edd4     jsvml.exp
+ 0002:00005de7       $N00085                    000000018004ede7     jsvml.exp
+ 0002:00005dfc       $N00086                    000000018004edfc     jsvml.exp
+ 0002:00005e10       $N00087                    000000018004ee10     jsvml.exp
+ 0002:00005e24       $N00088                    000000018004ee24     jsvml.exp
+ 0002:00005e38       $N00089                    000000018004ee38     jsvml.exp
+ 0002:00005e4c       $N00090                    000000018004ee4c     jsvml.exp
+ 0002:00005e60       $N00091                    000000018004ee60     jsvml.exp
+ 0002:00005e74       $N00092                    000000018004ee74     jsvml.exp
+ 0002:00005e88       $N00093                    000000018004ee88     jsvml.exp
+ 0002:00005e9c       $N00094                    000000018004ee9c     jsvml.exp
+ 0002:00005eb0       $N00095                    000000018004eeb0     jsvml.exp
+ 0002:00005ec4       $N00096                    000000018004eec4     jsvml.exp
+ 0002:00005ed8       $N00097                    000000018004eed8     jsvml.exp
+ 0002:00005eec       $N00098                    000000018004eeec     jsvml.exp
+ 0002:00005f00       $N00099                    000000018004ef00     jsvml.exp
+ 0002:00005f14       $N00100                    000000018004ef14     jsvml.exp
+ 0002:00005f2a       $N00101                    000000018004ef2a     jsvml.exp
+ 0002:00005f3f       $N00102                    000000018004ef3f     jsvml.exp
+ 0002:00005f54       $N00103                    000000018004ef54     jsvml.exp
+ 0002:00005f69       $N00104                    000000018004ef69     jsvml.exp
+ 0002:00005f7e       $N00105                    000000018004ef7e     jsvml.exp
+ 0002:00005f93       $N00106                    000000018004ef93     jsvml.exp
+ 0002:00005fa6       $N00107                    000000018004efa6     jsvml.exp
+ 0002:00005fb9       $N00108                    000000018004efb9     jsvml.exp
+ 0002:00005fcc       $N00109                    000000018004efcc     jsvml.exp
+ 0002:00005fdf       $N00110                    000000018004efdf     jsvml.exp
+ 0002:00005ff2       $N00111                    000000018004eff2     jsvml.exp
+ 0002:00006005       $N00112                    000000018004f005     jsvml.exp
+ 0002:00006018       $N00113                    000000018004f018     jsvml.exp
+ 0002:0000602b       $N00114                    000000018004f02b     jsvml.exp
+ 0002:0000603e       $N00115                    000000018004f03e     jsvml.exp
+ 0002:00006053       $N00116                    000000018004f053     jsvml.exp
+ 0002:00006067       $N00117                    000000018004f067     jsvml.exp
+ 0002:0000607b       $N00118                    000000018004f07b     jsvml.exp
+ 0002:0000608f       $N00119                    000000018004f08f     jsvml.exp
+ 0002:000060a3       $N00120                    000000018004f0a3     jsvml.exp
+ 0002:000060b7       $N00121                    000000018004f0b7     jsvml.exp
+ 0002:000060cc       $N00122                    000000018004f0cc     jsvml.exp
+ 0002:000060e1       $N00123                    000000018004f0e1     jsvml.exp
+ 0002:000060f6       $N00124                    000000018004f0f6     jsvml.exp
+ 0002:0000610b       $N00125                    000000018004f10b     jsvml.exp
+ 0002:00006120       $N00126                    000000018004f120     jsvml.exp
+ 0002:00006135       $N00127                    000000018004f135     jsvml.exp
+ 0002:0000614a       $N00128                    000000018004f14a     jsvml.exp
+ 0002:0000615f       $N00129                    000000018004f15f     jsvml.exp
+ 0002:00006174       $N00130                    000000018004f174     jsvml.exp
+ 0002:0000618b       $N00131                    000000018004f18b     jsvml.exp
+ 0002:000061a1       $N00132                    000000018004f1a1     jsvml.exp
+ 0002:000061b7       $N00133                    000000018004f1b7     jsvml.exp
+ 0002:000061cd       $N00134                    000000018004f1cd     jsvml.exp
+ 0002:000061e3       $N00135                    000000018004f1e3     jsvml.exp
+ 0002:000061f9       $N00136                    000000018004f1f9     jsvml.exp
+ 0002:0000620e       $N00137                    000000018004f20e     jsvml.exp
+ 0002:00006223       $N00138                    000000018004f223     jsvml.exp
+ 0002:00006238       $N00139                    000000018004f238     jsvml.exp
+ 0002:0000624d       $N00140                    000000018004f24d     jsvml.exp
+ 0002:00006262       $N00141                    000000018004f262     jsvml.exp
+ 0002:00006277       $N00142                    000000018004f277     jsvml.exp
+ 0002:0000628c       $N00143                    000000018004f28c     jsvml.exp
+ 0002:000062a1       $N00144                    000000018004f2a1     jsvml.exp
+ 0002:000062b6       $N00145                    000000018004f2b6     jsvml.exp
+ 0002:000062cd       $N00146                    000000018004f2cd     jsvml.exp
+ 0002:000062e3       $N00147                    000000018004f2e3     jsvml.exp
+ 0002:000062f9       $N00148                    000000018004f2f9     jsvml.exp
+ 0002:0000630f       $N00149                    000000018004f30f     jsvml.exp
+ 0002:00006325       $N00150                    000000018004f325     jsvml.exp
+ 0002:0000633b       $N00151                    000000018004f33b     jsvml.exp
+ 0002:00006350       $N00152                    000000018004f350     jsvml.exp
+ 0002:00006365       $N00153                    000000018004f365     jsvml.exp
+ 0002:0000637a       $N00154                    000000018004f37a     jsvml.exp
+ 0002:0000638f       $N00155                    000000018004f38f     jsvml.exp
+ 0002:000063a4       $N00156                    000000018004f3a4     jsvml.exp
+ 0002:000063b9       $N00157                    000000018004f3b9     jsvml.exp
+ 0002:000063ce       $N00158                    000000018004f3ce     jsvml.exp
+ 0002:000063e3       $N00159                    000000018004f3e3     jsvml.exp
+ 0002:000063f8       $N00160                    000000018004f3f8     jsvml.exp
+ 0002:0000640f       $N00161                    000000018004f40f     jsvml.exp
+ 0002:00006425       $N00162                    000000018004f425     jsvml.exp
+ 0002:0000643b       $N00163                    000000018004f43b     jsvml.exp
+ 0002:00006451       $N00164                    000000018004f451     jsvml.exp
+ 0002:00006467       $N00165                    000000018004f467     jsvml.exp
+ 0002:0000647d       $N00166                    000000018004f47d     jsvml.exp
+ 0002:00006490       $N00167                    000000018004f490     jsvml.exp
+ 0002:000064a3       $N00168                    000000018004f4a3     jsvml.exp
+ 0002:000064b6       $N00169                    000000018004f4b6     jsvml.exp
+ 0002:000064cb       $N00170                    000000018004f4cb     jsvml.exp
+ 0002:000064e0       $N00171                    000000018004f4e0     jsvml.exp
+ 0002:000064f5       $N00172                    000000018004f4f5     jsvml.exp
+ 0002:0000650a       $N00173                    000000018004f50a     jsvml.exp
+ 0002:0000651f       $N00174                    000000018004f51f     jsvml.exp
+ 0002:00006534       $N00175                    000000018004f534     jsvml.exp
+ 0002:00006549       $N00176                    000000018004f549     jsvml.exp
+ 0002:0000655e       $N00177                    000000018004f55e     jsvml.exp
+ 0002:00006573       $N00178                    000000018004f573     jsvml.exp
+ 0002:0000658a       $N00179                    000000018004f58a     jsvml.exp
+ 0002:000065a0       $N00180                    000000018004f5a0     jsvml.exp
+ 0002:000065b6       $N00181                    000000018004f5b6     jsvml.exp
+ 0002:000065cc       $N00182                    000000018004f5cc     jsvml.exp
+ 0002:000065e2       $N00183                    000000018004f5e2     jsvml.exp
+ 0002:000065f8       $N00184                    000000018004f5f8     jsvml.exp
+ 0002:0000660b       $N00185                    000000018004f60b     jsvml.exp
+ 0002:0000661e       $N00186                    000000018004f61e     jsvml.exp
+ 0002:00006631       $N00187                    000000018004f631     jsvml.exp
+ 0002:00006644       $N00188                    000000018004f644     jsvml.exp
+ 0002:00006657       $N00189                    000000018004f657     jsvml.exp
+ 0002:0000666a       $N00190                    000000018004f66a     jsvml.exp
+ 0002:0000667f       $N00191                    000000018004f67f     jsvml.exp
+ 0002:00006693       $N00192                    000000018004f693     jsvml.exp
+ 0002:000066a7       $N00193                    000000018004f6a7     jsvml.exp
+ 0002:000066bb       $N00194                    000000018004f6bb     jsvml.exp
+ 0002:000066cf       $N00195                    000000018004f6cf     jsvml.exp
+ 0002:000066e3       $N00196                    000000018004f6e3     jsvml.exp
+ 0002:000066f6       $N00197                    000000018004f6f6     jsvml.exp
+ 0002:00006709       $N00198                    000000018004f709     jsvml.exp
+ 0002:0000671c       $N00199                    000000018004f71c     jsvml.exp
+ 0002:0000672f       $N00200                    000000018004f72f     jsvml.exp
+ 0002:00006742       $N00201                    000000018004f742     jsvml.exp
+ 0002:00006755       $N00202                    000000018004f755     jsvml.exp
+ 0002:00006768       $N00203                    000000018004f768     jsvml.exp
+ 0002:0000677b       $N00204                    000000018004f77b     jsvml.exp
+ 0002:0000678e       $N00205                    000000018004f78e     jsvml.exp
+ 0002:000067a3       $N00206                    000000018004f7a3     jsvml.exp
+ 0002:000067b7       $N00207                    000000018004f7b7     jsvml.exp
+ 0002:000067cb       $N00208                    000000018004f7cb     jsvml.exp
+ 0002:000067df       $N00209                    000000018004f7df     jsvml.exp
+ 0002:000067f3       $N00210                    000000018004f7f3     jsvml.exp
+ 0002:00006807       $N00211                    000000018004f807     jsvml.exp
+ 0002:0000681a       $N00212                    000000018004f81a     jsvml.exp
+ 0002:0000682d       $N00213                    000000018004f82d     jsvml.exp
+ 0002:00006840       $N00214                    000000018004f840     jsvml.exp
+ 0002:00006853       $N00215                    000000018004f853     jsvml.exp
+ 0002:00006866       $N00216                    000000018004f866     jsvml.exp
+ 0002:00006879       $N00217                    000000018004f879     jsvml.exp
+ 0002:0000688c       $N00218                    000000018004f88c     jsvml.exp
+ 0002:0000689f       $N00219                    000000018004f89f     jsvml.exp
+ 0002:000068b2       $N00220                    000000018004f8b2     jsvml.exp
+ 0002:000068c7       $N00221                    000000018004f8c7     jsvml.exp
+ 0002:000068db       $N00222                    000000018004f8db     jsvml.exp
+ 0002:000068ef       $N00223                    000000018004f8ef     jsvml.exp
+ 0002:00006903       $N00224                    000000018004f903     jsvml.exp
+ 0002:00006917       $N00225                    000000018004f917     jsvml.exp
+ 0002:0000692b       $N00226                    000000018004f92b     jsvml.exp
+ 0002:0000693f       $N00227                    000000018004f93f     jsvml.exp
+ 0002:00006953       $N00228                    000000018004f953     jsvml.exp
+ 0002:00006967       $N00229                    000000018004f967     jsvml.exp
+ 0002:0000697b       $N00230                    000000018004f97b     jsvml.exp
+ 0002:0000698f       $N00231                    000000018004f98f     jsvml.exp
+ 0002:000069a3       $N00232                    000000018004f9a3     jsvml.exp
+ 0002:000069b7       $N00233                    000000018004f9b7     jsvml.exp
+ 0002:000069cb       $N00234                    000000018004f9cb     jsvml.exp
+ 0002:000069df       $N00235                    000000018004f9df     jsvml.exp
+ 0002:000069f5       $N00236                    000000018004f9f5     jsvml.exp
+ 0002:00006a0a       $N00237                    000000018004fa0a     jsvml.exp
+ 0002:00006a1f       $N00238                    000000018004fa1f     jsvml.exp
+ 0002:00006a34       $N00239                    000000018004fa34     jsvml.exp
+ 0002:00006a49       $N00240                    000000018004fa49     jsvml.exp
+ 0002:00006a5e       $N00241                    000000018004fa5e     jsvml.exp
+ 0002:00006a71       $N00242                    000000018004fa71     jsvml.exp
+ 0002:00006a84       $N00243                    000000018004fa84     jsvml.exp
+ 0002:00006a97       $N00244                    000000018004fa97     jsvml.exp
+ 0002:00006aaa       $N00245                    000000018004faaa     jsvml.exp
+ 0002:00006abd       $N00246                    000000018004fabd     jsvml.exp
+ 0002:00006ad0       $N00247                    000000018004fad0     jsvml.exp
+ 0002:00006ae3       $N00248                    000000018004fae3     jsvml.exp
+ 0002:00006af6       $N00249                    000000018004faf6     jsvml.exp
+ 0002:00006b09       $N00250                    000000018004fb09     jsvml.exp
+ 0002:00006b1e       $N00251                    000000018004fb1e     jsvml.exp
+ 0002:00006b32       $N00252                    000000018004fb32     jsvml.exp
+ 0002:00006b46       $N00253                    000000018004fb46     jsvml.exp
+ 0002:00006b5a       $N00254                    000000018004fb5a     jsvml.exp
+ 0002:00006b6e       $N00255                    000000018004fb6e     jsvml.exp
+ 0002:00006b82       $N00256                    000000018004fb82     jsvml.exp
+ 0002:00006b96       $N00257                    000000018004fb96     jsvml.exp
+ 0002:00006baa       $N00258                    000000018004fbaa     jsvml.exp
+ 0002:00006bbe       $N00259                    000000018004fbbe     jsvml.exp
+ 0002:00006bd2       $N00260                    000000018004fbd2     jsvml.exp
+ 0002:00006be6       $N00261                    000000018004fbe6     jsvml.exp
+ 0002:00006bfa       $N00262                    000000018004fbfa     jsvml.exp
+ 0002:00006c0e       $N00263                    000000018004fc0e     jsvml.exp
+ 0002:00006c22       $N00264                    000000018004fc22     jsvml.exp
+ 0002:00006c36       $N00265                    000000018004fc36     jsvml.exp
+ 0002:00006c4c       $N00266                    000000018004fc4c     jsvml.exp
+ 0002:00006c61       $N00267                    000000018004fc61     jsvml.exp
+ 0002:00006c76       $N00268                    000000018004fc76     jsvml.exp
+ 0002:00006c8b       $N00269                    000000018004fc8b     jsvml.exp
+ 0002:00006ca0       $N00270                    000000018004fca0     jsvml.exp
+ 0002:00006f26       .idata$6                   000000018004ff26     kernel32:KERNEL32.dll
+ 0002:00006f76       .idata$6                   000000018004ff76     vcruntime:VCRUNTIME140.dll
+ 0002:0000702e       .idata$6                   000000018005002e     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0003:00000000       ione                       0000000180051000     jsvml_s_atan2_windows_x86.obj
+ 0003:00000010       ione                       0000000180051010     jsvml_s_cbrt_windows_x86.obj
+ 0003:00000060       ?__proc_attached@@3HA      0000000180051060     msvcrt:dll_dllmain.obj
+ 0003:000000a0       ?is_initialized_as_dll@@3_NA 00000001800510a0     msvcrt:utility.obj
+ 0003:000000a1       ?module_local_atexit_table_initialized@@3_NA 00000001800510a1     msvcrt:utility.obj
+ 0003:000000a8       ?module_local_atexit_table@@3U_onexit_table_t@@A 00000001800510a8     msvcrt:utility.obj
+ 0003:000000c0       ?module_local_at_quick_exit_table@@3U_onexit_table_t@@A 00000001800510c0     msvcrt:utility.obj
+ 0005:000009c0       _vmldACosHATab             00000001800549c0     jsvml_d_acos_windows_x86.obj
+ 0005:00001bc0       _2il0floatpacket_202       0000000180055bc0     jsvml_d_acos_windows_x86.obj
+ 0005:00002540       _vmldASinHATab             0000000180056540     jsvml_d_asin_windows_x86.obj
+ 0005:00004400       _vmldAtanHATab             0000000180058400     jsvml_d_atan2_windows_x86.obj
+ 0005:00004bd8       _2il0floatpacket_51        0000000180058bd8     jsvml_d_atan2_windows_x86.obj
+ 0005:00005c80       _vmldAtanHATab             0000000180059c80     jsvml_d_atan_windows_x86.obj
+ 0005:00006500       __VUNPACK_ODD_ind1_2671_0_2 000000018005a500     jsvml_d_cbrt_windows_x86.obj
+ 0005:00006540       __VUNPACK_ODD_mask_2671_0_2 000000018005a540     jsvml_d_cbrt_windows_x86.obj
+ 0005:00007740       _vmldCbrtHATab             000000018005b740     jsvml_d_cbrt_windows_x86.obj
+ 0005:00007910       _2il0floatpacket_104       000000018005b910     jsvml_d_cbrt_windows_x86.obj
+ 0005:00018500       _2il0floatpacket_70        000000018006c500     jsvml_d_cos_windows_x86.obj
+ 0005:00018520       _2il0floatpacket_71        000000018006c520     jsvml_d_cos_windows_x86.obj
+ 0005:00018540       _2il0floatpacket_72        000000018006c540     jsvml_d_cos_windows_x86.obj
+ 0005:00018560       _2il0floatpacket_73        000000018006c560     jsvml_d_cos_windows_x86.obj
+ 0005:00018580       _2il0floatpacket_74        000000018006c580     jsvml_d_cos_windows_x86.obj
+ 0005:000185a0       _2il0floatpacket_75        000000018006c5a0     jsvml_d_cos_windows_x86.obj
+ 0005:000185c0       _2il0floatpacket_76        000000018006c5c0     jsvml_d_cos_windows_x86.obj
+ 0005:000185e0       _2il0floatpacket_77        000000018006c5e0     jsvml_d_cos_windows_x86.obj
+ 0005:00018600       _2il0floatpacket_78        000000018006c600     jsvml_d_cos_windows_x86.obj
+ 0005:00018620       _2il0floatpacket_79        000000018006c620     jsvml_d_cos_windows_x86.obj
+ 0005:00018640       _2il0floatpacket_80        000000018006c640     jsvml_d_cos_windows_x86.obj
+ 0005:00018660       _2il0floatpacket_81        000000018006c660     jsvml_d_cos_windows_x86.obj
+ 0005:00018680       _2il0floatpacket_82        000000018006c680     jsvml_d_cos_windows_x86.obj
+ 0005:000186a0       _2il0floatpacket_83        000000018006c6a0     jsvml_d_cos_windows_x86.obj
+ 0005:000186c0       _2il0floatpacket_84        000000018006c6c0     jsvml_d_cos_windows_x86.obj
+ 0005:000186e0       _2il0floatpacket_85        000000018006c6e0     jsvml_d_cos_windows_x86.obj
+ 0005:00018700       _2il0floatpacket_86        000000018006c700     jsvml_d_cos_windows_x86.obj
+ 0005:00018720       _2il0floatpacket_87        000000018006c720     jsvml_d_cos_windows_x86.obj
+ 0005:00018740       _2il0floatpacket_88        000000018006c740     jsvml_d_cos_windows_x86.obj
+ 0005:00018760       _2il0floatpacket_89        000000018006c760     jsvml_d_cos_windows_x86.obj
+ 0005:00018780       _2il0floatpacket_90        000000018006c780     jsvml_d_cos_windows_x86.obj
+ 0005:000187a0       _2il0floatpacket_34        000000018006c7a0     jsvml_d_cos_windows_x86.obj
+ 0005:000187b0       _2il0floatpacket_35        000000018006c7b0     jsvml_d_cos_windows_x86.obj
+ 0005:000187c0       _2il0floatpacket_36        000000018006c7c0     jsvml_d_cos_windows_x86.obj
+ 0005:000187d0       _2il0floatpacket_37        000000018006c7d0     jsvml_d_cos_windows_x86.obj
+ 0005:000187e0       _2il0floatpacket_38        000000018006c7e0     jsvml_d_cos_windows_x86.obj
+ 0005:000187f0       _2il0floatpacket_39        000000018006c7f0     jsvml_d_cos_windows_x86.obj
+ 0005:00018800       _2il0floatpacket_40        000000018006c800     jsvml_d_cos_windows_x86.obj
+ 0005:00018810       _2il0floatpacket_41        000000018006c810     jsvml_d_cos_windows_x86.obj
+ 0005:00018820       _2il0floatpacket_42        000000018006c820     jsvml_d_cos_windows_x86.obj
+ 0005:00018830       _2il0floatpacket_43        000000018006c830     jsvml_d_cos_windows_x86.obj
+ 0005:00018840       _2il0floatpacket_44        000000018006c840     jsvml_d_cos_windows_x86.obj
+ 0005:00018850       _2il0floatpacket_45        000000018006c850     jsvml_d_cos_windows_x86.obj
+ 0005:00018860       _2il0floatpacket_46        000000018006c860     jsvml_d_cos_windows_x86.obj
+ 0005:00018870       _2il0floatpacket_47        000000018006c870     jsvml_d_cos_windows_x86.obj
+ 0005:00018880       _2il0floatpacket_48        000000018006c880     jsvml_d_cos_windows_x86.obj
+ 0005:00018890       _2il0floatpacket_49        000000018006c890     jsvml_d_cos_windows_x86.obj
+ 0005:000188a0       _2il0floatpacket_50        000000018006c8a0     jsvml_d_cos_windows_x86.obj
+ 0005:000188b0       _2il0floatpacket_51        000000018006c8b0     jsvml_d_cos_windows_x86.obj
+ 0005:000188c0       _2il0floatpacket_69        000000018006c8c0     jsvml_d_cos_windows_x86.obj
+ 0005:000188d0       _2il0floatpacket_52        000000018006c8d0     jsvml_d_cos_windows_x86.obj
+ 0005:000188d8       _2il0floatpacket_53        000000018006c8d8     jsvml_d_cos_windows_x86.obj
+ 0005:000188e0       _2il0floatpacket_54        000000018006c8e0     jsvml_d_cos_windows_x86.obj
+ 0005:000188e8       _2il0floatpacket_55        000000018006c8e8     jsvml_d_cos_windows_x86.obj
+ 0005:000188f0       _2il0floatpacket_56        000000018006c8f0     jsvml_d_cos_windows_x86.obj
+ 0005:000188f8       _2il0floatpacket_57        000000018006c8f8     jsvml_d_cos_windows_x86.obj
+ 0005:00018900       _2il0floatpacket_58        000000018006c900     jsvml_d_cos_windows_x86.obj
+ 0005:00018908       _2il0floatpacket_59        000000018006c908     jsvml_d_cos_windows_x86.obj
+ 0005:00018910       _2il0floatpacket_60        000000018006c910     jsvml_d_cos_windows_x86.obj
+ 0005:00018918       _2il0floatpacket_61        000000018006c918     jsvml_d_cos_windows_x86.obj
+ 0005:00018920       _2il0floatpacket_62        000000018006c920     jsvml_d_cos_windows_x86.obj
+ 0005:00018928       _2il0floatpacket_63        000000018006c928     jsvml_d_cos_windows_x86.obj
+ 0005:00018930       _2il0floatpacket_64        000000018006c930     jsvml_d_cos_windows_x86.obj
+ 0005:00018938       _2il0floatpacket_65        000000018006c938     jsvml_d_cos_windows_x86.obj
+ 0005:00018940       _2il0floatpacket_66        000000018006c940     jsvml_d_cos_windows_x86.obj
+ 0005:00018948       _2il0floatpacket_67        000000018006c948     jsvml_d_cos_windows_x86.obj
+ 0005:00018950       _2il0floatpacket_68        000000018006c950     jsvml_d_cos_windows_x86.obj
+ 0005:00018958       _vmldCosHATab              000000018006c958     jsvml_d_cos_windows_x86.obj
+ 0005:00019cc0       _vmldCoshHATab             000000018006dcc0     jsvml_d_cosh_windows_x86.obj
+ 0005:0001af40       _2il0floatpacket_34        000000018006ef40     jsvml_d_exp_windows_x86.obj
+ 0005:0001af60       _imldExpHATab              000000018006ef60     jsvml_d_exp_windows_x86.obj
+ 0005:0001b400       _2il0floatpacket_33        000000018006f400     jsvml_d_exp_windows_x86.obj
+ 0005:0001c6c0       _imldExpHATab              00000001800706c0     jsvml_d_expm1_windows_x86.obj
+ 0005:0001cb60       _2il0floatpacket_33        0000000180070b60     jsvml_d_expm1_windows_x86.obj
+ 0005:0001cf80       _vmldHypotHATab            0000000180070f80     jsvml_d_hypot_windows_x86.obj
+ 0005:00020c80       _vmldLgHATab               0000000180074c80     jsvml_d_log10_windows_x86.obj
+ 0005:00021320       _2il0floatpacket_28        0000000180075320     jsvml_d_log10_windows_x86.obj
+ 0005:00021330       _2il0floatpacket_102       0000000180075330     jsvml_d_log10_windows_x86.obj
+ 0005:00021340       _2il0floatpacket_101       0000000180075340     jsvml_d_log10_windows_x86.obj
+ 0005:00024f80       _imldLnHATab               0000000180078f80     jsvml_d_log1p_windows_x86.obj
+ 0005:00025610       _2il0floatpacket_31        0000000180079610     jsvml_d_log1p_windows_x86.obj
+ 0005:00025620       _2il0floatpacket_97        0000000180079620     jsvml_d_log1p_windows_x86.obj
+ 0005:00025630       _2il0floatpacket_96        0000000180079630     jsvml_d_log1p_windows_x86.obj
+ 0005:00029100       _imldLnHATab               000000018007d100     jsvml_d_log_windows_x86.obj
+ 0005:00029790       _2il0floatpacket_26        000000018007d790     jsvml_d_log_windows_x86.obj
+ 0005:000297a0       _2il0floatpacket_92        000000018007d7a0     jsvml_d_log_windows_x86.obj
+ 0005:000297b0       _2il0floatpacket_91        000000018007d7b0     jsvml_d_log_windows_x86.obj
+ 0005:00031400       _vmldPowHATab              0000000180085400     jsvml_d_pow_windows_x86.obj
+ 0005:00043a80       _2il0floatpacket_54        0000000180097a80     jsvml_d_sin_windows_x86.obj
+ 0005:00043aa0       _2il0floatpacket_55        0000000180097aa0     jsvml_d_sin_windows_x86.obj
+ 0005:00043ac0       _2il0floatpacket_56        0000000180097ac0     jsvml_d_sin_windows_x86.obj
+ 0005:00043ae0       _2il0floatpacket_57        0000000180097ae0     jsvml_d_sin_windows_x86.obj
+ 0005:00043b00       _2il0floatpacket_58        0000000180097b00     jsvml_d_sin_windows_x86.obj
+ 0005:00043b20       _2il0floatpacket_59        0000000180097b20     jsvml_d_sin_windows_x86.obj
+ 0005:00043b40       _2il0floatpacket_60        0000000180097b40     jsvml_d_sin_windows_x86.obj
+ 0005:00043b60       _2il0floatpacket_61        0000000180097b60     jsvml_d_sin_windows_x86.obj
+ 0005:00043b80       _2il0floatpacket_62        0000000180097b80     jsvml_d_sin_windows_x86.obj
+ 0005:00043ba0       _2il0floatpacket_63        0000000180097ba0     jsvml_d_sin_windows_x86.obj
+ 0005:00043bc0       _2il0floatpacket_64        0000000180097bc0     jsvml_d_sin_windows_x86.obj
+ 0005:00043be0       _2il0floatpacket_65        0000000180097be0     jsvml_d_sin_windows_x86.obj
+ 0005:00043c00       _2il0floatpacket_66        0000000180097c00     jsvml_d_sin_windows_x86.obj
+ 0005:00043c20       _2il0floatpacket_67        0000000180097c20     jsvml_d_sin_windows_x86.obj
+ 0005:00043c40       _2il0floatpacket_68        0000000180097c40     jsvml_d_sin_windows_x86.obj
+ 0005:00043c60       _2il0floatpacket_69        0000000180097c60     jsvml_d_sin_windows_x86.obj
+ 0005:00043c80       _2il0floatpacket_70        0000000180097c80     jsvml_d_sin_windows_x86.obj
+ 0005:00043ca0       _2il0floatpacket_71        0000000180097ca0     jsvml_d_sin_windows_x86.obj
+ 0005:00043cc0       _2il0floatpacket_72        0000000180097cc0     jsvml_d_sin_windows_x86.obj
+ 0005:00043ce0       _2il0floatpacket_36        0000000180097ce0     jsvml_d_sin_windows_x86.obj
+ 0005:00043cf0       _2il0floatpacket_37        0000000180097cf0     jsvml_d_sin_windows_x86.obj
+ 0005:00043d00       _2il0floatpacket_38        0000000180097d00     jsvml_d_sin_windows_x86.obj
+ 0005:00043d10       _2il0floatpacket_39        0000000180097d10     jsvml_d_sin_windows_x86.obj
+ 0005:00043d20       _2il0floatpacket_40        0000000180097d20     jsvml_d_sin_windows_x86.obj
+ 0005:00043d30       _2il0floatpacket_41        0000000180097d30     jsvml_d_sin_windows_x86.obj
+ 0005:00043d40       _2il0floatpacket_42        0000000180097d40     jsvml_d_sin_windows_x86.obj
+ 0005:00043d50       _2il0floatpacket_43        0000000180097d50     jsvml_d_sin_windows_x86.obj
+ 0005:00043d60       _2il0floatpacket_44        0000000180097d60     jsvml_d_sin_windows_x86.obj
+ 0005:00043d70       _2il0floatpacket_45        0000000180097d70     jsvml_d_sin_windows_x86.obj
+ 0005:00043d80       _2il0floatpacket_46        0000000180097d80     jsvml_d_sin_windows_x86.obj
+ 0005:00043d90       _2il0floatpacket_47        0000000180097d90     jsvml_d_sin_windows_x86.obj
+ 0005:00043da0       _2il0floatpacket_48        0000000180097da0     jsvml_d_sin_windows_x86.obj
+ 0005:00043db0       _2il0floatpacket_49        0000000180097db0     jsvml_d_sin_windows_x86.obj
+ 0005:00043dc0       _2il0floatpacket_50        0000000180097dc0     jsvml_d_sin_windows_x86.obj
+ 0005:00043dd0       _2il0floatpacket_51        0000000180097dd0     jsvml_d_sin_windows_x86.obj
+ 0005:00043de0       _2il0floatpacket_52        0000000180097de0     jsvml_d_sin_windows_x86.obj
+ 0005:00043df0       _2il0floatpacket_53        0000000180097df0     jsvml_d_sin_windows_x86.obj
+ 0005:00043e00       _2il0floatpacket_73        0000000180097e00     jsvml_d_sin_windows_x86.obj
+ 0005:00043e10       _2il0floatpacket_74        0000000180097e10     jsvml_d_sin_windows_x86.obj
+ 0005:00043e18       _2il0floatpacket_75        0000000180097e18     jsvml_d_sin_windows_x86.obj
+ 0005:00043e20       _2il0floatpacket_76        0000000180097e20     jsvml_d_sin_windows_x86.obj
+ 0005:00043e28       _2il0floatpacket_77        0000000180097e28     jsvml_d_sin_windows_x86.obj
+ 0005:00043e30       _2il0floatpacket_78        0000000180097e30     jsvml_d_sin_windows_x86.obj
+ 0005:00043e38       _2il0floatpacket_79        0000000180097e38     jsvml_d_sin_windows_x86.obj
+ 0005:00043e40       _2il0floatpacket_80        0000000180097e40     jsvml_d_sin_windows_x86.obj
+ 0005:00043e48       _2il0floatpacket_81        0000000180097e48     jsvml_d_sin_windows_x86.obj
+ 0005:00043e50       _2il0floatpacket_82        0000000180097e50     jsvml_d_sin_windows_x86.obj
+ 0005:00043e58       _2il0floatpacket_83        0000000180097e58     jsvml_d_sin_windows_x86.obj
+ 0005:00043e60       _2il0floatpacket_84        0000000180097e60     jsvml_d_sin_windows_x86.obj
+ 0005:00043e68       _2il0floatpacket_85        0000000180097e68     jsvml_d_sin_windows_x86.obj
+ 0005:00043e70       _2il0floatpacket_86        0000000180097e70     jsvml_d_sin_windows_x86.obj
+ 0005:00043e78       _2il0floatpacket_87        0000000180097e78     jsvml_d_sin_windows_x86.obj
+ 0005:00043e80       _2il0floatpacket_88        0000000180097e80     jsvml_d_sin_windows_x86.obj
+ 0005:00043e88       _2il0floatpacket_89        0000000180097e88     jsvml_d_sin_windows_x86.obj
+ 0005:00043e90       _2il0floatpacket_90        0000000180097e90     jsvml_d_sin_windows_x86.obj
+ 0005:00043e98       _vmldSinHATab              0000000180097e98     jsvml_d_sin_windows_x86.obj
+ 0005:00048640       _vmldSinhHATab             000000018009c640     jsvml_d_sinh_windows_x86.obj
+ 0005:00048af0       _2il0floatpacket_105       000000018009caf0     jsvml_d_sinh_windows_x86.obj
+ 0005:00048b00       __VUNPACK_EVEN_ind1_3308_0_10 000000018009cb00     jsvml_d_tan_windows_x86.obj
+ 0005:00048b40       __VUNPACK_EVEN_mask_3308_0_10 000000018009cb40     jsvml_d_tan_windows_x86.obj
+ 0005:0005bf80       _2il0floatpacket_46        00000001800aff80     jsvml_d_tan_windows_x86.obj
+ 0005:0005bfa0       _2il0floatpacket_47        00000001800affa0     jsvml_d_tan_windows_x86.obj
+ 0005:0005bfc0       _2il0floatpacket_48        00000001800affc0     jsvml_d_tan_windows_x86.obj
+ 0005:0005bfe0       _2il0floatpacket_49        00000001800affe0     jsvml_d_tan_windows_x86.obj
+ 0005:0005c000       _2il0floatpacket_50        00000001800b0000     jsvml_d_tan_windows_x86.obj
+ 0005:0005c020       _2il0floatpacket_51        00000001800b0020     jsvml_d_tan_windows_x86.obj
+ 0005:0005c040       _2il0floatpacket_52        00000001800b0040     jsvml_d_tan_windows_x86.obj
+ 0005:0005c060       _2il0floatpacket_53        00000001800b0060     jsvml_d_tan_windows_x86.obj
+ 0005:0005c080       _2il0floatpacket_76        00000001800b0080     jsvml_d_tan_windows_x86.obj
+ 0005:0005c0a0       _2il0floatpacket_79        00000001800b00a0     jsvml_d_tan_windows_x86.obj
+ 0005:0005c0c0       _2il0floatpacket_80        00000001800b00c0     jsvml_d_tan_windows_x86.obj
+ 0005:0005c0e0       _2il0floatpacket_81        00000001800b00e0     jsvml_d_tan_windows_x86.obj
+ 0005:0005c100       _2il0floatpacket_82        00000001800b0100     jsvml_d_tan_windows_x86.obj
+ 0005:0005c120       _2il0floatpacket_83        00000001800b0120     jsvml_d_tan_windows_x86.obj
+ 0005:0005c140       _2il0floatpacket_84        00000001800b0140     jsvml_d_tan_windows_x86.obj
+ 0005:0005c160       _2il0floatpacket_85        00000001800b0160     jsvml_d_tan_windows_x86.obj
+ 0005:0005c180       _2il0floatpacket_86        00000001800b0180     jsvml_d_tan_windows_x86.obj
+ 0005:0005c1a0       _2il0floatpacket_87        00000001800b01a0     jsvml_d_tan_windows_x86.obj
+ 0005:0005c1c0       _2il0floatpacket_88        00000001800b01c0     jsvml_d_tan_windows_x86.obj
+ 0005:0005c1e0       _2il0floatpacket_89        00000001800b01e0     jsvml_d_tan_windows_x86.obj
+ 0005:0005c200       _2il0floatpacket_90        00000001800b0200     jsvml_d_tan_windows_x86.obj
+ 0005:0005c220       _2il0floatpacket_91        00000001800b0220     jsvml_d_tan_windows_x86.obj
+ 0005:0005c240       _2il0floatpacket_92        00000001800b0240     jsvml_d_tan_windows_x86.obj
+ 0005:0005c260       _2il0floatpacket_93        00000001800b0260     jsvml_d_tan_windows_x86.obj
+ 0005:0005c280       _2il0floatpacket_26        00000001800b0280     jsvml_d_tan_windows_x86.obj
+ 0005:0005c290       _2il0floatpacket_27        00000001800b0290     jsvml_d_tan_windows_x86.obj
+ 0005:0005c2a0       _2il0floatpacket_28        00000001800b02a0     jsvml_d_tan_windows_x86.obj
+ 0005:0005c2b0       _2il0floatpacket_29        00000001800b02b0     jsvml_d_tan_windows_x86.obj
+ 0005:0005c2c0       _2il0floatpacket_30        00000001800b02c0     jsvml_d_tan_windows_x86.obj
+ 0005:0005c2d0       _2il0floatpacket_31        00000001800b02d0     jsvml_d_tan_windows_x86.obj
+ 0005:0005c2e0       _2il0floatpacket_32        00000001800b02e0     jsvml_d_tan_windows_x86.obj
+ 0005:0005c2f0       _2il0floatpacket_33        00000001800b02f0     jsvml_d_tan_windows_x86.obj
+ 0005:0005c300       _2il0floatpacket_34        00000001800b0300     jsvml_d_tan_windows_x86.obj
+ 0005:0005c310       _2il0floatpacket_35        00000001800b0310     jsvml_d_tan_windows_x86.obj
+ 0005:0005c320       _2il0floatpacket_36        00000001800b0320     jsvml_d_tan_windows_x86.obj
+ 0005:0005c330       _2il0floatpacket_37        00000001800b0330     jsvml_d_tan_windows_x86.obj
+ 0005:0005c340       _2il0floatpacket_38        00000001800b0340     jsvml_d_tan_windows_x86.obj
+ 0005:0005c350       _2il0floatpacket_39        00000001800b0350     jsvml_d_tan_windows_x86.obj
+ 0005:0005c360       _2il0floatpacket_40        00000001800b0360     jsvml_d_tan_windows_x86.obj
+ 0005:0005c370       _2il0floatpacket_41        00000001800b0370     jsvml_d_tan_windows_x86.obj
+ 0005:0005c380       _2il0floatpacket_42        00000001800b0380     jsvml_d_tan_windows_x86.obj
+ 0005:0005c390       _2il0floatpacket_43        00000001800b0390     jsvml_d_tan_windows_x86.obj
+ 0005:0005c3a0       _2il0floatpacket_44        00000001800b03a0     jsvml_d_tan_windows_x86.obj
+ 0005:0005c3b0       _2il0floatpacket_45        00000001800b03b0     jsvml_d_tan_windows_x86.obj
+ 0005:0005c3c0       _2il0floatpacket_54        00000001800b03c0     jsvml_d_tan_windows_x86.obj
+ 0005:0005c3d0       _2il0floatpacket_55        00000001800b03d0     jsvml_d_tan_windows_x86.obj
+ 0005:0005c3e0       _2il0floatpacket_56        00000001800b03e0     jsvml_d_tan_windows_x86.obj
+ 0005:0005c3f0       _2il0floatpacket_57        00000001800b03f0     jsvml_d_tan_windows_x86.obj
+ 0005:0005c400       _2il0floatpacket_58        00000001800b0400     jsvml_d_tan_windows_x86.obj
+ 0005:0005c410       _2il0floatpacket_59        00000001800b0410     jsvml_d_tan_windows_x86.obj
+ 0005:0005c418       _2il0floatpacket_60        00000001800b0418     jsvml_d_tan_windows_x86.obj
+ 0005:0005c420       _2il0floatpacket_61        00000001800b0420     jsvml_d_tan_windows_x86.obj
+ 0005:0005c428       _2il0floatpacket_62        00000001800b0428     jsvml_d_tan_windows_x86.obj
+ 0005:0005c430       _2il0floatpacket_63        00000001800b0430     jsvml_d_tan_windows_x86.obj
+ 0005:0005c438       _2il0floatpacket_64        00000001800b0438     jsvml_d_tan_windows_x86.obj
+ 0005:0005c440       _2il0floatpacket_65        00000001800b0440     jsvml_d_tan_windows_x86.obj
+ 0005:0005c448       _2il0floatpacket_66        00000001800b0448     jsvml_d_tan_windows_x86.obj
+ 0005:0005c450       _2il0floatpacket_67        00000001800b0450     jsvml_d_tan_windows_x86.obj
+ 0005:0005c458       _2il0floatpacket_68        00000001800b0458     jsvml_d_tan_windows_x86.obj
+ 0005:0005c460       _2il0floatpacket_69        00000001800b0460     jsvml_d_tan_windows_x86.obj
+ 0005:0005c468       _2il0floatpacket_70        00000001800b0468     jsvml_d_tan_windows_x86.obj
+ 0005:0005c470       _2il0floatpacket_71        00000001800b0470     jsvml_d_tan_windows_x86.obj
+ 0005:0005c478       _2il0floatpacket_72        00000001800b0478     jsvml_d_tan_windows_x86.obj
+ 0005:0005c480       _2il0floatpacket_73        00000001800b0480     jsvml_d_tan_windows_x86.obj
+ 0005:0005c488       _2il0floatpacket_74        00000001800b0488     jsvml_d_tan_windows_x86.obj
+ 0005:0005c490       _2il0floatpacket_75        00000001800b0490     jsvml_d_tan_windows_x86.obj
+ 0005:0005c498       _2il0floatpacket_77        00000001800b0498     jsvml_d_tan_windows_x86.obj
+ 0005:0005c4a0       _2il0floatpacket_78        00000001800b04a0     jsvml_d_tan_windows_x86.obj
+ 0005:0005c4a8       _vmldTanHATab              00000001800b04a8     jsvml_d_tan_windows_x86.obj
+ 0005:0005ef40       _2il0floatpacket_17        00000001800b2f40     jsvml_d_tanh_windows_x86.obj
+ 0005:0005ef50       _imldTanhHATab             00000001800b2f50     jsvml_d_tanh_windows_x86.obj
+ 0005:0005f640       _vmldACosHATab             00000001800b3640     jsvml_s_acos_windows_x86.obj
+ 0005:00060840       _2il0floatpacket_205       00000001800b4840     jsvml_s_acos_windows_x86.obj
+ 0005:00060ec0       _vmldASinHATab             00000001800b4ec0     jsvml_s_asin_windows_x86.obj
+ 0005:000628c0       _vmldAtanHATab             00000001800b68c0     jsvml_s_atan2_windows_x86.obj
+ 0005:00063d00       _vmlsAtanHATab             00000001800b7d00     jsvml_s_atan_windows_x86.obj
+ 0005:00064500       vscbrt_ha_cout_data        00000001800b8500     jsvml_s_cbrt_windows_x86.obj
+ 0005:00065800       _2il0floatpacket_46        00000001800b9800     jsvml_s_cbrt_windows_x86.obj
+ 0005:00065820       _2il0floatpacket_51        00000001800b9820     jsvml_s_cbrt_windows_x86.obj
+ 0005:00065824       _2il0floatpacket_52        00000001800b9824     jsvml_s_cbrt_windows_x86.obj
+ 0005:00065828       _2il0floatpacket_53        00000001800b9828     jsvml_s_cbrt_windows_x86.obj
+ 0005:0006582c       _2il0floatpacket_54        00000001800b982c     jsvml_s_cbrt_windows_x86.obj
+ 0005:00066f40       _vmldCosHATab              00000001800baf40     jsvml_s_cos_windows_x86.obj
+ 0005:000677c0       _vmlReductionTab           00000001800bb7c0     jsvml_s_cos_windows_x86.obj
+ 0005:00068fc0       _vmldCoshHATab             00000001800bcfc0     jsvml_s_cosh_windows_x86.obj
+ 0005:0006a340       _2il0floatpacket_38        00000001800be340     jsvml_s_exp_windows_x86.obj
+ 0005:0006a360       _vmldExpHATab              00000001800be360     jsvml_s_exp_windows_x86.obj
+ 0005:0006a800       _2il0floatpacket_37        00000001800be800     jsvml_s_exp_windows_x86.obj
+ 0005:0006b380       _vmldExpHATab              00000001800bf380     jsvml_s_expm1_windows_x86.obj
+ 0005:0006b820       _2il0floatpacket_29        00000001800bf820     jsvml_s_expm1_windows_x86.obj
+ 0005:0006bb40       _vmlsHypotHATab            00000001800bfb40     jsvml_s_hypot_windows_x86.obj
+ 0005:0006dc00       _vmldLgHATab               00000001800c1c00     jsvml_s_log10_windows_x86.obj
+ 0005:0006df50       _2il0floatpacket_20        00000001800c1f50     jsvml_s_log10_windows_x86.obj
+ 0005:0006df60       _2il0floatpacket_93        00000001800c1f60     jsvml_s_log10_windows_x86.obj
+ 0005:0006df64       _2il0floatpacket_94        00000001800c1f64     jsvml_s_log10_windows_x86.obj
+ 0005:0006df68       _2il0floatpacket_95        00000001800c1f68     jsvml_s_log10_windows_x86.obj
+ 0005:0006df6c       _2il0floatpacket_96        00000001800c1f6c     jsvml_s_log10_windows_x86.obj
+ 0005:0006df70       _2il0floatpacket_97        00000001800c1f70     jsvml_s_log10_windows_x86.obj
+ 0005:0006df74       _2il0floatpacket_98        00000001800c1f74     jsvml_s_log10_windows_x86.obj
+ 0005:0006df78       _2il0floatpacket_99        00000001800c1f78     jsvml_s_log10_windows_x86.obj
+ 0005:0006df7c       _2il0floatpacket_100       00000001800c1f7c     jsvml_s_log10_windows_x86.obj
+ 0005:0006df80       _2il0floatpacket_101       00000001800c1f80     jsvml_s_log10_windows_x86.obj
+ 0005:0006df84       _2il0floatpacket_102       00000001800c1f84     jsvml_s_log10_windows_x86.obj
+ 0005:0006df88       _2il0floatpacket_103       00000001800c1f88     jsvml_s_log10_windows_x86.obj
+ 0005:0006df8c       _2il0floatpacket_104       00000001800c1f8c     jsvml_s_log10_windows_x86.obj
+ 0005:0006df90       _2il0floatpacket_105       00000001800c1f90     jsvml_s_log10_windows_x86.obj
+ 0005:0006df94       _2il0floatpacket_106       00000001800c1f94     jsvml_s_log10_windows_x86.obj
+ 0005:0006df98       _2il0floatpacket_107       00000001800c1f98     jsvml_s_log10_windows_x86.obj
+ 0005:0006df9c       _2il0floatpacket_108       00000001800c1f9c     jsvml_s_log10_windows_x86.obj
+ 0005:0006dfa0       _2il0floatpacket_109       00000001800c1fa0     jsvml_s_log10_windows_x86.obj
+ 0005:0006efc0       _vmldLnHATab               00000001800c2fc0     jsvml_s_log1p_windows_x86.obj
+ 0005:0006f310       _2il0floatpacket_23        00000001800c3310     jsvml_s_log1p_windows_x86.obj
+ 0005:0006f320       _2il0floatpacket_92        00000001800c3320     jsvml_s_log1p_windows_x86.obj
+ 0005:0006f324       _2il0floatpacket_93        00000001800c3324     jsvml_s_log1p_windows_x86.obj
+ 0005:0006f328       _2il0floatpacket_94        00000001800c3328     jsvml_s_log1p_windows_x86.obj
+ 0005:0006f32c       _2il0floatpacket_95        00000001800c332c     jsvml_s_log1p_windows_x86.obj
+ 0005:0006f330       _2il0floatpacket_96        00000001800c3330     jsvml_s_log1p_windows_x86.obj
+ 0005:0006f334       _2il0floatpacket_97        00000001800c3334     jsvml_s_log1p_windows_x86.obj
+ 0005:0006f338       _2il0floatpacket_98        00000001800c3338     jsvml_s_log1p_windows_x86.obj
+ 0005:0006f33c       _2il0floatpacket_99        00000001800c333c     jsvml_s_log1p_windows_x86.obj
+ 0005:0006f340       _2il0floatpacket_100       00000001800c3340     jsvml_s_log1p_windows_x86.obj
+ 0005:0006f344       _2il0floatpacket_101       00000001800c3344     jsvml_s_log1p_windows_x86.obj
+ 0005:0006f348       _2il0floatpacket_102       00000001800c3348     jsvml_s_log1p_windows_x86.obj
+ 0005:0006f34c       _2il0floatpacket_103       00000001800c334c     jsvml_s_log1p_windows_x86.obj
+ 0005:0006f350       _2il0floatpacket_104       00000001800c3350     jsvml_s_log1p_windows_x86.obj
+ 0005:0006f354       _2il0floatpacket_105       00000001800c3354     jsvml_s_log1p_windows_x86.obj
+ 0005:0006f358       _2il0floatpacket_106       00000001800c3358     jsvml_s_log1p_windows_x86.obj
+ 0005:0006f35c       _2il0floatpacket_107       00000001800c335c     jsvml_s_log1p_windows_x86.obj
+ 0005:00070040       _imlsLnHATab               00000001800c4040     jsvml_s_log_windows_x86.obj
+ 0005:000706d0       _2il0floatpacket_87        00000001800c46d0     jsvml_s_log_windows_x86.obj
+ 0005:000706e0       _2il0floatpacket_86        00000001800c46e0     jsvml_s_log_windows_x86.obj
+ 0005:00070700       __VPACK_ODD_ind_2742_0_4   00000001800c4700     jsvml_s_pow_windows_x86.obj
+ 0005:00070740       __VPACK_ODD_ind_2743_0_4   00000001800c4740     jsvml_s_pow_windows_x86.obj
+ 0005:00078700       _vmlsPowHATab              00000001800cc700     jsvml_s_pow_windows_x86.obj
+ 0005:00078cf0       _2il0floatpacket_40        00000001800cccf0     jsvml_s_pow_windows_x86.obj
+ 0005:00078d00       _2il0floatpacket_143       00000001800ccd00     jsvml_s_pow_windows_x86.obj
+ 0005:00078d04       _2il0floatpacket_144       00000001800ccd04     jsvml_s_pow_windows_x86.obj
+ 0005:00078d08       _2il0floatpacket_145       00000001800ccd08     jsvml_s_pow_windows_x86.obj
+ 0005:00078d0c       _2il0floatpacket_146       00000001800ccd0c     jsvml_s_pow_windows_x86.obj
+ 0005:00078d10       _2il0floatpacket_147       00000001800ccd10     jsvml_s_pow_windows_x86.obj
+ 0005:00078d14       _2il0floatpacket_148       00000001800ccd14     jsvml_s_pow_windows_x86.obj
+ 0005:00078d18       _2il0floatpacket_149       00000001800ccd18     jsvml_s_pow_windows_x86.obj
+ 0005:00078d1c       _2il0floatpacket_150       00000001800ccd1c     jsvml_s_pow_windows_x86.obj
+ 0005:00078d20       _2il0floatpacket_151       00000001800ccd20     jsvml_s_pow_windows_x86.obj
+ 0005:00078d24       _2il0floatpacket_152       00000001800ccd24     jsvml_s_pow_windows_x86.obj
+ 0005:00078d28       _2il0floatpacket_153       00000001800ccd28     jsvml_s_pow_windows_x86.obj
+ 0005:00078d2c       _2il0floatpacket_154       00000001800ccd2c     jsvml_s_pow_windows_x86.obj
+ 0005:00078d30       _2il0floatpacket_155       00000001800ccd30     jsvml_s_pow_windows_x86.obj
+ 0005:00078d38       _2il0floatpacket_157       00000001800ccd38     jsvml_s_pow_windows_x86.obj
+ 0005:0007a380       _vmldSinHATab              00000001800ce380     jsvml_s_sin_windows_x86.obj
+ 0005:0007ac20       _vmlReductionTab           00000001800cec20     jsvml_s_sin_windows_x86.obj
+ 0005:0007c500       _vmldSinhHATab             00000001800d0500     jsvml_s_sinh_windows_x86.obj
+ 0005:0007c9b0       _2il0floatpacket_103       00000001800d09b0     jsvml_s_sinh_windows_x86.obj
+ 0005:0007e4c0       _2il0floatpacket_27        00000001800d24c0     jsvml_s_tan_windows_x86.obj
+ 0005:0007e4e0       _vmldTanHATab              00000001800d24e0     jsvml_s_tan_windows_x86.obj
+ 0005:0007f960       _vmlReductionTab           00000001800d3960     jsvml_s_tan_windows_x86.obj
+ 0005:0007fb90       _2il0floatpacket_26        00000001800d3b90     jsvml_s_tan_windows_x86.obj
+ 0005:00080980       _imlsTanhHATab             00000001800d4980     jsvml_s_tanh_windows_x86.obj
+ 0006:00000060       $R000000                   00000001800d5060     jsvml.dll.res

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Subir video - Mi TikTok</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="uploader">
+    <h2>Subir video</h2>
+    <p>Esta página te permite subir un video a Firebase Storage y guardar metadatos en Firestore. Sigue las instrucciones en <code>FIREBASE.md</code> para configurar tu proyecto y pegar tu config en <code>firebase-config.js</code>.</p>
+
+    <section class="auth-section">
+      <h3>Acceso / Subir</h3>
+      <div class="auth-controls">
+        <input id="email" placeholder="Email (opcional)" />
+        <input id="password" type="password" placeholder="Contraseña" />
+        <button id="signup-btn" type="button">Crear cuenta</button>
+        <button id="login-btn" type="button">Iniciar sesión</button>
+        <button id="anon-btn" type="button">Entrar como invitado</button>
+        <button id="signout-btn" type="button" style="display:none">Cerrar sesión</button>
+      </div>
+    </section>
+
+    <form id="upload-form">
+      <label for="title">Título</label>
+      <input id="title" name="title" required maxlength="80" />
+
+      <label for="file">Video (.mp4)</label>
+      <input id="file" name="file" type="file" accept="video/mp4" required />
+
+      <label for="caption">Caption (opcional)</label>
+      <input id="caption" name="caption" maxlength="140" />
+
+      <button id="upload-btn" type="submit">Subir</button>
+    </form>
+
+    <div id="upload-status"></div>
+
+    <p><a href="index.html">Volver al feed</a></p>
+  </main>
+
+  <!-- Carga tu configuración real en firebase-config.js (no lo subas al repo) -->
+  <script src="firebase-config.js"></script>
+  <script src="upload.js" defer></script>
+</body>
+</html>

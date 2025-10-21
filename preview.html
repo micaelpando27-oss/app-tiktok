@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Preview - Mini TikTok</title>
+  <!-- Usamos estilos internos solo para la preview: no cargamos style.css para evitar conflictos -->
+  <style>
+    /* estilos pequeños solo para preview */
+    body{background:#000;color:#fff;font-family:Arial, sans-serif;padding:16px}
+    .guide{max-width:900px;margin:0 auto}
+    .card-preview{height:80vh;border-radius:10px;overflow:hidden;position:relative;background:#111;margin-bottom:1rem}
+    .annot{background:rgba(255,255,255,.04);padding:.6rem;border-radius:8px;margin-bottom:.6rem}
+    .callout{position:absolute;background:rgba(0,0,0,.6);padding:.5rem .7rem;border-radius:6px;border:1px solid rgba(255,255,255,.04)}
+    .callout.left{left:12px;bottom:18vh}
+    .callout.right{right:12px;bottom:18vh}
+  </style>
+</head>
+<body>
+  <div class="guide">
+    <h1>Preview: una tarjeta de la app</h1>
+    <p class="annot">Esta página muestra una sola tarjeta simplificada para que veas la estructura: template, overlay y acciones a la derecha. No carga vídeos pesados; el reproductor está simulado.</p>
+
+    <div class="card-preview">
+      <!-- Ahora incluimos un <video> real para que la preview reproduzca -->
+      <video id="preview-video" class="clip-preview" muted loop playsinline style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#000">
+        <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4" type="video/mp4">
+        Tu navegador no soporta video.
+      </video>
+      <div style="position:absolute;left:18px;bottom:30px;color:#fff;font-weight:700;font-size:20px">Video 1 (título)</div>
+
+      <!-- overlay izquierdo: comentarios y caja de texto -->
+      <div style="position:absolute;left:18px;bottom:12px;max-width:420px">
+        <div style="margin-bottom:6px"><input id="preview-comment-input" placeholder="Comenta..." style="padding:.6rem .8rem;border-radius:8px;background:#0b0b0b;color:#fff;border:0;width:280px"/></div>
+        <div style="color:#fff;opacity:.9">Comentarios mostrados abajo:</div>
+        <ul id="preview-comments" style="margin-top:.4rem;color:#ddd"><li>¡Genial!</li><li>Me encanta</li></ul>
+      </div>
+
+      <!-- acciones a la derecha -->
+      <div style="position:absolute;right:18px;bottom:18vh;display:flex;flex-direction:column;align-items:center;gap:14px">
+        <div style="width:56px;height:56px;border-radius:50%;background:linear-gradient(45deg,#ff6b8a,#ff2d6f);border:2px solid #fff"></div>
+        <button id="preview-follow" style="background:#ff2d6f;color:#fff;border-radius:18px;padding:.4rem .6rem;border:0">Seguir</button>
+        <button id="preview-mute" style="width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.06);border:0">�</button>
+        <button id="preview-like" style="width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.06);border:0">❤️</button>
+        <div id="preview-like-count" style="color:#fff;margin-top:8px">143</div>
+      </div>
+
+      <div class="callout left">Template: ver <code>index.html</code> → &lt;template id="card-template"&gt;</div>
+      <div class="callout right">Lógica: ver <code>scrypt.js</code> → <em>createCard()</em>, observer, events</div>
+    </div>
+
+    <div class="annot"><strong>Cómo abrir:</strong> abre <code>preview.html</code> o sirve la carpeta y visita <code>http://localhost:8000/preview.html</code>.</div>
+    <div class="annot">Siguientes pasos sugeridos: inspecciona el DOM con F12, abre <code>index.html</code> para ver la plantilla y <code>scrypt.js</code> para entender cómo se clona y se añaden los handlers.</div>
+  </div>
+  <script>
+    // Script pequeño que activa los controles de la preview
+    (function(){
+      const video = document.getElementById('preview-video');
+      const muteBtn = document.getElementById('preview-mute');
+      const likeBtn = document.getElementById('preview-like');
+      const likeCount = document.getElementById('preview-like-count');
+      const followBtn = document.getElementById('preview-follow');
+      const commentInput = document.getElementById('preview-comment-input');
+      const comments = document.getElementById('preview-comments');
+
+      // autoplay/loop may be blocked; try to play on user interaction
+      document.addEventListener('click', () => { if (video.paused) video.play().catch(()=>{}); }, { once: true });
+
+      muteBtn.addEventListener('click', () => {
+        video.muted = !video.muted;
+        muteBtn.textContent = video.muted ? '🔈' : '🔊';
+      });
+
+      let count = Number(likeCount.textContent) || 0;
+      likeBtn.addEventListener('click', () => {
+        count += 1; likeCount.textContent = count;
+        likeBtn.animate([{ transform: 'scale(1)' }, { transform: 'scale(1.15)' }, { transform: 'scale(1)' }], { duration: 300 });
+      });
+
+      followBtn.addEventListener('click', () => {
+        followBtn.textContent = followBtn.textContent === 'Seguir' ? 'Siguiendo' : 'Seguir';
+      });
+
+      commentInput.addEventListener('keypress', (e) => {
+        if (e.key === 'Enter' && commentInput.value.trim()) {
+          const li = document.createElement('li'); li.textContent = commentInput.value.trim(); comments.appendChild(li); commentInput.value = '';
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

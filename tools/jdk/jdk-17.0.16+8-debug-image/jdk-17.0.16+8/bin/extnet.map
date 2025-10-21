@@ -1,0 +1,384 @@
+ extnet
+
+ Timestamp is 5aca6421 (reproducible build file hash)
+
+ Preferred load address is 0000000180000000
+
+ Start         Length     Name                   Class
+ 0001:00000000 00001130H .text$mn                CODE
+ 0001:00001130 00000036H .text$mn$00             CODE
+ 0001:00001166 00000092H .text$x                 CODE
+ 0002:00000000 00000148H .idata$5                DATA
+ 0002:00000148 00000038H .00cfg                  DATA
+ 0002:00000180 00000008H .CRT$XCA                DATA
+ 0002:00000188 00000008H .CRT$XCZ                DATA
+ 0002:00000190 00000008H .CRT$XIA                DATA
+ 0002:00000198 00000008H .CRT$XIZ                DATA
+ 0002:000001a0 00000008H .CRT$XPA                DATA
+ 0002:000001a8 00000008H .CRT$XPZ                DATA
+ 0002:000001b0 00000008H .CRT$XTA                DATA
+ 0002:000001b8 00000008H .CRT$XTZ                DATA
+ 0002:000001c0 00000000H .gehcont$y              DATA
+ 0002:000001c0 00000000H .gfids$y                DATA
+ 0002:000001c0 00000340H .rdata                  DATA
+ 0002:00000500 00000000H .rdata$CastGuardVftablesA DATA
+ 0002:00000500 00000000H .rdata$CastGuardVftablesC DATA
+ 0002:00000500 0000006cH .rdata$voltmd           DATA
+ 0002:0000056c 000002b4H .rdata$zzzdbg           DATA
+ 0002:00000820 00000008H .rtc$IAA                DATA
+ 0002:00000828 00000008H .rtc$IZZ                DATA
+ 0002:00000830 00000008H .rtc$TAA                DATA
+ 0002:00000838 00000008H .rtc$TZZ                DATA
+ 0002:00000840 000001d0H .xdata                  DATA
+ 0002:00000a10 00000208H .edata                  DATA
+ 0002:00000c18 00000064H .idata$2                DATA
+ 0002:00000c7c 00000014H .idata$3                DATA
+ 0002:00000c90 00000148H .idata$4                DATA
+ 0002:00000dd8 000002e2H .idata$6                DATA
+ 0003:00000000 00000040H .data                   DATA
+ 0003:00000040 000005f8H .bss                    DATA
+ 0004:00000000 00000234H .pdata                  DATA
+ 0005:00000000 00000060H .rsrc$01                DATA
+ 0005:00000060 00000328H .rsrc$02                DATA
+
+  Address         Publics by Value              Rva+Base               Lib:Object
+
+ 0000:00000000       __AbsoluteZero             0000000000000000     <absolute>
+ 0000:00000000       ___safe_se_handler_count   0000000000000000     <absolute>
+ 0000:00000000       ___safe_se_handler_table   0000000000000000     <absolute>
+ 0000:00000000       __arm64x_extra_rfe_table   0000000000000000     <absolute>
+ 0000:00000000       __arm64x_extra_rfe_table_size 0000000000000000     <absolute>
+ 0000:00000000       __arm64x_native_entrypoint 0000000000000000     <absolute>
+ 0000:00000000       __arm64x_redirection_metadata 0000000000000000     <absolute>
+ 0000:00000000       __arm64x_redirection_metadata_count 0000000000000000     <absolute>
+ 0000:00000000       __dynamic_value_reloc_table 0000000000000000     <absolute>
+ 0000:00000000       __enclave_config           0000000000000000     <absolute>
+ 0000:00000000       __guard_check_icall_a64n_fptr 0000000000000000     <absolute>
+ 0000:00000000       __guard_eh_cont_count      0000000000000000     <absolute>
+ 0000:00000000       __guard_eh_cont_table      0000000000000000     <absolute>
+ 0000:00000000       __guard_fids_count         0000000000000000     <absolute>
+ 0000:00000000       __guard_fids_table         0000000000000000     <absolute>
+ 0000:00000000       __guard_iat_count          0000000000000000     <absolute>
+ 0000:00000000       __guard_iat_table          0000000000000000     <absolute>
+ 0000:00000000       __guard_longjmp_count      0000000000000000     <absolute>
+ 0000:00000000       __guard_longjmp_table      0000000000000000     <absolute>
+ 0000:00000000       __hybrid_auxiliary_delayload_iat 0000000000000000     <absolute>
+ 0000:00000000       __hybrid_auxiliary_delayload_iat_copy 0000000000000000     <absolute>
+ 0000:00000000       __hybrid_auxiliary_iat     0000000000000000     <absolute>
+ 0000:00000000       __hybrid_auxiliary_iat_copy 0000000000000000     <absolute>
+ 0000:00000000       __hybrid_code_map          0000000000000000     <absolute>
+ 0000:00000000       __hybrid_code_map_count    0000000000000000     <absolute>
+ 0000:00000000       __hybrid_image_info_bitfield 0000000000000000     <absolute>
+ 0000:00000000       __x64_code_ranges_to_entry_points 0000000000000000     <absolute>
+ 0000:00000000       __x64_code_ranges_to_entry_points_count 0000000000000000     <absolute>
+ 0000:00000100       __guard_flags              0000000000000100     <absolute>
+ 0000:00000000       __ImageBase                0000000180000000     <linker-defined>
+ 0001:00000000       Java_jdk_net_WindowsSocketOptions_getTcpKeepAliveIntvl0 0000000180001000 f   WindowsSocketOptions.obj
+ 0001:00000050       Java_jdk_net_WindowsSocketOptions_getTcpKeepAliveProbes0 0000000180001050 f   WindowsSocketOptions.obj
+ 0001:000000a0       Java_jdk_net_WindowsSocketOptions_getTcpKeepAliveTime0 00000001800010a0 f   WindowsSocketOptions.obj
+ 0001:000000f0       Java_jdk_net_WindowsSocketOptions_keepAliveOptionsSupported0 00000001800010f0 f   WindowsSocketOptions.obj
+ 0001:00000134       Java_jdk_net_WindowsSocketOptions_setTcpKeepAliveIntvl0 0000000180001134 f   WindowsSocketOptions.obj
+ 0001:00000178       Java_jdk_net_WindowsSocketOptions_setTcpKeepAliveProbes0 0000000180001178 f   WindowsSocketOptions.obj
+ 0001:000001bc       Java_jdk_net_WindowsSocketOptions_setTcpKeepAliveTime0 00000001800011bc f   WindowsSocketOptions.obj
+ 0001:00000352       JNU_ThrowByName            0000000180001352 f   java:java.dll
+ 0001:00000358       JNU_ThrowByNameWithLastError 0000000180001358 f   java:java.dll
+ 0001:00000360       __GSHandlerCheck           0000000180001360 f   MSVCRT:gshandler.obj
+ 0001:00000380       __GSHandlerCheckCommon     0000000180001380 f   MSVCRT:gshandler.obj
+ 0001:000003f0       __security_check_cookie    00000001800013f0 f   MSVCRT:amdsecgs.obj
+ 0001:00000730       _DllMainCRTStartup         0000000180001730 f   MSVCRT:dll_dllmain.obj
+ 0001:00000770       __raise_securityfailure    0000000180001770 f   MSVCRT:gs_report.obj
+ 0001:000007a4       __report_gsfailure         00000001800017a4 f   MSVCRT:gs_report.obj
+ 0001:000008ec       __security_init_cookie     00000001800018ec f   MSVCRT:gs_support.obj
+ 0001:00000998       DllMain                    0000000180001998 f   MSVCRT:dll_dllmain_stub.obj
+ 0001:000009bc       ?__scrt_initialize_type_info@@YAXXZ 00000001800019bc f   MSVCRT:tncleanup.obj
+ 0001:000009cc       ?__scrt_uninitialize_type_info@@YAXXZ 00000001800019cc f   MSVCRT:tncleanup.obj
+ 0001:000009d8       __local_stdio_printf_options 00000001800019d8 f i MSVCRT:default_local_stdio_options.obj
+ 0001:000009e0       __local_stdio_scanf_options 00000001800019e0 f i MSVCRT:default_local_stdio_options.obj
+ 0001:000009e8       __scrt_initialize_default_local_stdio_options 00000001800019e8 f   MSVCRT:default_local_stdio_options.obj
+ 0001:00000a04       __scrt_acquire_startup_lock 0000000180001a04 f   MSVCRT:utility.obj
+ 0001:00000a40       __scrt_dllmain_after_initialize_c 0000000180001a40 f   MSVCRT:utility.obj
+ 0001:00000a74       __scrt_dllmain_before_initialize_c 0000000180001a74 f   MSVCRT:utility.obj
+ 0001:00000a8c       __scrt_dllmain_crt_thread_attach 0000000180001a8c f   MSVCRT:utility.obj
+ 0001:00000ab4       __scrt_dllmain_crt_thread_detach 0000000180001ab4 f   MSVCRT:utility.obj
+ 0001:00000acc       __scrt_dllmain_exception_filter 0000000180001acc f   MSVCRT:utility.obj
+ 0001:00000b2c       __scrt_dllmain_uninitialize_c 0000000180001b2c f   MSVCRT:utility.obj
+ 0001:00000b5c       __scrt_dllmain_uninitialize_critical 0000000180001b5c f   MSVCRT:utility.obj
+ 0001:00000b70       __scrt_initialize_crt      0000000180001b70 f   MSVCRT:utility.obj
+ 0001:00000bbc       __scrt_initialize_onexit_tables 0000000180001bbc f   MSVCRT:utility.obj
+ 0001:00000c48       __scrt_is_nonwritable_in_current_image 0000000180001c48 f   MSVCRT:utility.obj
+ 0001:00000ce0       __scrt_release_startup_lock 0000000180001ce0 f   MSVCRT:utility.obj
+ 0001:00000d04       __scrt_uninitialize_crt    0000000180001d04 f   MSVCRT:utility.obj
+ 0001:00000d30       __scrt_get_dyn_tls_init_callback 0000000180001d30 f   MSVCRT:dyn_tls_init.obj
+ 0001:00000d38       __crt_debugger_hook        0000000180001d38 f   MSVCRT:utility_desktop.obj
+ 0001:00000d40       __scrt_fastfail            0000000180001d40 f   MSVCRT:utility_desktop.obj
+ 0001:00000e8c       _RTC_Initialize            0000000180001e8c f   MSVCRT:initsect.obj
+ 0001:00000ec8       _RTC_Terminate             0000000180001ec8 f   MSVCRT:initsect.obj
+ 0001:00000f04       _guard_check_icall_nop     0000000180001f04 f i MSVCRT:guard_support.obj
+ 0001:00000f08       __isa_available_init       0000000180001f08 f   MSVCRT:cpu_disp.obj
+ 0001:000010b4       _get_startup_argv_mode     00000001800020b4 f   MSVCRT:argv_mode.obj
+ 0001:000010bc       __scrt_is_ucrt_dll_in_use  00000001800020bc f   MSVCRT:ucrt_detection.obj
+ 0001:000010d0       __C_specific_handler       00000001800020d0 f   vcruntime:VCRUNTIME140.dll
+ 0001:000010d6       __std_type_info_destroy_list 00000001800020d6 f   vcruntime:VCRUNTIME140.dll
+ 0001:000010dc       memset                     00000001800020dc f   vcruntime:VCRUNTIME140.dll
+ 0001:000010e2       _initterm                  00000001800020e2 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:000010e8       _initterm_e                00000001800020e8 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:000010ee       _seh_filter_dll            00000001800020ee f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:000010f4       _configure_narrow_argv     00000001800020f4 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:000010fa       _initialize_narrow_environment 00000001800020fa f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:00001100       _initialize_onexit_table   0000000180002100 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:00001106       _execute_onexit_table      0000000180002106 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:0000110c       _cexit                     000000018000210c f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:00001114       __acrt_initialize          0000000180002114 f   MSVCRT:ucrt_stubs.obj
+ 0001:00001114       __acrt_thread_attach       0000000180002114 f   MSVCRT:ucrt_stubs.obj
+ 0001:00001114       __acrt_thread_detach       0000000180002114 f   MSVCRT:ucrt_stubs.obj
+ 0001:00001114       __acrt_uninitialize        0000000180002114 f   MSVCRT:ucrt_stubs.obj
+ 0001:00001114       __acrt_uninitialize_critical 0000000180002114 f   MSVCRT:ucrt_stubs.obj
+ 0001:00001114       __scrt_stub_for_acrt_initialize 0000000180002114 f   MSVCRT:ucrt_stubs.obj
+ 0001:00001114       __scrt_stub_for_acrt_thread_attach 0000000180002114 f   MSVCRT:ucrt_stubs.obj
+ 0001:00001114       __scrt_stub_for_acrt_thread_detach 0000000180002114 f   MSVCRT:ucrt_stubs.obj
+ 0001:00001114       __scrt_stub_for_acrt_uninitialize 0000000180002114 f   MSVCRT:ucrt_stubs.obj
+ 0001:00001114       __scrt_stub_for_acrt_uninitialize_critical 0000000180002114 f   MSVCRT:ucrt_stubs.obj
+ 0001:00001114       __vcrt_initialize          0000000180002114 f   MSVCRT:ucrt_stubs.obj
+ 0001:00001114       __vcrt_thread_attach       0000000180002114 f   MSVCRT:ucrt_stubs.obj
+ 0001:00001114       __vcrt_thread_detach       0000000180002114 f   MSVCRT:ucrt_stubs.obj
+ 0001:00001114       __vcrt_uninitialize        0000000180002114 f   MSVCRT:ucrt_stubs.obj
+ 0001:00001114       __vcrt_uninitialize_critical 0000000180002114 f   MSVCRT:ucrt_stubs.obj
+ 0001:00001118       __scrt_stub_for_is_c_termination_complete 0000000180002118 f   MSVCRT:ucrt_stubs.obj
+ 0001:00001118       _is_c_termination_complete 0000000180002118 f   MSVCRT:ucrt_stubs.obj
+ 0001:0000111b       memcpy                     000000018000211b f   vcruntime:VCRUNTIME140.dll
+ 0001:00001140       _guard_dispatch_icall_nop  0000000180002140 f   MSVCRT:guard_dispatch.obj
+ 0001:00001160       _guard_xfg_dispatch_icall_nop 0000000180002160 f   MSVCRT:guard_xfg_dispatch.obj
+ 0002:00000000       __imp_InitializeSListHead  0000000180003000     kernel32:KERNEL32.dll
+ 0002:00000008       __imp_GetSystemTimeAsFileTime 0000000180003008     kernel32:KERNEL32.dll
+ 0002:00000010       __imp_GetCurrentThreadId   0000000180003010     kernel32:KERNEL32.dll
+ 0002:00000018       __imp_GetCurrentProcessId  0000000180003018     kernel32:KERNEL32.dll
+ 0002:00000020       __imp_QueryPerformanceCounter 0000000180003020     kernel32:KERNEL32.dll
+ 0002:00000028       __imp_IsProcessorFeaturePresent 0000000180003028     kernel32:KERNEL32.dll
+ 0002:00000030       __imp_TerminateProcess     0000000180003030     kernel32:KERNEL32.dll
+ 0002:00000038       __imp_IsDebuggerPresent    0000000180003038     kernel32:KERNEL32.dll
+ 0002:00000040       __imp_GetCurrentProcess    0000000180003040     kernel32:KERNEL32.dll
+ 0002:00000048       __imp_RtlCaptureContext    0000000180003048     kernel32:KERNEL32.dll
+ 0002:00000050       __imp_RtlLookupFunctionEntry 0000000180003050     kernel32:KERNEL32.dll
+ 0002:00000058       __imp_RtlVirtualUnwind     0000000180003058     kernel32:KERNEL32.dll
+ 0002:00000060       __imp_UnhandledExceptionFilter 0000000180003060     kernel32:KERNEL32.dll
+ 0002:00000068       __imp_SetUnhandledExceptionFilter 0000000180003068     kernel32:KERNEL32.dll
+ 0002:00000070       __imp_DisableThreadLibraryCalls 0000000180003070     kernel32:KERNEL32.dll
+ 0002:00000078       \177KERNEL32_NULL_THUNK_DATA 0000000180003078     kernel32:KERNEL32.dll
+ 0002:00000080       __imp___std_type_info_destroy_list 0000000180003080     vcruntime:VCRUNTIME140.dll
+ 0002:00000088       __imp_memset               0000000180003088     vcruntime:VCRUNTIME140.dll
+ 0002:00000090       __imp___C_specific_handler 0000000180003090     vcruntime:VCRUNTIME140.dll
+ 0002:00000098       __imp_memcpy               0000000180003098     vcruntime:VCRUNTIME140.dll
+ 0002:000000a0       \177VCRUNTIME140_NULL_THUNK_DATA 00000001800030a0     vcruntime:VCRUNTIME140.dll
+ 0002:000000a8       __imp_getsockopt           00000001800030a8     ws2_32:WS2_32.dll
+ 0002:000000b0       __imp_setsockopt           00000001800030b0     ws2_32:WS2_32.dll
+ 0002:000000b8       __imp_socket               00000001800030b8     ws2_32:WS2_32.dll
+ 0002:000000c0       __imp_WSAGetLastError      00000001800030c0     ws2_32:WS2_32.dll
+ 0002:000000c8       __imp_WSACleanup           00000001800030c8     ws2_32:WS2_32.dll
+ 0002:000000d0       __imp_WSAStartup           00000001800030d0     ws2_32:WS2_32.dll
+ 0002:000000d8       __imp_closesocket          00000001800030d8     ws2_32:WS2_32.dll
+ 0002:000000e0       \177WS2_32_NULL_THUNK_DATA 00000001800030e0     ws2_32:WS2_32.dll
+ 0002:000000e8       __imp__cexit               00000001800030e8     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:000000f0       __imp__initterm            00000001800030f0     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:000000f8       __imp__initterm_e          00000001800030f8     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000100       __imp__seh_filter_dll      0000000180003100     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000108       __imp__configure_narrow_argv 0000000180003108     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000110       __imp__initialize_narrow_environment 0000000180003110     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000118       __imp__initialize_onexit_table 0000000180003118     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000120       __imp__execute_onexit_table 0000000180003120     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000128       \177api-ms-win-crt-runtime-l1-1-0_NULL_THUNK_DATA 0000000180003128     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000130       __imp_JNU_ThrowByNameWithLastError 0000000180003130     java:java.dll
+ 0002:00000138       __imp_JNU_ThrowByName      0000000180003138     java:java.dll
+ 0002:00000140       \177java_NULL_THUNK_DATA   0000000180003140     java:java.dll
+ 0002:00000148       __guard_check_icall_fptr   0000000180003148     MSVCRT:guard_support.obj
+ 0002:00000150       __guard_xfg_check_icall_fptr 0000000180003150     MSVCRT:guard_support.obj
+ 0002:00000158       __guard_dispatch_icall_fptr 0000000180003158     MSVCRT:guard_support.obj
+ 0002:00000160       __guard_xfg_dispatch_icall_fptr 0000000180003160     MSVCRT:guard_support.obj
+ 0002:00000168       __guard_xfg_table_dispatch_icall_fptr 0000000180003168     MSVCRT:guard_support.obj
+ 0002:00000170       __castguard_check_failure_os_handled_fptr 0000000180003170     MSVCRT:guard_support.obj
+ 0002:00000178       __guard_memcpy_fptr        0000000180003178     vcruntime:softmemtag.obj
+ 0002:00000180       __xc_a                     0000000180003180     MSVCRT:initializers.obj
+ 0002:00000188       __xc_z                     0000000180003188     MSVCRT:initializers.obj
+ 0002:00000190       __xi_a                     0000000180003190     MSVCRT:initializers.obj
+ 0002:00000198       __xi_z                     0000000180003198     MSVCRT:initializers.obj
+ 0002:000001a0       __xp_a                     00000001800031a0     MSVCRT:initializers.obj
+ 0002:000001a8       __xp_z                     00000001800031a8     MSVCRT:initializers.obj
+ 0002:000001b0       __xt_a                     00000001800031b0     MSVCRT:initializers.obj
+ 0002:000001b8       __xt_z                     00000001800031b8     MSVCRT:initializers.obj
+ 0002:000001c0       ??_C@_0BK@JKDLHALP@unsupported?5socket?5option@ 00000001800031c0     WindowsSocketOptions.obj
+ 0002:000001e0       ??_C@_0CI@LDDEGNGM@java?1lang?1UnsupportedOperationE@ 00000001800031e0     WindowsSocketOptions.obj
+ 0002:00000208       ??_C@_0BJ@IJNLNPKI@java?1net?1SocketException@ 0000000180003208     WindowsSocketOptions.obj
+ 0002:00000228       ??_C@_0BO@JBNFJCFI@set?5option?5TCP_KEEPCNT?5failed@ 0000000180003228     WindowsSocketOptions.obj
+ 0002:00000248       ??_C@_0BO@BALKCCHK@get?5option?5TCP_KEEPCNT?5failed@ 0000000180003248     WindowsSocketOptions.obj
+ 0002:00000268       ??_C@_0BP@DMIJMKKB@set?5option?5TCP_KEEPIDLE?5failed@ 0000000180003268     WindowsSocketOptions.obj
+ 0002:00000288       ??_C@_0BP@OJGIOEPF@get?5option?5TCP_KEEPIDLE?5failed@ 0000000180003288     WindowsSocketOptions.obj
+ 0002:000002a8       ??_C@_0CA@FKJMOMOH@set?5option?5TCP_KEEPINTVL?5failed@ 00000001800032a8     WindowsSocketOptions.obj
+ 0002:000002c8       ??_C@_0CA@DGEPJICE@get?5option?5TCP_KEEPINTVL?5failed@ 00000001800032c8     WindowsSocketOptions.obj
+ 0002:000002e8       _pDefaultRawDllMain        00000001800032e8     MSVCRT:dll_dllmain.obj
+ 0002:000002e8       _pRawDllMain               00000001800032e8     MSVCRT:dll_dllmain.obj
+ 0002:00000300       __xmm@ffffffffffffffffffffffffffffffff 0000000180003300     MSVCRT:utility.obj
+ 0002:00000310       _load_config_used          0000000180003310     MSVCRT:loadcfg.obj
+ 0002:00000500       __volatile_metadata        0000000180003500     <linker-defined>
+ 0002:00000820       __rtc_iaa                  0000000180003820     MSVCRT:initsect.obj
+ 0002:00000828       __rtc_izz                  0000000180003828     MSVCRT:initsect.obj
+ 0002:00000830       __rtc_taa                  0000000180003830     MSVCRT:initsect.obj
+ 0002:00000838       __rtc_tzz                  0000000180003838     MSVCRT:initsect.obj
+ 0002:00000c18       __IMPORT_DESCRIPTOR_WS2_32 0000000180003c18     ws2_32:WS2_32.dll
+ 0002:00000c2c       __IMPORT_DESCRIPTOR_java   0000000180003c2c     java:java.dll
+ 0002:00000c40       __IMPORT_DESCRIPTOR_KERNEL32 0000000180003c40     kernel32:KERNEL32.dll
+ 0002:00000c54       __IMPORT_DESCRIPTOR_VCRUNTIME140 0000000180003c54     vcruntime:VCRUNTIME140.dll
+ 0002:00000c68       __IMPORT_DESCRIPTOR_api-ms-win-crt-runtime-l1-1-0 0000000180003c68     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000c7c       __NULL_IMPORT_DESCRIPTOR   0000000180003c7c     ws2_32:WS2_32.dll
+ 0003:00000000       __security_cookie_complement 0000000180005000     MSVCRT:gs_cookie.obj
+ 0003:00000008       __security_cookie          0000000180005008     MSVCRT:gs_cookie.obj
+ 0003:00000010       __scrt_native_dllmain_reason 0000000180005010     MSVCRT:utility.obj
+ 0003:00000018       __isa_available            0000000180005018     MSVCRT:cpu_disp.obj
+ 0003:0000001c       __isa_enabled              000000018000501c     MSVCRT:cpu_disp.obj
+ 0003:00000020       __memset_fast_string_threshold 0000000180005020     MSVCRT:cpu_disp.obj
+ 0003:00000028       __memset_nt_threshold      0000000180005028     MSVCRT:cpu_disp.obj
+ 0003:00000030       __scrt_ucrt_dll_is_in_use  0000000180005030     MSVCRT:ucrt_stubs.obj
+ 0003:000005c0       ?__type_info_root_node@@3U__type_info_node@@A 00000001800055c0     MSVCRT:tncleanup.obj
+ 0003:000005d0       ?_OptionsStorage@?1??__local_stdio_printf_options@@9@4_KA 00000001800055d0     MSVCRT:default_local_stdio_options.obj
+ 0003:000005d8       ?_OptionsStorage@?1??__local_stdio_scanf_options@@9@4_KA 00000001800055d8     MSVCRT:default_local_stdio_options.obj
+ 0003:000005e0       __scrt_current_native_startup_state 00000001800055e0     MSVCRT:utility.obj
+ 0003:000005e8       __scrt_native_startup_lock 00000001800055e8     MSVCRT:utility.obj
+ 0003:00000628       __scrt_debugger_hook_flag  0000000180005628     MSVCRT:utility_desktop.obj
+ 0003:0000062c       __favor                    000000018000562c     MSVCRT:cpu_disp.obj
+ 0003:00000630       __dyn_tls_init_callback    0000000180005630     <common>
+
+ entry point at        0001:00000730
+
+ Static symbols
+
+ 0000:ffff7000       .debug$S                   0000000180000000     extnet.exp
+ 0000:ffff7000       .debug$S                   0000000180000000     vcruntime:VCRUNTIME140.dll
+ 0000:ffff7000       .debug$S                   0000000180000000     vcruntime:VCRUNTIME140.dll
+ 0000:ffff7000       .debug$S                   0000000180000000     vcruntime:VCRUNTIME140.dll
+ 0000:ffff7000       .debug$S                   0000000180000000     vcruntime:VCRUNTIME140.dll
+ 0000:ffff7000       .debug$S                   0000000180000000     vcruntime:VCRUNTIME140.dll
+ 0000:ffff7000       .debug$S                   0000000180000000     vcruntime:VCRUNTIME140.dll
+ 0000:ffff7000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:ffff7000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:ffff7000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:ffff7000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:ffff7000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:ffff7000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:ffff7000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:ffff7000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:ffff7000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:ffff7000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:ffff7000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:ffff7000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:ffff7000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:ffff7000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:ffff7000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:ffff7000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:ffff7000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:ffff7000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:ffff7000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:ffff7000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:ffff7000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:ffff7000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:ffff7000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:ffff7000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:ffff7000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:ffff7000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:ffff7000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:ffff7000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:ffff7000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:ffff7000       .debug$S                   0000000180000000     ws2_32:WS2_32.dll
+ 0000:ffff7000       .debug$S                   0000000180000000     ws2_32:WS2_32.dll
+ 0000:ffff7000       .debug$S                   0000000180000000     ws2_32:WS2_32.dll
+ 0000:ffff7000       .debug$S                   0000000180000000     ws2_32:WS2_32.dll
+ 0000:ffff7000       .debug$S                   0000000180000000     ws2_32:WS2_32.dll
+ 0000:ffff7000       .debug$S                   0000000180000000     ws2_32:WS2_32.dll
+ 0000:ffff7000       .debug$S                   0000000180000000     ws2_32:WS2_32.dll
+ 0000:ffff7000       .debug$S                   0000000180000000     java:java.dll
+ 0000:ffff7000       .debug$S                   0000000180000000     java:java.dll
+ 0001:00000200       handleError                0000000180001200 f   WindowsSocketOptions.obj
+ 0001:00000254       socketOptionSupported      0000000180001254 f   WindowsSocketOptions.obj
+ 0001:000003e0       $$000000                   00000001800013e0     MSVCRT:amdsecgs.obj
+ 0001:00000410       ?dllmain_crt_dispatch@@YAHQEAUHINSTANCE__@@KQEAX@Z 0000000180001410 f   MSVCRT:dll_dllmain.obj
+ 0001:00000460       ?dllmain_crt_process_attach@@YAHQEAUHINSTANCE__@@QEAX@Z 0000000180001460 f   MSVCRT:dll_dllmain.obj
+ 0001:00000578       ?dllmain_crt_process_detach@@YAH_N@Z 0000000180001578 f   MSVCRT:dll_dllmain.obj
+ 0001:000005fc       ?dllmain_dispatch@@YAHQEAUHINSTANCE__@@KQEAX@Z 00000001800015fc f   MSVCRT:dll_dllmain.obj
+ 0001:00000878       capture_previous_context   0000000180001878 f   MSVCRT:gs_report.obj
+ 0001:00001130       $$000000                   0000000180002130     MSVCRT:guard_dispatch.obj
+ 0001:00001150       $$000000                   0000000180002150     MSVCRT:guard_xfg_dispatch.obj
+ 0001:00001166       ?fin$0@?0??dllmain_crt_process_attach@@YAHQEAUHINSTANCE__@@QEAX@Z@4HA 0000000180002166 f   MSVCRT:dll_dllmain.obj
+ 0001:0000117d       ?fin$0@?0??dllmain_crt_process_detach@@YAH_N@Z@4HA 000000018000217d f   MSVCRT:dll_dllmain.obj
+ 0001:00001196       ?fin$1@?0??dllmain_crt_process_detach@@YAH_N@Z@4HA 0000000180002196 f   MSVCRT:dll_dllmain.obj
+ 0001:000011aa       ?filt$0@?0??dllmain_dispatch@@YAHQEAUHINSTANCE__@@KQEAX@Z@4HA 00000001800021aa f   MSVCRT:dll_dllmain.obj
+ 0001:000011e0       __scrt_is_nonwritable_in_current_image$filt$0 00000001800021e0 f   MSVCRT:utility.obj
+ 0002:000002f0       GS_ExceptionPointers       00000001800032f0     MSVCRT:gs_report.obj
+ 0002:00000840       $unwind$handleError        0000000180003840     WindowsSocketOptions.obj
+ 0002:0000084c       $unwind$socketOptionSupported 000000018000384c     WindowsSocketOptions.obj
+ 0002:00000868       $unwind$Java_jdk_net_WindowsSocketOptions_keepAliveOptionsSupported0 0000000180003868     WindowsSocketOptions.obj
+ 0002:00000868       $unwind$__raise_securityfailure 0000000180003868     MSVCRT:gs_report.obj
+ 0002:00000868       $unwind$__scrt_initialize_crt 0000000180003868     MSVCRT:utility.obj
+ 0002:00000868       $unwind$__scrt_initialize_onexit_tables 0000000180003868     MSVCRT:utility.obj
+ 0002:00000868       $unwind$__scrt_release_startup_lock 0000000180003868     MSVCRT:utility.obj
+ 0002:00000868       $unwind$__scrt_uninitialize_crt 0000000180003868     MSVCRT:utility.obj
+ 0002:00000870       $unwind$Java_jdk_net_WindowsSocketOptions_setTcpKeepAliveIntvl0 0000000180003870     WindowsSocketOptions.obj
+ 0002:00000870       $unwind$Java_jdk_net_WindowsSocketOptions_setTcpKeepAliveProbes0 0000000180003870     WindowsSocketOptions.obj
+ 0002:00000870       $unwind$Java_jdk_net_WindowsSocketOptions_setTcpKeepAliveTime0 0000000180003870     WindowsSocketOptions.obj
+ 0002:00000878       $unwind$Java_jdk_net_WindowsSocketOptions_getTcpKeepAliveIntvl0 0000000180003878     WindowsSocketOptions.obj
+ 0002:00000878       $unwind$Java_jdk_net_WindowsSocketOptions_getTcpKeepAliveProbes0 0000000180003878     WindowsSocketOptions.obj
+ 0002:00000878       $unwind$Java_jdk_net_WindowsSocketOptions_getTcpKeepAliveTime0 0000000180003878     WindowsSocketOptions.obj
+ 0002:00000880       $unwind$__GSHandlerCheckCommon 0000000180003880     MSVCRT:gshandler.obj
+ 0002:00000888       $unwind$__scrt_initialize_default_local_stdio_options 0000000180003888     MSVCRT:default_local_stdio_options.obj
+ 0002:00000888       $unwind$?dllmain_crt_dispatch@@YAHQEAUHINSTANCE__@@KQEAX@Z 0000000180003888     MSVCRT:dll_dllmain.obj
+ 0002:00000888       $unwind$DllMain            0000000180003888     MSVCRT:dll_dllmain_stub.obj
+ 0002:00000888       $unwind$__GSHandlerCheck   0000000180003888     MSVCRT:gshandler.obj
+ 0002:00000888       $unwind$__scrt_acquire_startup_lock 0000000180003888     MSVCRT:utility.obj
+ 0002:00000888       $unwind$__scrt_dllmain_after_initialize_c 0000000180003888     MSVCRT:utility.obj
+ 0002:00000888       $unwind$__scrt_dllmain_before_initialize_c 0000000180003888     MSVCRT:utility.obj
+ 0002:00000888       $unwind$__scrt_dllmain_crt_thread_attach 0000000180003888     MSVCRT:utility.obj
+ 0002:00000888       $unwind$__scrt_dllmain_crt_thread_detach 0000000180003888     MSVCRT:utility.obj
+ 0002:00000888       $unwind$__scrt_dllmain_uninitialize_c 0000000180003888     MSVCRT:utility.obj
+ 0002:00000888       $unwind$__scrt_dllmain_uninitialize_critical 0000000180003888     MSVCRT:utility.obj
+ 0002:00000890       $xdatasym                  0000000180003890     MSVCRT:amdsecgs.obj
+ 0002:00000894       $unwind$?dllmain_crt_process_attach@@YAHQEAUHINSTANCE__@@QEAX@Z 0000000180003894     MSVCRT:dll_dllmain.obj
+ 0002:000008d0       $unwind$?fin$0@?0??dllmain_crt_process_attach@@YAHQEAUHINSTANCE__@@QEAX@Z@4HA 00000001800038d0     MSVCRT:dll_dllmain.obj
+ 0002:000008d0       $unwind$?fin$0@?0??dllmain_crt_process_detach@@YAH_N@Z@4HA 00000001800038d0     MSVCRT:dll_dllmain.obj
+ 0002:000008d0       $unwind$?fin$1@?0??dllmain_crt_process_detach@@YAH_N@Z@4HA 00000001800038d0     MSVCRT:dll_dllmain.obj
+ 0002:000008d8       $unwind$?dllmain_crt_process_detach@@YAH_N@Z 00000001800038d8     MSVCRT:dll_dllmain.obj
+ 0002:0000092c       $unwind$?dllmain_dispatch@@YAHQEAUHINSTANCE__@@KQEAX@Z 000000018000392c     MSVCRT:dll_dllmain.obj
+ 0002:00000954       $unwind$?filt$0@?0??dllmain_dispatch@@YAHQEAUHINSTANCE__@@KQEAX@Z@4HA 0000000180003954     MSVCRT:dll_dllmain.obj
+ 0002:0000095c       $unwind$_DllMainCRTStartup 000000018000395c     MSVCRT:dll_dllmain.obj
+ 0002:0000096c       $unwind$__report_gsfailure 000000018000396c     MSVCRT:gs_report.obj
+ 0002:00000974       $unwind$capture_previous_context 0000000180003974     MSVCRT:gs_report.obj
+ 0002:00000980       $unwind$__security_init_cookie 0000000180003980     MSVCRT:gs_support.obj
+ 0002:0000098c       $unwind$__scrt_is_nonwritable_in_current_image 000000018000398c     MSVCRT:utility.obj
+ 0002:000009ac       $unwind$__scrt_is_nonwritable_in_current_image$filt$0 00000001800039ac     MSVCRT:utility.obj
+ 0002:000009b4       $unwind$__scrt_dllmain_exception_filter 00000001800039b4     MSVCRT:utility.obj
+ 0002:000009c8       $unwind$__scrt_fastfail    00000001800039c8     MSVCRT:utility_desktop.obj
+ 0002:000009d8       $unwind$_RTC_Initialize    00000001800039d8     MSVCRT:initsect.obj
+ 0002:000009d8       $unwind$_RTC_Terminate     00000001800039d8     MSVCRT:initsect.obj
+ 0002:000009e4       $unwind$__isa_available_init 00000001800039e4     MSVCRT:cpu_disp.obj
+ 0002:000009f8       $xdatasym                  00000001800039f8     MSVCRT:guard_dispatch.obj
+ 0002:00000a00       $xdatasym                  0000000180003a00     MSVCRT:guard_xfg_dispatch.obj
+ 0002:00000a10       .edata                     0000000180003a10     extnet.exp
+ 0002:00000a38       rgpv                       0000000180003a38     extnet.exp
+ 0002:00000a54       rgszName                   0000000180003a54     extnet.exp
+ 0002:00000a70       rgwOrd                     0000000180003a70     extnet.exp
+ 0002:00000a7e       szName                     0000000180003a7e     extnet.exp
+ 0002:00000a89       $N00001                    0000000180003a89     extnet.exp
+ 0002:00000ac1       $N00002                    0000000180003ac1     extnet.exp
+ 0002:00000afa       $N00003                    0000000180003afa     extnet.exp
+ 0002:00000b31       $N00004                    0000000180003b31     extnet.exp
+ 0002:00000b6e       $N00005                    0000000180003b6e     extnet.exp
+ 0002:00000ba6       $N00006                    0000000180003ba6     extnet.exp
+ 0002:00000bdf       $N00007                    0000000180003bdf     extnet.exp
+ 0002:00000dd8       .idata$6                   0000000180003dd8     ws2_32:WS2_32.dll
+ 0002:00000e16       .idata$6                   0000000180003e16     java:java.dll
+ 0002:00000f86       .idata$6                   0000000180003f86     kernel32:KERNEL32.dll
+ 0002:00000fd6       .idata$6                   0000000180003fd6     vcruntime:VCRUNTIME140.dll
+ 0002:0000108e       .idata$6                   000000018000408e     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0003:00000040       ?__proc_attached@@3HA      0000000180005040     MSVCRT:dll_dllmain.obj
+ 0003:00000050       GS_ExceptionRecord         0000000180005050     MSVCRT:gs_report.obj
+ 0003:000000f0       GS_ContextRecord           00000001800050f0     MSVCRT:gs_report.obj
+ 0003:000005f0       ?is_initialized_as_dll@@3_NA 00000001800055f0     MSVCRT:utility.obj
+ 0003:000005f1       ?module_local_atexit_table_initialized@@3_NA 00000001800055f1     MSVCRT:utility.obj
+ 0003:000005f8       ?module_local_atexit_table@@3U_onexit_table_t@@A 00000001800055f8     MSVCRT:utility.obj
+ 0003:00000610       ?module_local_at_quick_exit_table@@3U_onexit_table_t@@A 0000000180005610     MSVCRT:utility.obj
+ 0005:00000060       $R000000                   0000000180007060     extnet.dll.res

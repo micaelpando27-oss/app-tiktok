@@ -1,0 +1,1294 @@
+ windowsaccessbridge-64
+
+ Timestamp is 210764f2 (reproducible build file hash)
+
+ Preferred load address is 0000000180000000
+
+ Start         Length     Name                   Class
+ 0001:00000000 00007600H .text$mn                CODE
+ 0001:00007600 00000036H .text$mn$00             CODE
+ 0001:00007636 00000092H .text$x                 CODE
+ 0002:00000000 00000228H .idata$5                DATA
+ 0002:00000228 00000038H .00cfg                  DATA
+ 0002:00000260 00000008H .CRT$XCA                DATA
+ 0002:00000268 00000008H .CRT$XCZ                DATA
+ 0002:00000270 00000008H .CRT$XIA                DATA
+ 0002:00000278 00000008H .CRT$XIZ                DATA
+ 0002:00000280 00000008H .CRT$XPA                DATA
+ 0002:00000288 00000008H .CRT$XPZ                DATA
+ 0002:00000290 00000008H .CRT$XTA                DATA
+ 0002:00000298 00000008H .CRT$XTZ                DATA
+ 0002:000002a0 00000000H .gehcont$y              DATA
+ 0002:000002a0 00000000H .gfids$y                DATA
+ 0002:000002a0 00003860H .rdata                  DATA
+ 0002:00003b00 00000000H .rdata$CastGuardVftablesA DATA
+ 0002:00003b00 00000000H .rdata$CastGuardVftablesC DATA
+ 0002:00003b00 000001f4H .rdata$r                DATA
+ 0002:00003cf4 0000006cH .rdata$voltmd           DATA
+ 0002:00003d60 00000310H .rdata$zzzdbg           DATA
+ 0002:00004070 00000008H .rtc$IAA                DATA
+ 0002:00004078 00000008H .rtc$IZZ                DATA
+ 0002:00004080 00000008H .rtc$TAA                DATA
+ 0002:00004088 00000008H .rtc$TZZ                DATA
+ 0002:00004090 00000618H .xdata                  DATA
+ 0002:000046a8 000000f8H .xdata$x                DATA
+ 0002:000047a0 00000e44H .edata                  DATA
+ 0002:000055e4 000000a0H .idata$2                DATA
+ 0002:00005684 00000014H .idata$3                DATA
+ 0002:00005698 00000228H .idata$4                DATA
+ 0002:000058c0 0000055cH .idata$6                DATA
+ 0003:00000000 00000038H .data                   DATA
+ 0003:00000038 00000080H .data$r                 DATA
+ 0003:000000b8 00000028H .data$rs                DATA
+ 0003:000000e0 00000640H .bss                    DATA
+ 0004:00000000 00000aecH .pdata                  DATA
+ 0005:00000000 00000120H .rsrc$01                DATA
+ 0005:00000120 00000650H .rsrc$02                DATA
+
+  Address         Publics by Value              Rva+Base               Lib:Object
+
+ 0000:00000000       __AbsoluteZero             0000000000000000     <absolute>
+ 0000:00000000       ___safe_se_handler_count   0000000000000000     <absolute>
+ 0000:00000000       ___safe_se_handler_table   0000000000000000     <absolute>
+ 0000:00000000       __arm64x_extra_rfe_table   0000000000000000     <absolute>
+ 0000:00000000       __arm64x_extra_rfe_table_size 0000000000000000     <absolute>
+ 0000:00000000       __arm64x_native_entrypoint 0000000000000000     <absolute>
+ 0000:00000000       __arm64x_redirection_metadata 0000000000000000     <absolute>
+ 0000:00000000       __arm64x_redirection_metadata_count 0000000000000000     <absolute>
+ 0000:00000000       __dynamic_value_reloc_table 0000000000000000     <absolute>
+ 0000:00000000       __enclave_config           0000000000000000     <absolute>
+ 0000:00000000       __guard_check_icall_a64n_fptr 0000000000000000     <absolute>
+ 0000:00000000       __guard_eh_cont_count      0000000000000000     <absolute>
+ 0000:00000000       __guard_eh_cont_table      0000000000000000     <absolute>
+ 0000:00000000       __guard_fids_count         0000000000000000     <absolute>
+ 0000:00000000       __guard_fids_table         0000000000000000     <absolute>
+ 0000:00000000       __guard_iat_count          0000000000000000     <absolute>
+ 0000:00000000       __guard_iat_table          0000000000000000     <absolute>
+ 0000:00000000       __guard_longjmp_count      0000000000000000     <absolute>
+ 0000:00000000       __guard_longjmp_table      0000000000000000     <absolute>
+ 0000:00000000       __hybrid_auxiliary_delayload_iat 0000000000000000     <absolute>
+ 0000:00000000       __hybrid_auxiliary_delayload_iat_copy 0000000000000000     <absolute>
+ 0000:00000000       __hybrid_auxiliary_iat     0000000000000000     <absolute>
+ 0000:00000000       __hybrid_auxiliary_iat_copy 0000000000000000     <absolute>
+ 0000:00000000       __hybrid_code_map          0000000000000000     <absolute>
+ 0000:00000000       __hybrid_code_map_count    0000000000000000     <absolute>
+ 0000:00000000       __hybrid_image_info_bitfield 0000000000000000     <absolute>
+ 0000:00000000       __x64_code_ranges_to_entry_points 0000000000000000     <absolute>
+ 0000:00000000       __x64_code_ranges_to_entry_points_count 0000000000000000     <absolute>
+ 0000:00000100       __guard_flags              0000000000000100     <absolute>
+ 0000:00000000       __ImageBase                0000000180000000     <linker-defined>
+ 0001:00000000       PrintDebugString           0000000180001000 f   AccessBridgeDebug.obj
+ 0001:00000080       __local_stdio_printf_options 0000000180001080 f i AccessBridgeDebug.obj
+ 0001:00000088       finalizeFileLogger         0000000180001088 f   AccessBridgeDebug.obj
+ 0001:000000ac       fprintf                    00000001800010ac f i AccessBridgeDebug.obj
+ 0001:000000f0       getTimeStamp               00000001800010f0 f   AccessBridgeDebug.obj
+ 0001:00000128       initializeFileLogger       0000000180001128 f   AccessBridgeDebug.obj
+ 0001:00000238       printf                     0000000180001238 f i AccessBridgeDebug.obj
+ 0001:0000028c       ??0AccessBridgeEventHandler@@QEAA@XZ 000000018000128c f   AccessBridgeEventHandler.obj
+ 0001:00000328       ??1AccessBridgeEventHandler@@QEAA@XZ 0000000180001328 f   AccessBridgeEventHandler.obj
+ 0001:00000328       ??1AccessBridgeMessageQueue@@QEAA@XZ 0000000180001328 f   AccessBridgeMessageQueue.obj
+ 0001:00000328       _guard_check_icall_nop     0000000180001328 f   MSVCRT:guard_support.obj
+ 0001:0000032c       ?fireCaretUpdate@AccessBridgeEventHandler@@QEAAXJ_J0@Z 000000018000132c f   AccessBridgeEventHandler.obj
+ 0001:00000350       ?fireFocusGained@AccessBridgeEventHandler@@QEAAXJ_J0@Z 0000000180001350 f   AccessBridgeEventHandler.obj
+ 0001:00000374       ?fireFocusLost@AccessBridgeEventHandler@@QEAAXJ_J0@Z 0000000180001374 f   AccessBridgeEventHandler.obj
+ 0001:00000398       ?fireJavaShutdown@AccessBridgeEventHandler@@QEAAXJ@Z 0000000180001398 f   AccessBridgeEventHandler.obj
+ 0001:000003b0       ?fireMenuCanceled@AccessBridgeEventHandler@@QEAAXJ_J0@Z 00000001800013b0 f   AccessBridgeEventHandler.obj
+ 0001:000003d4       ?fireMenuDeselected@AccessBridgeEventHandler@@QEAAXJ_J0@Z 00000001800013d4 f   AccessBridgeEventHandler.obj
+ 0001:000003f8       ?fireMenuSelected@AccessBridgeEventHandler@@QEAAXJ_J0@Z 00000001800013f8 f   AccessBridgeEventHandler.obj
+ 0001:0000041c       ?fireMouseClicked@AccessBridgeEventHandler@@QEAAXJ_J0@Z 000000018000141c f   AccessBridgeEventHandler.obj
+ 0001:00000440       ?fireMouseEntered@AccessBridgeEventHandler@@QEAAXJ_J0@Z 0000000180001440 f   AccessBridgeEventHandler.obj
+ 0001:00000464       ?fireMouseExited@AccessBridgeEventHandler@@QEAAXJ_J0@Z 0000000180001464 f   AccessBridgeEventHandler.obj
+ 0001:00000488       ?fireMousePressed@AccessBridgeEventHandler@@QEAAXJ_J0@Z 0000000180001488 f   AccessBridgeEventHandler.obj
+ 0001:000004ac       ?fireMouseReleased@AccessBridgeEventHandler@@QEAAXJ_J0@Z 00000001800014ac f   AccessBridgeEventHandler.obj
+ 0001:000004d0       ?firePopupMenuCanceled@AccessBridgeEventHandler@@QEAAXJ_J0@Z 00000001800014d0 f   AccessBridgeEventHandler.obj
+ 0001:000004f4       ?firePopupMenuWillBecomeInvisible@AccessBridgeEventHandler@@QEAAXJ_J0@Z 00000001800014f4 f   AccessBridgeEventHandler.obj
+ 0001:00000518       ?firePopupMenuWillBecomeVisible@AccessBridgeEventHandler@@QEAAXJ_J0@Z 0000000180001518 f   AccessBridgeEventHandler.obj
+ 0001:00000540       ?firePropertyActiveDescendentChange@AccessBridgeEventHandler@@QEAAXJ_J000@Z 0000000180001540 f   AccessBridgeEventHandler.obj
+ 0001:00000584       ?firePropertyCaretChange@AccessBridgeEventHandler@@QEAAXJ_J0HH@Z 0000000180001584 f   AccessBridgeEventHandler.obj
+ 0001:000005c8       ?firePropertyChildChange@AccessBridgeEventHandler@@QEAAXJ_J000@Z 00000001800015c8 f   AccessBridgeEventHandler.obj
+ 0001:0000060c       ?firePropertyDescriptionChange@AccessBridgeEventHandler@@QEAAXJ_J0PEAG1@Z 000000018000160c f   AccessBridgeEventHandler.obj
+ 0001:00000650       ?firePropertyNameChange@AccessBridgeEventHandler@@QEAAXJ_J0PEAG1@Z 0000000180001650 f   AccessBridgeEventHandler.obj
+ 0001:00000694       ?firePropertySelectionChange@AccessBridgeEventHandler@@QEAAXJ_J0@Z 0000000180001694 f   AccessBridgeEventHandler.obj
+ 0001:000006bc       ?firePropertyStateChange@AccessBridgeEventHandler@@QEAAXJ_J0PEAG1@Z 00000001800016bc f   AccessBridgeEventHandler.obj
+ 0001:00000700       ?firePropertyTableModelChange@AccessBridgeEventHandler@@QEAAXJ_J0PEAG1@Z 0000000180001700 f   AccessBridgeEventHandler.obj
+ 0001:00000744       ?firePropertyTextChange@AccessBridgeEventHandler@@QEAAXJ_J0@Z 0000000180001744 f   AccessBridgeEventHandler.obj
+ 0001:0000076c       ?firePropertyValueChange@AccessBridgeEventHandler@@QEAAXJ_J0PEAG1@Z 000000018000176c f   AccessBridgeEventHandler.obj
+ 0001:000007b0       ?firePropertyVisibleDataChange@AccessBridgeEventHandler@@QEAAXJ_J0@Z 00000001800017b0 f   AccessBridgeEventHandler.obj
+ 0001:000007d8       ?setCaretUpdateFP@AccessBridgeEventHandler@@QEAAXP6AXJ_J0@ZPEAVWinAccessBridge@@@Z 00000001800017d8 f   AccessBridgeEventHandler.obj
+ 0001:00000804       ?setFocusGainedFP@AccessBridgeEventHandler@@QEAAXP6AXJ_J0@ZPEAVWinAccessBridge@@@Z 0000000180001804 f   AccessBridgeEventHandler.obj
+ 0001:00000830       ?setFocusLostFP@AccessBridgeEventHandler@@QEAAXP6AXJ_J0@ZPEAVWinAccessBridge@@@Z 0000000180001830 f   AccessBridgeEventHandler.obj
+ 0001:0000085c       ?setJavaShutdownFP@AccessBridgeEventHandler@@QEAAXP6AXJ@ZPEAVWinAccessBridge@@@Z 000000018000185c f   AccessBridgeEventHandler.obj
+ 0001:00000888       ?setMenuCanceledFP@AccessBridgeEventHandler@@QEAAXP6AXJ_J0@ZPEAVWinAccessBridge@@@Z 0000000180001888 f   AccessBridgeEventHandler.obj
+ 0001:000008b4       ?setMenuDeselectedFP@AccessBridgeEventHandler@@QEAAXP6AXJ_J0@ZPEAVWinAccessBridge@@@Z 00000001800018b4 f   AccessBridgeEventHandler.obj
+ 0001:000008e0       ?setMenuSelectedFP@AccessBridgeEventHandler@@QEAAXP6AXJ_J0@ZPEAVWinAccessBridge@@@Z 00000001800018e0 f   AccessBridgeEventHandler.obj
+ 0001:0000090c       ?setMouseClickedFP@AccessBridgeEventHandler@@QEAAXP6AXJ_J0@ZPEAVWinAccessBridge@@@Z 000000018000190c f   AccessBridgeEventHandler.obj
+ 0001:00000938       ?setMouseEnteredFP@AccessBridgeEventHandler@@QEAAXP6AXJ_J0@ZPEAVWinAccessBridge@@@Z 0000000180001938 f   AccessBridgeEventHandler.obj
+ 0001:00000964       ?setMouseExitedFP@AccessBridgeEventHandler@@QEAAXP6AXJ_J0@ZPEAVWinAccessBridge@@@Z 0000000180001964 f   AccessBridgeEventHandler.obj
+ 0001:00000990       ?setMousePressedFP@AccessBridgeEventHandler@@QEAAXP6AXJ_J0@ZPEAVWinAccessBridge@@@Z 0000000180001990 f   AccessBridgeEventHandler.obj
+ 0001:000009bc       ?setMouseReleasedFP@AccessBridgeEventHandler@@QEAAXP6AXJ_J0@ZPEAVWinAccessBridge@@@Z 00000001800019bc f   AccessBridgeEventHandler.obj
+ 0001:000009e8       ?setPopupMenuCanceledFP@AccessBridgeEventHandler@@QEAAXP6AXJ_J0@ZPEAVWinAccessBridge@@@Z 00000001800019e8 f   AccessBridgeEventHandler.obj
+ 0001:00000a14       ?setPopupMenuWillBecomeInvisibleFP@AccessBridgeEventHandler@@QEAAXP6AXJ_J0@ZPEAVWinAccessBridge@@@Z 0000000180001a14 f   AccessBridgeEventHandler.obj
+ 0001:00000a40       ?setPopupMenuWillBecomeVisibleFP@AccessBridgeEventHandler@@QEAAXP6AXJ_J0@ZPEAVWinAccessBridge@@@Z 0000000180001a40 f   AccessBridgeEventHandler.obj
+ 0001:00000a70       ?setPropertyActiveDescendentChangeFP@AccessBridgeEventHandler@@QEAAXP6AXJ_J000@ZPEAVWinAccessBridge@@@Z 0000000180001a70 f   AccessBridgeEventHandler.obj
+ 0001:00000aa0       ?setPropertyCaretChangeFP@AccessBridgeEventHandler@@QEAAXP6AXJ_J0HH@ZPEAVWinAccessBridge@@@Z 0000000180001aa0 f   AccessBridgeEventHandler.obj
+ 0001:00000ad0       ?setPropertyChangeFP@AccessBridgeEventHandler@@QEAAXP6AXJ_J0PEAG11@ZPEAVWinAccessBridge@@@Z 0000000180001ad0 f   AccessBridgeEventHandler.obj
+ 0001:00000afc       ?setPropertyChildChangeFP@AccessBridgeEventHandler@@QEAAXP6AXJ_J000@ZPEAVWinAccessBridge@@@Z 0000000180001afc f   AccessBridgeEventHandler.obj
+ 0001:00000b2c       ?setPropertyDescriptionChangeFP@AccessBridgeEventHandler@@QEAAXP6AXJ_J0PEAG1@ZPEAVWinAccessBridge@@@Z 0000000180001b2c f   AccessBridgeEventHandler.obj
+ 0001:00000b5c       ?setPropertyNameChangeFP@AccessBridgeEventHandler@@QEAAXP6AXJ_J0PEAG1@ZPEAVWinAccessBridge@@@Z 0000000180001b5c f   AccessBridgeEventHandler.obj
+ 0001:00000b8c       ?setPropertySelectionChangeFP@AccessBridgeEventHandler@@QEAAXP6AXJ_J0@ZPEAVWinAccessBridge@@@Z 0000000180001b8c f   AccessBridgeEventHandler.obj
+ 0001:00000bbc       ?setPropertyStateChangeFP@AccessBridgeEventHandler@@QEAAXP6AXJ_J0PEAG1@ZPEAVWinAccessBridge@@@Z 0000000180001bbc f   AccessBridgeEventHandler.obj
+ 0001:00000bec       ?setPropertyTableModelChangeFP@AccessBridgeEventHandler@@QEAAXP6AXJ_J0PEAG1@ZPEAVWinAccessBridge@@@Z 0000000180001bec f   AccessBridgeEventHandler.obj
+ 0001:00000c1c       ?setPropertyTextChangeFP@AccessBridgeEventHandler@@QEAAXP6AXJ_J0@ZPEAVWinAccessBridge@@@Z 0000000180001c1c f   AccessBridgeEventHandler.obj
+ 0001:00000c4c       ?setPropertyValueChangeFP@AccessBridgeEventHandler@@QEAAXP6AXJ_J0PEAG1@ZPEAVWinAccessBridge@@@Z 0000000180001c4c f   AccessBridgeEventHandler.obj
+ 0001:00000c7c       ?setPropertyVisibleDataChangeFP@AccessBridgeEventHandler@@QEAAXP6AXJ_J0@ZPEAVWinAccessBridge@@@Z 0000000180001c7c f   AccessBridgeEventHandler.obj
+ 0001:00000cac       ??0AccessBridgeJavaVMInstance@@QEAA@PEAUHWND__@@0JPEAV0@@Z 0000000180001cac f   AccessBridgeJavaVMInstance.obj
+ 0001:00000d00       ??1AccessBridgeJavaVMInstance@@QEAA@XZ 0000000180001d00 f   AccessBridgeJavaVMInstance.obj
+ 0001:00000d5c       ?findABJavaVMInstanceFromJavaHWND@AccessBridgeJavaVMInstance@@QEAAPEAV1@PEAUHWND__@@@Z 0000000180001d5c f   AccessBridgeJavaVMInstance.obj
+ 0001:00000db0       ?findAccessBridgeWindow@AccessBridgeJavaVMInstance@@QEAAPEAUHWND__@@J@Z 0000000180001db0 f   AccessBridgeJavaVMInstance.obj
+ 0001:00000e10       ?initiateIPC@AccessBridgeJavaVMInstance@@QEAA_JXZ 0000000180001e10 f   AccessBridgeJavaVMInstance.obj
+ 0001:00000f08       ?sendMemoryPackage@AccessBridgeJavaVMInstance@@QEAAHPEADJ@Z 0000000180001f08 f   AccessBridgeJavaVMInstance.obj
+ 0001:00000ffc       ?sendPackage@AccessBridgeJavaVMInstance@@QEAA_JPEADJ@Z 0000000180001ffc f   AccessBridgeJavaVMInstance.obj
+ 0001:0000106c       snprintf                   000000018000206c f i AccessBridgeJavaVMInstance.obj
+ 0001:000010c4       ??0AccessBridgeMessageQueue@@QEAA@XZ 00000001800020c4 f   AccessBridgeMessageQueue.obj
+ 0001:000010d8       ??0AccessBridgeQueueElement@@QEAA@PEADH@Z 00000001800020d8 f   AccessBridgeMessageQueue.obj
+ 0001:00001140       ??0bad_alloc@std@@QEAA@AEBV01@@Z 0000000180002140 f i AccessBridgeMessageQueue.obj
+ 0001:0000117c       ??0bad_alloc@std@@QEAA@XZ  000000018000217c f i AccessBridgeMessageQueue.obj
+ 0001:0000119c       ??0exception@std@@QEAA@AEBV01@@Z 000000018000219c f i AccessBridgeMessageQueue.obj
+ 0001:000011d0       ??1AccessBridgeQueueElement@@QEAA@XZ 00000001800021d0 f   AccessBridgeMessageQueue.obj
+ 0001:000011dc       ??1bad_alloc@std@@UEAA@XZ  00000001800021dc f i AccessBridgeMessageQueue.obj
+ 0001:000011dc       ??1bad_array_new_length@std@@UEAA@XZ 00000001800021dc f i MSVCRT:throw_bad_alloc.obj
+ 0001:000011f0       ??_Ebad_alloc@std@@UEAAPEAXI@Z 00000001800021f0 f i AccessBridgeMessageQueue.obj
+ 0001:000011f0       ??_Ebad_array_new_length@std@@UEAAPEAXI@Z 00000001800021f0 f i MSVCRT:throw_bad_alloc.obj
+ 0001:000011f0       ??_Eexception@std@@UEAAPEAXI@Z 00000001800021f0 f i AccessBridgeMessageQueue.obj
+ 0001:000011f0       ??_Gbad_alloc@std@@UEAAPEAXI@Z 00000001800021f0 f i AccessBridgeMessageQueue.obj
+ 0001:000011f0       ??_Gbad_array_new_length@std@@UEAAPEAXI@Z 00000001800021f0 f i MSVCRT:throw_bad_alloc.obj
+ 0001:000011f0       ??_Gexception@std@@UEAAPEAXI@Z 00000001800021f0 f i AccessBridgeMessageQueue.obj
+ 0001:00001234       ?add@AccessBridgeMessageQueue@@QEAA?AW4QueueReturns@@PEAVAccessBridgeQueueElement@@@Z 0000000180002234 f   AccessBridgeMessageQueue.obj
+ 0001:000012f8       ?getEventsWaiting@AccessBridgeMessageQueue@@QEAAHXZ 00000001800022f8 f   AccessBridgeMessageQueue.obj
+ 0001:000012fc       ?getRemoveLockSetting@AccessBridgeMessageQueue@@QEAAHXZ 00000001800022fc f   AccessBridgeMessageQueue.obj
+ 0001:00001300       ?remove@AccessBridgeMessageQueue@@QEAA?AW4QueueReturns@@PEAPEAVAccessBridgeQueueElement@@@Z 0000000180002300 f   AccessBridgeMessageQueue.obj
+ 0001:000013c4       ?setRemoveLock@AccessBridgeMessageQueue@@QEAA?AW4QueueReturns@@H@Z 00000001800023c4 f   AccessBridgeMessageQueue.obj
+ 0001:000013d8       ?what@exception@std@@UEBAPEBDXZ 00000001800023d8 f i AccessBridgeMessageQueue.obj
+ 0001:000013ec       ?initBroadcastMessageIDs@@YAHXZ 00000001800023ec f   AccessBridgeMessages.obj
+ 0001:0000142c       Windows_run                000000018000242c f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00001448       activateAccessibleHyperlink 0000000180002448 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00001468       addAccessibleSelectionFromContext 0000000180002468 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:0000148c       clearAccessibleSelectionFromContext 000000018000248c f   AccessBridgeWindowsEntryPoints.obj
+ 0001:000014b0       doAccessibleActions        00000001800024b0 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:000014e0       getAccessibleActions       00000001800024e0 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00001500       getAccessibleChildFromContext 0000000180002500 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00001520       getAccessibleContextAt     0000000180002520 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:0000155c       getAccessibleContextFromHWND 000000018000255c f   AccessBridgeWindowsEntryPoints.obj
+ 0001:0000157c       getAccessibleContextInfo   000000018000257c f   AccessBridgeWindowsEntryPoints.obj
+ 0001:0000159c       getAccessibleContextWithFocus 000000018000259c f   AccessBridgeWindowsEntryPoints.obj
+ 0001:000015bc       getAccessibleHyperlink     00000001800025bc f   AccessBridgeWindowsEntryPoints.obj
+ 0001:000015ec       getAccessibleHyperlinkCount 00000001800025ec f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00001608       getAccessibleHypertext     0000000180002608 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00001628       getAccessibleHypertextExt  0000000180002628 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00001658       getAccessibleHypertextLinkIndex 0000000180002658 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00001678       getAccessibleIcons         0000000180002678 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00001698       getAccessibleKeyBindings   0000000180002698 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:000016b8       getAccessibleParentFromContext 00000001800026b8 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:000016d4       getAccessibleRelationSet   00000001800026d4 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:000016f4       getAccessibleSelectionCountFromContext 00000001800026f4 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00001710       getAccessibleSelectionFromContext 0000000180002710 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00001730       getAccessibleTableCellInfo 0000000180002730 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:0000176c       getAccessibleTableColumn   000000018000276c f   AccessBridgeWindowsEntryPoints.obj
+ 0001:0000178c       getAccessibleTableColumnDescription 000000018000278c f   AccessBridgeWindowsEntryPoints.obj
+ 0001:000017ac       getAccessibleTableColumnHeader 00000001800027ac f   AccessBridgeWindowsEntryPoints.obj
+ 0001:000017cc       getAccessibleTableColumnSelectionCount 00000001800027cc f   AccessBridgeWindowsEntryPoints.obj
+ 0001:000017e8       getAccessibleTableColumnSelections 00000001800027e8 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00001818       getAccessibleTableIndex    0000000180002818 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00001848       getAccessibleTableInfo     0000000180002848 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00001868       getAccessibleTableRow      0000000180002868 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00001888       getAccessibleTableRowDescription 0000000180002888 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:000018a8       getAccessibleTableRowHeader 00000001800028a8 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:000018c8       getAccessibleTableRowSelectionCount 00000001800028c8 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:000018e4       getAccessibleTableRowSelections 00000001800028e4 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00001914       getAccessibleTextAttributes 0000000180002914 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00001944       getAccessibleTextInfo      0000000180002944 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:0000197c       getAccessibleTextItems     000000018000297c f   AccessBridgeWindowsEntryPoints.obj
+ 0001:000019ac       getAccessibleTextLineBounds 00000001800029ac f   AccessBridgeWindowsEntryPoints.obj
+ 0001:000019e8       getAccessibleTextRange     00000001800029e8 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00001a2c       getAccessibleTextRect      0000000180002a2c f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00001a5c       getAccessibleTextSelectionInfo 0000000180002a5c f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00001a7c       getActiveDescendent        0000000180002a7c f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00001a98       getCaretLocation           0000000180002a98 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00001ac8       getCurrentAccessibleValueFromContext 0000000180002ac8 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00001af8       getEventsWaiting           0000000180002af8 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00001b0c       getHWNDFromAccessibleContext 0000000180002b0c f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00001b28       getMaximumAccessibleValueFromContext 0000000180002b28 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00001b58       getMinimumAccessibleValueFromContext 0000000180002b58 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00001b88       getObjectDepth             0000000180002b88 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00001ba4       getParentWithRole          0000000180002ba4 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00001bc4       getParentWithRoleElseRoot  0000000180002bc4 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00001be4       getTextAttributesInRange   0000000180002be4 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00001c28       getTopLevelHWND            0000000180002c28 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00001c74       getTopLevelObject          0000000180002c74 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00001c90       getVersionInfo             0000000180002c90 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00001cb4       getVirtualAccessibleName   0000000180002cb4 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00001ce4       getVisibleChildren         0000000180002ce4 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00001d14       getVisibleChildrenCount    0000000180002d14 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00001d30       isAccessibleChildSelectedFromContext 0000000180002d30 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00001d50       isAccessibleTableColumnSelected 0000000180002d50 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00001d70       isAccessibleTableRowSelected 0000000180002d70 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00001d90       isJavaWindow               0000000180002d90 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00001da8       isSameObject               0000000180002da8 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00001df8       releaseJavaObject          0000000180002df8 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00001e1c       removeAccessibleSelectionFromContext 0000000180002e1c f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00001e40       requestFocus               0000000180002e40 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00001e5c       selectAllAccessibleSelectionFromContext 0000000180002e5c f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00001e80       selectTextRange            0000000180002e80 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00001eb0       setCaretPosition           0000000180002eb0 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00001ed0       setCaretUpdateFP           0000000180002ed0 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00001ef0       setFocusGainedFP           0000000180002ef0 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00001f10       setFocusLostFP             0000000180002f10 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00001f30       setJavaShutdownFP          0000000180002f30 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00001f50       setMenuCanceledFP          0000000180002f50 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00001f70       setMenuDeselectedFP        0000000180002f70 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00001f90       setMenuSelectedFP          0000000180002f90 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00001fb0       setMouseClickedFP          0000000180002fb0 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00001fd0       setMouseEnteredFP          0000000180002fd0 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00001ff0       setMouseExitedFP           0000000180002ff0 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00002010       setMousePressedFP          0000000180003010 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00002030       setMouseReleasedFP         0000000180003030 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00002050       setPopupMenuCanceledFP     0000000180003050 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00002070       setPopupMenuWillBecomeInvisibleFP 0000000180003070 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00002090       setPopupMenuWillBecomeVisibleFP 0000000180003090 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:000020b0       setPropertyActiveDescendentChangeFP 00000001800030b0 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:000020d0       setPropertyCaretChangeFP   00000001800030d0 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:000020f0       setPropertyChangeFP        00000001800030f0 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00002110       setPropertyChildChangeFP   0000000180003110 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00002130       setPropertyDescriptionChangeFP 0000000180003130 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00002150       setPropertyNameChangeFP    0000000180003150 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00002170       setPropertySelectionChangeFP 0000000180003170 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00002190       setPropertyStateChangeFP   0000000180003190 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:000021b0       setPropertyTableModelChangeFP 00000001800031b0 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:000021d0       setPropertyTextChangeFP    00000001800031d0 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:000021f0       setPropertyValueChangeFP   00000001800031f0 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00002210       setPropertyVisibleDataChangeFP 0000000180003210 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00002230       setTextContents            0000000180003230 f   AccessBridgeWindowsEntryPoints.obj
+ 0001:00002250       ??0WinAccessBridge@@QEAA@PEAUHINSTANCE__@@@Z 0000000180003250 f   WinAccessBridge.obj
+ 0001:000022ec       ??1WinAccessBridge@@QEAA@XZ 00000001800032ec f   WinAccessBridge.obj
+ 0001:000023d4       ?JavaVMDestroyed@WinAccessBridge@@QEAAXPEAUHWND__@@@Z 00000001800033d4 f   WinAccessBridge.obj
+ 0001:0000247c       ?activateAccessibleHyperlink@WinAccessBridge@@QEAAHJ_J0@Z 000000018000347c f   WinAccessBridge.obj
+ 0001:00002524       ?addAccessibilityEventNotification@WinAccessBridge@@QEAAX_J@Z 0000000180003524 f   WinAccessBridge.obj
+ 0001:000025c4       ?addAccessibleSelectionFromContext@WinAccessBridge@@QEAAXJ_JH@Z 00000001800035c4 f   WinAccessBridge.obj
+ 0001:00002630       ?addJavaEventNotification@WinAccessBridge@@QEAAX_J@Z 0000000180003630 f   WinAccessBridge.obj
+ 0001:000026d0       ?clearAccessibleSelectionFromContext@WinAccessBridge@@QEAAXJ_J@Z 00000001800036d0 f   WinAccessBridge.obj
+ 0001:00002738       ?doAccessibleActions@WinAccessBridge@@QEAAHJ_JPEAUAccessibleActionsToDoTag@@PEAJ@Z 0000000180003738 f   WinAccessBridge.obj
+ 0001:00002824       ?getAccessibleActions@WinAccessBridge@@QEAAHJ_JPEAUAccessibleActionsTag@@@Z 0000000180003824 f   WinAccessBridge.obj
+ 0001:00002900       ?getAccessibleChildFromContext@WinAccessBridge@@QEAA_JJ_JJ@Z 0000000180003900 f   WinAccessBridge.obj
+ 0001:0000298c       ?getAccessibleContextAt@WinAccessBridge@@QEAAHJ_JJJPEA_J@Z 000000018000398c f   WinAccessBridge.obj
+ 0001:00002a30       ?getAccessibleContextFromHWND@WinAccessBridge@@QEAAHPEAUHWND__@@PEAJPEA_J@Z 0000000180003a30 f   WinAccessBridge.obj
+ 0001:00002b34       ?getAccessibleContextInfo@WinAccessBridge@@QEAAHJ_JPEAUAccessibleContextInfoTag@@@Z 0000000180003b34 f   WinAccessBridge.obj
+ 0001:00002c2c       ?getAccessibleContextWithFocus@WinAccessBridge@@QEAAHPEAUHWND__@@PEAJPEA_J@Z 0000000180003c2c f   WinAccessBridge.obj
+ 0001:00002cd8       ?getAccessibleHyperlink@WinAccessBridge@@QEAAHJ_JJPEAUAccessibleHyperlinkInfoTag@@@Z 0000000180003cd8 f   WinAccessBridge.obj
+ 0001:00002db4       ?getAccessibleHyperlinkCount@WinAccessBridge@@QEAAJJ_J@Z 0000000180003db4 f   WinAccessBridge.obj
+ 0001:00002e6c       ?getAccessibleHypertext@WinAccessBridge@@QEAAHJ_JPEAUAccessibleHypertextInfoTag@@@Z 0000000180003e6c f   WinAccessBridge.obj
+ 0001:00002f48       ?getAccessibleHypertextExt@WinAccessBridge@@QEAAHJ_JJPEAUAccessibleHypertextInfoTag@@@Z 0000000180003f48 f   WinAccessBridge.obj
+ 0001:0000305c       ?getAccessibleHypertextLinkIndex@WinAccessBridge@@QEAAJJ_JJ@Z 000000018000405c f   WinAccessBridge.obj
+ 0001:00003128       ?getAccessibleIcons@WinAccessBridge@@QEAAHJ_JPEAUAccessibleIconsTag@@@Z 0000000180004128 f   WinAccessBridge.obj
+ 0001:00003204       ?getAccessibleKeyBindings@WinAccessBridge@@QEAAHJ_JPEAUAccessibleKeyBindingsTag@@@Z 0000000180004204 f   WinAccessBridge.obj
+ 0001:0000330c       ?getAccessibleParentFromContext@WinAccessBridge@@QEAA_JJ_J@Z 000000018000430c f   WinAccessBridge.obj
+ 0001:0000339c       ?getAccessibleRelationSet@WinAccessBridge@@QEAAHJ_JPEAUAccessibleRelationSetInfoTag@@@Z 000000018000439c f   WinAccessBridge.obj
+ 0001:00003474       ?getAccessibleSelectionCountFromContext@WinAccessBridge@@QEAAHJ_J@Z 0000000180004474 f   WinAccessBridge.obj
+ 0001:000034e8       ?getAccessibleSelectionFromContext@WinAccessBridge@@QEAA_JJ_JH@Z 00000001800044e8 f   WinAccessBridge.obj
+ 0001:00003560       ?getAccessibleTableCellInfo@WinAccessBridge@@QEAAHJ_JJJPEAUAccessibleTableCellInfoTag@@@Z 0000000180004560 f   WinAccessBridge.obj
+ 0001:00003664       ?getAccessibleTableColumn@WinAccessBridge@@QEAAJJ_JJ@Z 0000000180004664 f   WinAccessBridge.obj
+ 0001:00003710       ?getAccessibleTableColumnDescription@WinAccessBridge@@QEAA_JJ_JJ@Z 0000000180004710 f   WinAccessBridge.obj
+ 0001:000037bc       ?getAccessibleTableColumnHeader@WinAccessBridge@@QEAAHJ_JPEAUAccessibleTableInfoTag@@@Z 00000001800047bc f   WinAccessBridge.obj
+ 0001:00003878       ?getAccessibleTableColumnSelectionCount@WinAccessBridge@@QEAAJJ_J@Z 0000000180004878 f   WinAccessBridge.obj
+ 0001:0000391c       ?getAccessibleTableColumnSelections@WinAccessBridge@@QEAAHJ_JJPEAJ@Z 000000018000491c f   WinAccessBridge.obj
+ 0001:000039f4       ?getAccessibleTableIndex@WinAccessBridge@@QEAAJJ_JJJ@Z 00000001800049f4 f   WinAccessBridge.obj
+ 0001:00003ab4       ?getAccessibleTableInfo@WinAccessBridge@@QEAAHJ_JPEAUAccessibleTableInfoTag@@@Z 0000000180004ab4 f   WinAccessBridge.obj
+ 0001:00003b74       ?getAccessibleTableRow@WinAccessBridge@@QEAAJJ_JJ@Z 0000000180004b74 f   WinAccessBridge.obj
+ 0001:00003c20       ?getAccessibleTableRowDescription@WinAccessBridge@@QEAA_JJ_JJ@Z 0000000180004c20 f   WinAccessBridge.obj
+ 0001:00003ccc       ?getAccessibleTableRowHeader@WinAccessBridge@@QEAAHJ_JPEAUAccessibleTableInfoTag@@@Z 0000000180004ccc f   WinAccessBridge.obj
+ 0001:00003d88       ?getAccessibleTableRowSelectionCount@WinAccessBridge@@QEAAJJ_J@Z 0000000180004d88 f   WinAccessBridge.obj
+ 0001:00003e2c       ?getAccessibleTableRowSelections@WinAccessBridge@@QEAAHJ_JJPEAJ@Z 0000000180004e2c f   WinAccessBridge.obj
+ 0001:00003f04       ?getAccessibleTextAttributes@WinAccessBridge@@QEAAHJ_JJPEAUAccessibleTextAttributesInfoTag@@@Z 0000000180004f04 f   WinAccessBridge.obj
+ 0001:00003fc0       ?getAccessibleTextInfo@WinAccessBridge@@QEAAHJ_JPEAUAccessibleTextInfoTag@@JJ@Z 0000000180004fc0 f   WinAccessBridge.obj
+ 0001:0000409c       ?getAccessibleTextItems@WinAccessBridge@@QEAAHJ_JPEAUAccessibleTextItemsInfoTag@@J@Z 000000018000509c f   WinAccessBridge.obj
+ 0001:00004174       ?getAccessibleTextLineBounds@WinAccessBridge@@QEAAHJ_JJPEAJ1@Z 0000000180005174 f   WinAccessBridge.obj
+ 0001:0000421c       ?getAccessibleTextRange@WinAccessBridge@@QEAAHJ_JJJPEAGF@Z 000000018000521c f   WinAccessBridge.obj
+ 0001:000042ec       ?getAccessibleTextRect@WinAccessBridge@@QEAAHJ_JPEAUAccessibleTextRectInfoTag@@J@Z 00000001800052ec f   WinAccessBridge.obj
+ 0001:00004398       ?getAccessibleTextSelectionInfo@WinAccessBridge@@QEAAHJ_JPEAUAccessibleTextSelectionInfoTag@@@Z 0000000180005398 f   WinAccessBridge.obj
+ 0001:00004444       ?getActiveDescendent@WinAccessBridge@@QEAA_JJ_J@Z 0000000180005444 f   WinAccessBridge.obj
+ 0001:000044d4       ?getCaretLocation@WinAccessBridge@@QEAAHJ_JPEAUAccessibleTextRectInfoTag@@J@Z 00000001800054d4 f   WinAccessBridge.obj
+ 0001:00004580       ?getCurrentAccessibleValueFromContext@WinAccessBridge@@QEAAHJ_JPEAGF@Z 0000000180005580 f   WinAccessBridge.obj
+ 0001:00004628       ?getEventsWaiting@WinAccessBridge@@QEAAHXZ 0000000180005628 f   WinAccessBridge.obj
+ 0001:00004638       ?getHWNDFromAccessibleContext@WinAccessBridge@@QEAAPEAUHWND__@@J_J@Z 0000000180005638 f   WinAccessBridge.obj
+ 0001:000046d0       ?getMaximumAccessibleValueFromContext@WinAccessBridge@@QEAAHJ_JPEAGF@Z 00000001800056d0 f   WinAccessBridge.obj
+ 0001:00004778       ?getMinimumAccessibleValueFromContext@WinAccessBridge@@QEAAHJ_JPEAGF@Z 0000000180005778 f   WinAccessBridge.obj
+ 0001:00004820       ?getObjectDepth@WinAccessBridge@@QEAAHJ_J@Z 0000000180005820 f   WinAccessBridge.obj
+ 0001:000048b0       ?getParentWithRole@WinAccessBridge@@QEAA_JJ_JPEBG@Z 00000001800058b0 f   WinAccessBridge.obj
+ 0001:00004998       ?getParentWithRoleElseRoot@WinAccessBridge@@QEAA_JJ_JPEBG@Z 0000000180005998 f   WinAccessBridge.obj
+ 0001:00004a4c       ?getTextAttributesInRange@WinAccessBridge@@QEAAHJ_JHHPEAUAccessibleTextAttributesInfoTag@@PEAF@Z 0000000180005a4c f   WinAccessBridge.obj
+ 0001:00004b58       ?getTopLevelObject@WinAccessBridge@@QEAA_JJ_J@Z 0000000180005b58 f   WinAccessBridge.obj
+ 0001:00004be8       ?getVersionInfo@WinAccessBridge@@QEAAHJPEAUAccessBridgeVersionInfoTag@@@Z 0000000180005be8 f   WinAccessBridge.obj
+ 0001:00004cbc       ?getVirtualAccessibleName@WinAccessBridge@@QEAAHJ_JPEAGH@Z 0000000180005cbc f   WinAccessBridge.obj
+ 0001:00004d98       ?getVisibleChildren@WinAccessBridge@@QEAAHJ_JHPEAUVisibleChildenInfoTag@@@Z 0000000180005d98 f   WinAccessBridge.obj
+ 0001:00004e50       ?getVisibleChildrenCount@WinAccessBridge@@QEAAHJ_J@Z 0000000180005e50 f   WinAccessBridge.obj
+ 0001:00004ee0       ?initWindow@WinAccessBridge@@QEAAHXZ 0000000180005ee0 f   WinAccessBridge.obj
+ 0001:00004f40       ?isAccessibleChildSelectedFromContext@WinAccessBridge@@QEAAHJ_JH@Z 0000000180005f40 f   WinAccessBridge.obj
+ 0001:00004fc8       ?isAccessibleTableColumnSelected@WinAccessBridge@@QEAAHJ_JJ@Z 0000000180005fc8 f   WinAccessBridge.obj
+ 0001:00005080       ?isAccessibleTableRowSelected@WinAccessBridge@@QEAAHJ_JJ@Z 0000000180006080 f   WinAccessBridge.obj
+ 0001:00005138       ?isJavaWindow@WinAccessBridge@@QEAAHPEAUHWND__@@@Z 0000000180006138 f   WinAccessBridge.obj
+ 0001:00005200       ?isSameObject@WinAccessBridge@@QEAAHJ_J0@Z 0000000180006200 f   WinAccessBridge.obj
+ 0001:000052c4       ?preProcessPackage@WinAccessBridge@@QEAAXPEADJ@Z 00000001800062c4 f   WinAccessBridge.obj
+ 0001:000053d0       ?processPackage@WinAccessBridge@@QEAAXPEADJ@Z 00000001800063d0 f   WinAccessBridge.obj
+ 0001:00005b6c       ?queuePackage@WinAccessBridge@@QEAAHPEADJ@Z 0000000180006b6c f   WinAccessBridge.obj
+ 0001:00005be8       ?receiveAQueuedPackage@WinAccessBridge@@QEAAHXZ 0000000180006be8 f   WinAccessBridge.obj
+ 0001:00005d20       ?releaseJavaObject@WinAccessBridge@@QEAAXJ_J@Z 0000000180006d20 f   WinAccessBridge.obj
+ 0001:00005d9c       ?removeAccessibilityEventNotification@WinAccessBridge@@QEAAX_J@Z 0000000180006d9c f   WinAccessBridge.obj
+ 0001:00005e3c       ?removeAccessibleSelectionFromContext@WinAccessBridge@@QEAAXJ_JH@Z 0000000180006e3c f   WinAccessBridge.obj
+ 0001:00005ea8       ?removeJavaEventNotification@WinAccessBridge@@QEAAX_J@Z 0000000180006ea8 f   WinAccessBridge.obj
+ 0001:00005f48       ?rendezvousWithNewJavaDLL@WinAccessBridge@@QEAA_JPEAUHWND__@@J@Z 0000000180006f48 f   WinAccessBridge.obj
+ 0001:00006024       ?requestFocus@WinAccessBridge@@QEAAHJ_J@Z 0000000180007024 f   WinAccessBridge.obj
+ 0001:000060ac       ?selectAllAccessibleSelectionFromContext@WinAccessBridge@@QEAAXJ_J@Z 00000001800070ac f   WinAccessBridge.obj
+ 0001:00006114       ?selectTextRange@WinAccessBridge@@QEAAHJ_JHH@Z 0000000180007114 f   WinAccessBridge.obj
+ 0001:000061b0       ?sendMemoryPackage@WinAccessBridge@@QEAAHPEADJPEAUHWND__@@@Z 00000001800071b0 f   WinAccessBridge.obj
+ 0001:00006218       ?sendPackage@WinAccessBridge@@QEAAXPEADJPEAUHWND__@@@Z 0000000180007218 f   WinAccessBridge.obj
+ 0001:0000624c       ?setCaretPosition@WinAccessBridge@@QEAAHJ_JH@Z 000000018000724c f   WinAccessBridge.obj
+ 0001:000062d8       ?setCaretUpdateFP@WinAccessBridge@@QEAAXP6AXJ_J0@Z@Z 00000001800072d8 f   WinAccessBridge.obj
+ 0001:000062e4       ?setFocusGainedFP@WinAccessBridge@@QEAAXP6AXJ_J0@Z@Z 00000001800072e4 f   WinAccessBridge.obj
+ 0001:000062f0       ?setFocusLostFP@WinAccessBridge@@QEAAXP6AXJ_J0@Z@Z 00000001800072f0 f   WinAccessBridge.obj
+ 0001:000062fc       ?setJavaShutdownFP@WinAccessBridge@@QEAAXP6AXJ@Z@Z 00000001800072fc f   WinAccessBridge.obj
+ 0001:00006308       ?setMenuCanceledFP@WinAccessBridge@@QEAAXP6AXJ_J0@Z@Z 0000000180007308 f   WinAccessBridge.obj
+ 0001:00006314       ?setMenuDeselectedFP@WinAccessBridge@@QEAAXP6AXJ_J0@Z@Z 0000000180007314 f   WinAccessBridge.obj
+ 0001:00006320       ?setMenuSelectedFP@WinAccessBridge@@QEAAXP6AXJ_J0@Z@Z 0000000180007320 f   WinAccessBridge.obj
+ 0001:0000632c       ?setMouseClickedFP@WinAccessBridge@@QEAAXP6AXJ_J0@Z@Z 000000018000732c f   WinAccessBridge.obj
+ 0001:00006338       ?setMouseEnteredFP@WinAccessBridge@@QEAAXP6AXJ_J0@Z@Z 0000000180007338 f   WinAccessBridge.obj
+ 0001:00006344       ?setMouseExitedFP@WinAccessBridge@@QEAAXP6AXJ_J0@Z@Z 0000000180007344 f   WinAccessBridge.obj
+ 0001:00006350       ?setMousePressedFP@WinAccessBridge@@QEAAXP6AXJ_J0@Z@Z 0000000180007350 f   WinAccessBridge.obj
+ 0001:0000635c       ?setMouseReleasedFP@WinAccessBridge@@QEAAXP6AXJ_J0@Z@Z 000000018000735c f   WinAccessBridge.obj
+ 0001:00006368       ?setPopupMenuCanceledFP@WinAccessBridge@@QEAAXP6AXJ_J0@Z@Z 0000000180007368 f   WinAccessBridge.obj
+ 0001:00006374       ?setPopupMenuWillBecomeInvisibleFP@WinAccessBridge@@QEAAXP6AXJ_J0@Z@Z 0000000180007374 f   WinAccessBridge.obj
+ 0001:00006380       ?setPopupMenuWillBecomeVisibleFP@WinAccessBridge@@QEAAXP6AXJ_J0@Z@Z 0000000180007380 f   WinAccessBridge.obj
+ 0001:0000638c       ?setPropertyActiveDescendentChangeFP@WinAccessBridge@@QEAAXP6AXJ_J000@Z@Z 000000018000738c f   WinAccessBridge.obj
+ 0001:00006398       ?setPropertyCaretChangeFP@WinAccessBridge@@QEAAXP6AXJ_J0HH@Z@Z 0000000180007398 f   WinAccessBridge.obj
+ 0001:000063a4       ?setPropertyChangeFP@WinAccessBridge@@QEAAXP6AXJ_J0PEAG11@Z@Z 00000001800073a4 f   WinAccessBridge.obj
+ 0001:000063b0       ?setPropertyChildChangeFP@WinAccessBridge@@QEAAXP6AXJ_J000@Z@Z 00000001800073b0 f   WinAccessBridge.obj
+ 0001:000063bc       ?setPropertyDescriptionChangeFP@WinAccessBridge@@QEAAXP6AXJ_J0PEAG1@Z@Z 00000001800073bc f   WinAccessBridge.obj
+ 0001:000063c8       ?setPropertyNameChangeFP@WinAccessBridge@@QEAAXP6AXJ_J0PEAG1@Z@Z 00000001800073c8 f   WinAccessBridge.obj
+ 0001:000063d4       ?setPropertySelectionChangeFP@WinAccessBridge@@QEAAXP6AXJ_J0@Z@Z 00000001800073d4 f   WinAccessBridge.obj
+ 0001:000063e0       ?setPropertyStateChangeFP@WinAccessBridge@@QEAAXP6AXJ_J0PEAG1@Z@Z 00000001800073e0 f   WinAccessBridge.obj
+ 0001:000063ec       ?setPropertyTableModelChangeFP@WinAccessBridge@@QEAAXP6AXJ_J0PEAG1@Z@Z 00000001800073ec f   WinAccessBridge.obj
+ 0001:000063f8       ?setPropertyTextChangeFP@WinAccessBridge@@QEAAXP6AXJ_J0@Z@Z 00000001800073f8 f   WinAccessBridge.obj
+ 0001:00006404       ?setPropertyValueChangeFP@WinAccessBridge@@QEAAXP6AXJ_J0PEAG1@Z@Z 0000000180007404 f   WinAccessBridge.obj
+ 0001:00006410       ?setPropertyVisibleDataChangeFP@WinAccessBridge@@QEAAXP6AXJ_J0@Z@Z 0000000180007410 f   WinAccessBridge.obj
+ 0001:0000641c       ?setTextContents@WinAccessBridge@@QEAAHJ_JPEBG@Z 000000018000741c f   WinAccessBridge.obj
+ 0001:000064d8       AccessBridgeDialogProc     00000001800074d8 f   WinAccessBridge.obj
+ 0001:00006610       DllMain                    0000000180007610 f   WinAccessBridge.obj
+ 0001:000066ac       ??_U@YAPEAX_K@Z            00000001800076ac f   MSVCRT:new_array.obj
+ 0001:000066b4       ??3@YAXPEAX_K@Z            00000001800076b4 f   MSVCRT:delete_scalar_size.obj
+ 0001:000066b4       ??_V@YAXPEAX@Z             00000001800076b4 f   MSVCRT:delete_array.obj
+ 0001:000066bc       __GSHandlerCheck           00000001800076bc f   MSVCRT:gshandler.obj
+ 0001:000066dc       __GSHandlerCheckCommon     00000001800076dc f   MSVCRT:gshandler.obj
+ 0001:00006750       __security_check_cookie    0000000180007750 f   MSVCRT:amdsecgs.obj
+ 0001:00006770       ??_Etype_info@@UEAAPEAXI@Z 0000000180007770 f i MSVCRT:std_type_info_static.obj
+ 0001:00006770       ??_Gtype_info@@UEAAPEAXI@Z 0000000180007770 f i MSVCRT:std_type_info_static.obj
+ 0001:0000679c       ??2@YAPEAX_K@Z             000000018000779c f   MSVCRT:new_scalar.obj
+ 0001:000067f0       __chkstk                   00000001800077f0 f   MSVCRT:chkstk.obj
+ 0001:000067f0       _alloca_probe              00000001800077f0 f   MSVCRT:chkstk.obj
+ 0001:00006b60       _DllMainCRTStartup         0000000180007b60 f   MSVCRT:dll_dllmain.obj
+ 0001:00006ba0       ??3@YAXPEAX@Z              0000000180007ba0 f   MSVCRT:delete_scalar.obj
+ 0001:00006ba8       __raise_securityfailure    0000000180007ba8 f   MSVCRT:gs_report.obj
+ 0001:00006bdc       __report_gsfailure         0000000180007bdc f   MSVCRT:gs_report.obj
+ 0001:00006d24       ??0bad_array_new_length@std@@QEAA@AEBV01@@Z 0000000180007d24 f i MSVCRT:throw_bad_alloc.obj
+ 0001:00006d60       ??0bad_array_new_length@std@@QEAA@XZ 0000000180007d60 f i MSVCRT:throw_bad_alloc.obj
+ 0001:00006d80       ?__scrt_throw_std_bad_alloc@@YAXXZ 0000000180007d80 f   MSVCRT:throw_bad_alloc.obj
+ 0001:00006da0       ?__scrt_throw_std_bad_array_new_length@@YAXXZ 0000000180007da0 f   MSVCRT:throw_bad_alloc.obj
+ 0001:00006dc0       __security_init_cookie     0000000180007dc0 f   MSVCRT:gs_support.obj
+ 0001:00006e6c       ?__scrt_initialize_type_info@@YAXXZ 0000000180007e6c f   MSVCRT:tncleanup.obj
+ 0001:00006e7c       ?__scrt_uninitialize_type_info@@YAXXZ 0000000180007e7c f   MSVCRT:tncleanup.obj
+ 0001:00006e88       __local_stdio_scanf_options 0000000180007e88 f i MSVCRT:default_local_stdio_options.obj
+ 0001:00006e90       __scrt_initialize_default_local_stdio_options 0000000180007e90 f   MSVCRT:default_local_stdio_options.obj
+ 0001:00006eac       __scrt_acquire_startup_lock 0000000180007eac f   MSVCRT:utility.obj
+ 0001:00006ee8       __scrt_dllmain_after_initialize_c 0000000180007ee8 f   MSVCRT:utility.obj
+ 0001:00006f1c       __scrt_dllmain_before_initialize_c 0000000180007f1c f   MSVCRT:utility.obj
+ 0001:00006f34       __scrt_dllmain_crt_thread_attach 0000000180007f34 f   MSVCRT:utility.obj
+ 0001:00006f5c       __scrt_dllmain_crt_thread_detach 0000000180007f5c f   MSVCRT:utility.obj
+ 0001:00006f74       __scrt_dllmain_exception_filter 0000000180007f74 f   MSVCRT:utility.obj
+ 0001:00006fd4       __scrt_dllmain_uninitialize_c 0000000180007fd4 f   MSVCRT:utility.obj
+ 0001:00007004       __scrt_dllmain_uninitialize_critical 0000000180008004 f   MSVCRT:utility.obj
+ 0001:00007018       __scrt_initialize_crt      0000000180008018 f   MSVCRT:utility.obj
+ 0001:00007064       __scrt_initialize_onexit_tables 0000000180008064 f   MSVCRT:utility.obj
+ 0001:000070f0       __scrt_is_nonwritable_in_current_image 00000001800080f0 f   MSVCRT:utility.obj
+ 0001:00007188       __scrt_release_startup_lock 0000000180008188 f   MSVCRT:utility.obj
+ 0001:000071ac       __scrt_uninitialize_crt    00000001800081ac f   MSVCRT:utility.obj
+ 0001:000071d8       __scrt_get_dyn_tls_init_callback 00000001800081d8 f   MSVCRT:dyn_tls_init.obj
+ 0001:000071e0       __crt_debugger_hook        00000001800081e0 f   MSVCRT:utility_desktop.obj
+ 0001:000071e8       __scrt_fastfail            00000001800081e8 f   MSVCRT:utility_desktop.obj
+ 0001:00007334       _RTC_Initialize            0000000180008334 f   MSVCRT:initsect.obj
+ 0001:00007370       _RTC_Terminate             0000000180008370 f   MSVCRT:initsect.obj
+ 0001:000073ac       __isa_available_init       00000001800083ac f   MSVCRT:cpu_disp.obj
+ 0001:00007558       _get_startup_argv_mode     0000000180008558 f   MSVCRT:argv_mode.obj
+ 0001:00007560       __scrt_is_ucrt_dll_in_use  0000000180008560 f   MSVCRT:ucrt_detection.obj
+ 0001:00007570       memcpy                     0000000180008570 f   vcruntime:VCRUNTIME140.dll
+ 0001:00007576       memset                     0000000180008576 f   vcruntime:VCRUNTIME140.dll
+ 0001:0000757c       __std_exception_copy       000000018000857c f   vcruntime:VCRUNTIME140.dll
+ 0001:00007582       __std_exception_destroy    0000000180008582 f   vcruntime:VCRUNTIME140.dll
+ 0001:00007588       _CxxThrowException         0000000180008588 f   vcruntime:VCRUNTIME140.dll
+ 0001:0000758e       __C_specific_handler       000000018000858e f   vcruntime:VCRUNTIME140.dll
+ 0001:00007594       __std_type_info_destroy_list 0000000180008594 f   vcruntime:VCRUNTIME140.dll
+ 0001:0000759a       strlen                     000000018000859a f   ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0001:000075a0       strcmp                     00000001800085a0 f   ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0001:000075a6       strcpy                     00000001800085a6 f   ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0001:000075ac       free                       00000001800085ac f   ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0001:000075b2       malloc                     00000001800085b2 f   ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0001:000075b8       _callnewh                  00000001800085b8 f   ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0001:000075be       _initterm                  00000001800085be f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:000075c4       _initterm_e                00000001800085c4 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:000075ca       _seh_filter_dll            00000001800085ca f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:000075d0       _configure_narrow_argv     00000001800085d0 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:000075d6       _initialize_narrow_environment 00000001800085d6 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:000075dc       _initialize_onexit_table   00000001800085dc f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:000075e2       _execute_onexit_table      00000001800085e2 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:000075e8       _cexit                     00000001800085e8 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:000075f0       __acrt_initialize          00000001800085f0 f   MSVCRT:ucrt_stubs.obj
+ 0001:000075f0       __acrt_thread_attach       00000001800085f0 f   MSVCRT:ucrt_stubs.obj
+ 0001:000075f0       __acrt_thread_detach       00000001800085f0 f   MSVCRT:ucrt_stubs.obj
+ 0001:000075f0       __acrt_uninitialize        00000001800085f0 f   MSVCRT:ucrt_stubs.obj
+ 0001:000075f0       __acrt_uninitialize_critical 00000001800085f0 f   MSVCRT:ucrt_stubs.obj
+ 0001:000075f0       __scrt_stub_for_acrt_initialize 00000001800085f0 f   MSVCRT:ucrt_stubs.obj
+ 0001:000075f0       __scrt_stub_for_acrt_thread_attach 00000001800085f0 f   MSVCRT:ucrt_stubs.obj
+ 0001:000075f0       __scrt_stub_for_acrt_thread_detach 00000001800085f0 f   MSVCRT:ucrt_stubs.obj
+ 0001:000075f0       __scrt_stub_for_acrt_uninitialize 00000001800085f0 f   MSVCRT:ucrt_stubs.obj
+ 0001:000075f0       __scrt_stub_for_acrt_uninitialize_critical 00000001800085f0 f   MSVCRT:ucrt_stubs.obj
+ 0001:000075f0       __vcrt_initialize          00000001800085f0 f   MSVCRT:ucrt_stubs.obj
+ 0001:000075f0       __vcrt_thread_attach       00000001800085f0 f   MSVCRT:ucrt_stubs.obj
+ 0001:000075f0       __vcrt_thread_detach       00000001800085f0 f   MSVCRT:ucrt_stubs.obj
+ 0001:000075f0       __vcrt_uninitialize        00000001800085f0 f   MSVCRT:ucrt_stubs.obj
+ 0001:000075f0       __vcrt_uninitialize_critical 00000001800085f0 f   MSVCRT:ucrt_stubs.obj
+ 0001:000075f4       __scrt_stub_for_is_c_termination_complete 00000001800085f4 f   MSVCRT:ucrt_stubs.obj
+ 0001:000075f4       _is_c_termination_complete 00000001800085f4 f   MSVCRT:ucrt_stubs.obj
+ 0001:00007610       _guard_dispatch_icall_nop  0000000180008610 f   MSVCRT:guard_dispatch.obj
+ 0001:00007630       _guard_xfg_dispatch_icall_nop 0000000180008630 f   MSVCRT:guard_xfg_dispatch.obj
+ 0002:00000000       __imp_GetLastError         0000000180009000     kernel32:KERNEL32.dll
+ 0002:00000008       __imp_GetSystemTimeAsFileTime 0000000180009008     kernel32:KERNEL32.dll
+ 0002:00000010       __imp_CloseHandle          0000000180009010     kernel32:KERNEL32.dll
+ 0002:00000018       __imp_EnterCriticalSection 0000000180009018     kernel32:KERNEL32.dll
+ 0002:00000020       __imp_LeaveCriticalSection 0000000180009020     kernel32:KERNEL32.dll
+ 0002:00000028       __imp_MapViewOfFile        0000000180009028     kernel32:KERNEL32.dll
+ 0002:00000030       __imp_UnmapViewOfFile      0000000180009030     kernel32:KERNEL32.dll
+ 0002:00000038       __imp_CreateFileMappingA   0000000180009038     kernel32:KERNEL32.dll
+ 0002:00000040       __imp_InitializeCriticalSection 0000000180009040     kernel32:KERNEL32.dll
+ 0002:00000048       __imp_IsDebuggerPresent    0000000180009048     kernel32:KERNEL32.dll
+ 0002:00000050       __imp_InitializeSListHead  0000000180009050     kernel32:KERNEL32.dll
+ 0002:00000058       __imp_GetCurrentThreadId   0000000180009058     kernel32:KERNEL32.dll
+ 0002:00000060       __imp_GetCurrentProcessId  0000000180009060     kernel32:KERNEL32.dll
+ 0002:00000068       __imp_QueryPerformanceCounter 0000000180009068     kernel32:KERNEL32.dll
+ 0002:00000070       __imp_IsProcessorFeaturePresent 0000000180009070     kernel32:KERNEL32.dll
+ 0002:00000078       __imp_TerminateProcess     0000000180009078     kernel32:KERNEL32.dll
+ 0002:00000080       __imp_GetCurrentProcess    0000000180009080     kernel32:KERNEL32.dll
+ 0002:00000088       __imp_SetUnhandledExceptionFilter 0000000180009088     kernel32:KERNEL32.dll
+ 0002:00000090       __imp_UnhandledExceptionFilter 0000000180009090     kernel32:KERNEL32.dll
+ 0002:00000098       __imp_RtlVirtualUnwind     0000000180009098     kernel32:KERNEL32.dll
+ 0002:000000a0       __imp_RtlLookupFunctionEntry 00000001800090a0     kernel32:KERNEL32.dll
+ 0002:000000a8       __imp_RtlCaptureContext    00000001800090a8     kernel32:KERNEL32.dll
+ 0002:000000b0       \177KERNEL32_NULL_THUNK_DATA 00000001800090b0     kernel32:KERNEL32.dll
+ 0002:000000b8       __imp_CreateDialogParamA   00000001800090b8     user32:USER32.dll
+ 0002:000000c0       __imp_DestroyWindow        00000001800090c0     user32:USER32.dll
+ 0002:000000c8       __imp_PostMessageA         00000001800090c8     user32:USER32.dll
+ 0002:000000d0       __imp_SendMessageA         00000001800090d0     user32:USER32.dll
+ 0002:000000d8       __imp_GetParent            00000001800090d8     user32:USER32.dll
+ 0002:000000e0       __imp_GetWindowLongA       00000001800090e0     user32:USER32.dll
+ 0002:000000e8       __imp_ShowWindow           00000001800090e8     user32:USER32.dll
+ 0002:000000f0       __imp_SendMessageTimeoutA  00000001800090f0     user32:USER32.dll
+ 0002:000000f8       __imp_RegisterWindowMessageA 00000001800090f8     user32:USER32.dll
+ 0002:00000100       __imp_IsWindow             0000000180009100     user32:USER32.dll
+ 0002:00000108       \177USER32_NULL_THUNK_DATA 0000000180009108     user32:USER32.dll
+ 0002:00000110       __imp_memcpy               0000000180009110     vcruntime:VCRUNTIME140.dll
+ 0002:00000118       __imp_memset               0000000180009118     vcruntime:VCRUNTIME140.dll
+ 0002:00000120       __imp___std_type_info_destroy_list 0000000180009120     vcruntime:VCRUNTIME140.dll
+ 0002:00000128       __imp___C_specific_handler 0000000180009128     vcruntime:VCRUNTIME140.dll
+ 0002:00000130       __imp__CxxThrowException   0000000180009130     vcruntime:VCRUNTIME140.dll
+ 0002:00000138       __imp___std_exception_copy 0000000180009138     vcruntime:VCRUNTIME140.dll
+ 0002:00000140       __imp___std_exception_destroy 0000000180009140     vcruntime:VCRUNTIME140.dll
+ 0002:00000148       \177VCRUNTIME140_NULL_THUNK_DATA 0000000180009148     vcruntime:VCRUNTIME140.dll
+ 0002:00000150       __imp_getenv               0000000180009150     ucrt:api-ms-win-crt-environment-l1-1-0.dll
+ 0002:00000158       \177api-ms-win-crt-environment-l1-1-0_NULL_THUNK_DATA 0000000180009158     ucrt:api-ms-win-crt-environment-l1-1-0.dll
+ 0002:00000160       __imp_malloc               0000000180009160     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:00000168       __imp_free                 0000000180009168     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:00000170       __imp__callnewh            0000000180009170     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:00000178       \177api-ms-win-crt-heap-l1-1-0_NULL_THUNK_DATA 0000000180009178     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:00000180       __imp__initialize_onexit_table 0000000180009180     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000188       __imp__initialize_narrow_environment 0000000180009188     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000190       __imp__cexit               0000000180009190     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000198       __imp__configure_narrow_argv 0000000180009198     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:000001a0       __imp__initterm_e          00000001800091a0     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:000001a8       __imp__initterm            00000001800091a8     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:000001b0       __imp__execute_onexit_table 00000001800091b0     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:000001b8       __imp__seh_filter_dll      00000001800091b8     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:000001c0       \177api-ms-win-crt-runtime-l1-1-0_NULL_THUNK_DATA 00000001800091c0     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:000001c8       __imp___acrt_iob_func      00000001800091c8     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:000001d0       __imp_fopen                00000001800091d0     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:000001d8       __imp___stdio_common_vsprintf 00000001800091d8     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:000001e0       __imp___stdio_common_vfprintf 00000001800091e0     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:000001e8       __imp_fclose               00000001800091e8     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:000001f0       \177api-ms-win-crt-stdio-l1-1-0_NULL_THUNK_DATA 00000001800091f0     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:000001f8       __imp_strcmp               00000001800091f8     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:00000200       __imp_strcpy               0000000180009200     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:00000208       __imp_strncpy              0000000180009208     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:00000210       __imp_strlen               0000000180009210     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:00000218       __imp_wcsncpy              0000000180009218     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:00000220       \177api-ms-win-crt-string-l1-1-0_NULL_THUNK_DATA 0000000180009220     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:00000228       __guard_check_icall_fptr   0000000180009228     MSVCRT:guard_support.obj
+ 0002:00000230       __guard_xfg_check_icall_fptr 0000000180009230     MSVCRT:guard_support.obj
+ 0002:00000238       __guard_dispatch_icall_fptr 0000000180009238     MSVCRT:guard_support.obj
+ 0002:00000240       __guard_xfg_dispatch_icall_fptr 0000000180009240     MSVCRT:guard_support.obj
+ 0002:00000248       __guard_xfg_table_dispatch_icall_fptr 0000000180009248     MSVCRT:guard_support.obj
+ 0002:00000250       __castguard_check_failure_os_handled_fptr 0000000180009250     MSVCRT:guard_support.obj
+ 0002:00000258       __guard_memcpy_fptr        0000000180009258     vcruntime:softmemtag.obj
+ 0002:00000260       __xc_a                     0000000180009260     MSVCRT:initializers.obj
+ 0002:00000268       __xc_z                     0000000180009268     MSVCRT:initializers.obj
+ 0002:00000270       __xi_a                     0000000180009270     MSVCRT:initializers.obj
+ 0002:00000278       __xi_z                     0000000180009278     MSVCRT:initializers.obj
+ 0002:00000280       __xp_a                     0000000180009280     MSVCRT:initializers.obj
+ 0002:00000288       __xp_z                     0000000180009288     MSVCRT:initializers.obj
+ 0002:00000290       __xt_a                     0000000180009290     MSVCRT:initializers.obj
+ 0002:00000298       __xt_z                     0000000180009298     MSVCRT:initializers.obj
+ 0002:000002a0       ??_C@_0BJ@FKCDJFDK@JAVA_ACCESSBRIDGE_LOGDIR@ 00000001800092a0     AccessBridgeDebug.obj
+ 0002:000002bc       ??_C@_04FPOLKAEB@?4log@    00000001800092bc     AccessBridgeDebug.obj
+ 0002:000002c4       ??_C@_01NOFIACDB@w@        00000001800092c4     AccessBridgeDebug.obj
+ 0002:000002c8       ??_C@_04EINJHBMM@?6?$CFs?6@ 00000001800092c8     AccessBridgeDebug.obj
+ 0002:000002d0       ??_C@_0BH@PPBGFLKL@Could?5not?5open?5file?5?$CFs@ 00000001800092d0     AccessBridgeDebug.obj
+ 0002:000002e8       ??_C@_07IBOBEFLP@?$FL?$CFllu?$FN?5@ 00000001800092e8     AccessBridgeDebug.obj
+ 0002:000002f0       ??_C@_02PCIJFNDE@?$AN?6@   00000001800092f0     AccessBridgeDebug.obj
+ 0002:000002f8       ??_C@_0BH@BLGOOJIK@AccessBridge?9?$CFp?9?$CFp?4mmf@ 00000001800092f8     AccessBridgeJavaVMInstance.obj
+ 0002:00000310       ??_C@_03DJNNCAJF@OK?$DP@   0000000180009310     AccessBridgeJavaVMInstance.obj
+ 0002:00000314       ??_C@_03ONJMBPEK@OK?$CB@   0000000180009314     AccessBridgeJavaVMInstance.obj
+ 0002:00000318       ??_C@_0CP@JIGBIHFH@?$FLINFO?$FN?3?5In?5AccessBridgeVMInstan@ 0000000180009318     AccessBridgeJavaVMInstance.obj
+ 0002:00000348       ??_C@_0CH@KAGNBCII@?$FLINFO?$FN?3?5?5?5?5?5javaAccessBridgeWin@ 0000000180009348     AccessBridgeJavaVMInstance.obj
+ 0002:00000370       ??_C@_0CC@NKGMANMJ@?$FLINFO?$FN?3?5In?5findAccessBridgeWind@ 0000000180009370     AccessBridgeJavaVMInstance.obj
+ 0002:00000398       ??_C@_0CK@NBPNOPCH@?$FLINFO?$FN?3?5In?5findABJavaInstanceFr@ 0000000180009398     AccessBridgeJavaVMInstance.obj
+ 0002:000003d0       ??_7exception@std@@6B@     00000001800093d0     AccessBridgeMessageQueue.obj
+ 0002:000003e0       ??_C@_0BC@EOODALEL@Unknown?5exception@ 00000001800093e0     AccessBridgeMessageQueue.obj
+ 0002:00000400       ??_7bad_alloc@std@@6B@     0000000180009400     AccessBridgeMessageQueue.obj
+ 0002:00000410       ??_C@_0P@GHFPNOJB@bad?5allocation@ 0000000180009410     AccessBridgeMessageQueue.obj
+ 0002:00000420       ??_C@_0CN@EPCNBBKD@?$FLINFO?$FN?3?5?5?5in?5AccessBridgeMessag@ 0000000180009420     AccessBridgeMessageQueue.obj
+ 0002:00000450       ??_C@_0BM@FHOEMINC@?$FLINFO?$FN?3?5?5?5?5?5queue?5size?5?$DN?5?$CFd@ 0000000180009450     AccessBridgeMessageQueue.obj
+ 0002:00000470       ??_C@_0DF@PKPPNDEN@?$FLWARN?$FN?3?5?5?5?5?5queue?5was?5locked?$DL?5r@ 0000000180009470     AccessBridgeMessageQueue.obj
+ 0002:000004a8       ??_C@_0CF@CAPEOLCL@?$FLINFO?$FN?3?5?5?5?5?5adding?5element?5to?5q@ 00000001800094a8     AccessBridgeMessageQueue.obj
+ 0002:000004d0       ??_C@_0DL@IILCMNMG@?$FLINFO?$FN?3?5?5?5?5?5returning?5from?5Acce@ 00000001800094d0     AccessBridgeMessageQueue.obj
+ 0002:00000510       ??_C@_0DA@NHLJEKKG@?$FLINFO?$FN?3?5?5?5in?5AccessBridgeMessag@ 0000000180009510     AccessBridgeMessageQueue.obj
+ 0002:00000540       ??_C@_0CJ@FBOCEMKO@?$FLINFO?$FN?3?5?5?5?5?5removing?5element?5fr@ 0000000180009540     AccessBridgeMessageQueue.obj
+ 0002:00000570       ??_C@_0DO@NEJIEHGM@?$FLINFO?$FN?3?5?5?5?5?5returning?5from?5Acce@ 0000000180009570     AccessBridgeMessageQueue.obj
+ 0002:000005b0       ??_C@_0BM@BIAOFPJG@AccessBridge?9FromJava?9Hello@ 00000001800095b0     AccessBridgeMessages.obj
+ 0002:000005d0       ??_C@_0BP@OELHMMDF@AccessBridge?9FromWindows?9Hello@ 00000001800095d0     AccessBridgeMessages.obj
+ 0002:000005f0       ??_C@_0EC@DLPGLEGA@?$AN?6AccessBridgeWindowsEntryPoint@ 00000001800095f0     AccessBridgeWindowsEntryPoints.obj
+ 0002:00000638       ??_C@_0BG@GGFIABLO@windows_access_bridge@ 0000000180009638     WinAccessBridge.obj
+ 0002:00000650       ??_C@_0BL@GLCNGDJJ@?$FLINFO?$FN?3?5DLL_PROCESS_ATTACH@ 0000000180009650     WinAccessBridge.obj
+ 0002:00000670       ??_C@_0EG@HHOMJPNP@?$FLINFO?$FN?3?5?$CK?$CK?$CK?5AccessBridgeDialogP@ 0000000180009670     WinAccessBridge.obj
+ 0002:000006b8       ??_C@_0CP@LHINEKAP@?$FLINFO?$FN?3?5AccessBridgeDialogProc?5@ 00000001800096b8     WinAccessBridge.obj
+ 0002:000006f0       ??_C@_0EH@MDELPMEJ@?$FLINFO?$FN?3?5AccessBridgeDialogProc?5@ 00000001800096f0     WinAccessBridge.obj
+ 0002:00000738       ??_C@_0DP@HBEMDAPF@?$FLINFO?$FN?3?5AccessBridgeDialogProc?5@ 0000000180009738     WinAccessBridge.obj
+ 0002:00000780       ??_C@_0EH@MPLEACPJ@?$FLINFO?$FN?3?5AccessBridgeDialogProc?5@ 0000000180009780     WinAccessBridge.obj
+ 0002:000007d0       ??_C@_0EG@GGGHDKAD@?$FLINFO?$FN?3?5?$CK?$CK?$CK?$CK?$CK?5AccessBridgeDialo@ 00000001800097d0     WinAccessBridge.obj
+ 0002:00000818       ??_C@_0DE@BGNNIIOB@?$FLINFO?$FN?3?5?5?5javaVMs?5chain?5in?5use?0@ 0000000180009818     WinAccessBridge.obj
+ 0002:00000850       ??_C@_0CC@NEJJLLGC@?$FLINFO?$FN?3?5?5?5calling?5javaVMDestroy@ 0000000180009850     WinAccessBridge.obj
+ 0002:00000880       ??_C@_0FG@BHPCMIAO@?$FLINFO?$FN?3?5AccessBridgeDialogProc?5@ 0000000180009880     WinAccessBridge.obj
+ 0002:000008d8       ??_C@_0BN@FIPGEIKI@?$FLINFO?$FN?3?5WinAccessBridge?5ctor@ 00000001800098d8     WinAccessBridge.obj
+ 0002:000008f8       ??_C@_0DE@JFKNENGC@?$FLINFO?$FN?3?5?$CK?$CK?$CK?$CK?$CKin?5WinAccessBridge@ 00000001800098f8     WinAccessBridge.obj
+ 0002:00000930       ??_C@_0CG@EDMKMONP@?$FLINFO?$FN?3?5?5?5telling?5?$CFp?5we?8re?5goin@ 0000000180009930     WinAccessBridge.obj
+ 0002:00000958       ??_C@_0DB@CFPLAPDG@?$FLINFO?$FN?3?5?5?5finished?5telling?5JVMs@ 0000000180009958     WinAccessBridge.obj
+ 0002:00000990       ??_C@_0EE@GBJFCFOA@?$FLINFO?$FN?3?5?5?5finished?5deleting?5eve@ 0000000180009990     WinAccessBridge.obj
+ 0002:000009d8       ??_C@_0BP@EBFMIPOK@?$FLINFO?$FN?3?5GOODBYE?5CRUEL?5WORLD?4?4?4@ 00000001800099d8     WinAccessBridge.obj
+ 0002:000009f8       ??_C@_0BJ@LMONFDOG@ACCESSBRIDGESTATUSWINDOW@ 00000001800099f8     WinAccessBridge.obj
+ 0002:00000a18       ??_C@_0DN@NNELAOKC@?$FLINFO?$FN?3?5in?5WinAccessBridge?3?3ren@ 0000000180009a18     WinAccessBridge.obj
+ 0002:00000a58       ??_C@_0CJ@LMLGKPGD@?$FLINFO?$FN?3?5?5?5Setting?5Java?5event?5ma@ 0000000180009a58     WinAccessBridge.obj
+ 0002:00000a88       ??_C@_0DC@IJKHOBEO@?$FLINFO?$FN?3?5?5?5Setting?5Accessibility@ 0000000180009a88     WinAccessBridge.obj
+ 0002:00000ac0       ??_C@_0DN@ECLBFGAO@?$FLERROR?$FN?3?5Failed?5to?5initiate?5IPC@ 0000000180009ac0     WinAccessBridge.obj
+ 0002:00000b00       ??_C@_0DG@OEMNKFJP@?$FLINFO?$FN?3?5?5?5Success?$CB?$CB?5?5We?5rendezv@ 0000000180009b00     WinAccessBridge.obj
+ 0002:00000b38       ??_C@_0DK@BLMJEFJH@?$FLERROR?$FN?3?5sending?5memory?5package@ 0000000180009b38     WinAccessBridge.obj
+ 0002:00000b78       ??_C@_0DC@BABNPCOM@?$FLINFO?$FN?3?5?5in?5WinAccessBridge?3?3qu@ 0000000180009b78     WinAccessBridge.obj
+ 0002:00000bb0       ??_C@_0DE@NOAFOCML@?$FLINFO?$FN?3?5in?5WinAccessBridge?3?3rec@ 0000000180009bb0     WinAccessBridge.obj
+ 0002:00000be8       ??_C@_0BM@KNOOFOHJ@?$FLINFO?$FN?3?5?5dequeueing?5message@ 0000000180009be8     WinAccessBridge.obj
+ 0002:00000c08       ??_C@_0CD@GBHFIMOB@?$FLERROR?$FN?3?5Queue?5seems?5to?5be?5brok@ 0000000180009c08     WinAccessBridge.obj
+ 0002:00000c30       ??_C@_0CA@LFELFFDM@?$FLINFO?$FN?3?5?5found?5one?$DL?5sending?5it?$CB@ 0000000180009c30     WinAccessBridge.obj
+ 0002:00000c50       ??_C@_0BP@ENBFDBDP@?$FLWARN?$FN?3?5?5?5ODD?4?4?4?5element?5?$DN?$DN?50?$CB@ 0000000180009c50     WinAccessBridge.obj
+ 0002:00000c70       ??_C@_0CP@OIAJKCPF@?$FLWARN?$FN?3?5?5Queue?5in?5use?0?5will?5try@ 0000000180009c70     WinAccessBridge.obj
+ 0002:00000ca0       ??_C@_0DH@KAJCMPPF@?$FLWARN?$FN?3?5?5unable?5to?5dequeue?5mess@ 0000000180009ca0     WinAccessBridge.obj
+ 0002:00000cd8       ??_C@_0CO@KCIANNAF@?$FLINFO?$FN?3?5PreProcessing?5package?5s@ 0000000180009cd8     WinAccessBridge.obj
+ 0002:00000d10       ??_C@_0EF@DFMGOCJF@?$FLERROR?$FN?3?5?5?5processing?5FAILED?$CB?$CB?5@ 0000000180009d10     WinAccessBridge.obj
+ 0002:00000d58       ??_C@_0CL@HBCKEPEE@?$FLINFO?$FN?3?5?5?5?5package?5preprocessin@ 0000000180009d58     WinAccessBridge.obj
+ 0002:00000d88       ??_C@_0DM@CCADHAH@?$FLINFO?$FN?3?5WinAccessBridge?3?3Proces@ 0000000180009d88     WinAccessBridge.obj
+ 0002:00000dc8       ??_C@_0CI@KAACKIJC@?$FLINFO?$FN?3?5?5?5?5type?5?$DN?$DN?5cJavaShutdow@ 0000000180009dc8     WinAccessBridge.obj
+ 0002:00000df0       ??_C@_0CE@KGDIDFJM@?$FLINFO?$FN?3?5?5?5?5event?5callback?5compl@ 0000000180009df0     WinAccessBridge.obj
+ 0002:00000e18       ??_C@_0BI@MGOIGNJM@?$FLINFO?$FN?3?5?5?5?5event?5fired?$CB@ 0000000180009e18     WinAccessBridge.obj
+ 0002:00000e30       ??_C@_0EC@JELBKKLB@?$FLERROR?$FN?3?5?5?5?5processing?5FAILED?$CB?$CB@ 0000000180009e30     WinAccessBridge.obj
+ 0002:00000e78       ??_C@_0CM@OIHFPHBP@?$FLINFO?$FN?3?5?5?5?5begin?5callback?5to?5AT@ 0000000180009e78     WinAccessBridge.obj
+ 0002:00000eb0       ??_C@_0EB@PCOLNIOI@?$FLERROR?$FN?3?5?5?5processing?5FAILED?$CB?$CB?5@ 0000000180009eb0     WinAccessBridge.obj
+ 0002:00000f00       ??_C@_0EG@DADDGPDA@?$FLERROR?$FN?3?5?5?5?5processing?5FAILED?$CB?$CB@ 0000000180009f00     WinAccessBridge.obj
+ 0002:00000f48       ??_C@_0CI@PMGDCMNI@?$FLINFO?$FN?3?5?5?5?5package?5processing?5c@ 0000000180009f48     WinAccessBridge.obj
+ 0002:00000f70       ??_C@_0DD@EDMANGOO@?$FLINFO?$FN?3?5?$CK?$CK?$CK?$CK?$CK?5WinAccessBridge?3?3@ 0000000180009f70     WinAccessBridge.obj
+ 0002:00000fa8       ??_C@_0CP@IIHJFGGB@?$FLINFO?$FN?3?5?5?5data?5structures?5succe@ 0000000180009fa8     WinAccessBridge.obj
+ 0002:00000fd8       ??_C@_0DB@JABMCGEJ@?$FLERROR?$FN?3?5couldn?8t?5find?5matching@ 0000000180009fd8     WinAccessBridge.obj
+ 0002:00001010       ??_C@_0DJ@EFGAHBMH@?$FLINFO?$FN?3?5WinAccessBridge?3?3releas@ 000000018000a010     WinAccessBridge.obj
+ 0002:00001050       ??_C@_0CO@GDCOMIDN@?$FLINFO?$FN?3?5WinAccessBridge?3?3getVer@ 000000018000a050     WinAccessBridge.obj
+ 0002:00001080       ??_C@_0IH@JNMBAFNI@?$FLINFO?$FN?3?5?5?5VMversion?3?5?$CFls?6?5?5?5?5?5?5@ 000000018000a080     WinAccessBridge.obj
+ 0002:00001108       ??_C@_0CJ@MFBANPLF@?$FLINFO?$FN?3?5In?5WinAccessBridge?3?3isJ@ 000000018000a108     WinAccessBridge.obj
+ 0002:00001138       ??_C@_0CK@OIADIKJK@?$FLINFO?$FN?3?5WinAccessBridge?3?3isJava@ 000000018000a138     WinAccessBridge.obj
+ 0002:00001168       ??_C@_0DJ@GDIICFAI@?$FLINFO?$FN?3?5WinAccessBridge?3?3isSame@ 000000018000a168     WinAccessBridge.obj
+ 0002:000011b0       ??_C@_0EF@JHJAECO@?$FLINFO?$FN?3?5?5?5WinAccessBridge?3?3isSa@ 000000018000a1b0     WinAccessBridge.obj
+ 0002:00001200       ??_C@_0EL@EGCPHNBB@?$FLINFO?$FN?3?5?5?5WinAccessBridge?3?3isSa@ 000000018000a200     WinAccessBridge.obj
+ 0002:00001250       ??_C@_0FE@JNIGOBOL@?$FLERROR?$FN?3?5?5?5WinAccessBridge?3?3isS@ 000000018000a250     WinAccessBridge.obj
+ 0002:000012a8       ??_C@_0DM@KHCMPGEG@?$FLINFO?$FN?3?5WinAccessBridge?3?3getAcc@ 000000018000a2a8     WinAccessBridge.obj
+ 0002:000012e8       ??_C@_0DA@KDJKNLAN@?$FLINFO?$FN?3?5?5?5?5?5current?9?$DOvmID?5?$DN?5?$CFX?0@ 000000018000a2e8     WinAccessBridge.obj
+ 0002:00001318       ??_C@_0CP@IJNFIHAG@?$FLINFO?$FN?3?5?5?5?5?5pkg?9?$DOrAccessibleCon@ 000000018000a318     WinAccessBridge.obj
+ 0002:00001348       ??_C@_0DJ@FFBPMFOM@?$FLERROR?$FN?3?5getAccessibleContextFr@ 000000018000a348     WinAccessBridge.obj
+ 0002:00001388       ??_C@_0DO@IIGOCPCC@?$FLERROR?$FN?3?5getAccessibleContextFr@ 000000018000a388     WinAccessBridge.obj
+ 0002:000013c8       ??_C@_0DL@KEEIEGBJ@?$FLINFO?$FN?3?5?5?5in?5WinAccessBridge?3?3g@ 000000018000a3c8     WinAccessBridge.obj
+ 0002:00001410       ??_C@_0EA@HDGDGEMM@?$FLINFO?$FN?3?5WinAccessBridge?3?3getHWN@ 000000018000a410     WinAccessBridge.obj
+ 0002:00001450       ??_C@_0EA@FHJPOEHJ@?$FLINFO?$FN?3?5WinAccessBridge?3?3getAcc@ 000000018000a450     WinAccessBridge.obj
+ 0002:00001490       ??_C@_0EB@HKEAOAKG@?$FLINFO?$FN?3?5WinAccessBridge?3?3getAcc@ 000000018000a490     WinAccessBridge.obj
+ 0002:000014e0       ??_C@_0EC@OFBFCAEJ@?$FLINFO?$FN?3?5WinAccessBridge?3?3getAcc@ 000000018000a4e0     WinAccessBridge.obj
+ 0002:00001530       ??_C@_0JA@MODCAACP@?$FLINFO?$FN?3?5?5?5name?3?5?$CFls?6?5?5?5?5?5?5?5?5?5?5d@ 000000018000a530     WinAccessBridge.obj
+ 0002:000015c0       ??_C@_0EJ@HLHMECO@?$FLINFO?$FN?3?5WinAccessBridge?3?3getAcc@ 000000018000a5c0     WinAccessBridge.obj
+ 0002:00001610       ??_C@_0EA@MDGJLODH@?$FLINFO?$FN?3?5WinAccessBridge?3?3getAcc@ 000000018000a610     WinAccessBridge.obj
+ 0002:00001650       ??_C@_0EI@IEEMIFOJ@?$FLINFO?$FN?3?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridge?3?3@ 000000018000a650     WinAccessBridge.obj
+ 0002:000016a0       ??_C@_0EC@FNKONEFN@?$FLINFO?$FN?3?5?5?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridge@ 000000018000a6a0     WinAccessBridge.obj
+ 0002:000016f0       ??_C@_0EA@GPGOILHN@?$FLERROR?$FN?3?5?5?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridg@ 000000018000a6f0     WinAccessBridge.obj
+ 0002:00001730       ??_C@_0EO@GIFIOBJO@?$FLINFO?$FN?3?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridge?3?3@ 000000018000a730     WinAccessBridge.obj
+ 0002:00001780       ??_C@_0DK@FPHEFKPF@?$FLINFO?$FN?3?5?5?5XXXX?5pkg?9?$DOrTableCellI@ 000000018000a780     WinAccessBridge.obj
+ 0002:000017c0       ??_C@_0EG@CFNEHAJF@?$FLINFO?$FN?3?5?5?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridge@ 000000018000a7c0     WinAccessBridge.obj
+ 0002:00001810       ??_C@_0EE@DMEKGPAL@?$FLERROR?$FN?3?5?5?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridg@ 000000018000a810     WinAccessBridge.obj
+ 0002:00001860       ??_C@_0EJ@GHNOCBA@?$FLINFO?$FN?3?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridge?3?3@ 000000018000a860     WinAccessBridge.obj
+ 0002:000018b0       ??_C@_0EH@MMAIEADN@?$FLINFO?$FN?3?5?5?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridge@ 000000018000a8b0     WinAccessBridge.obj
+ 0002:00001900       ??_C@_0EF@IGPDOLOH@?$FLERROR?$FN?3?5?5?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridg@ 000000018000a900     WinAccessBridge.obj
+ 0002:00001950       ??_C@_0EM@KLDOANDG@?$FLINFO?$FN?3?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridge?3?3@ 000000018000a950     WinAccessBridge.obj
+ 0002:000019a0       ??_C@_0EK@DJMDCCLK@?$FLINFO?$FN?3?5?5?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridge@ 000000018000a9a0     WinAccessBridge.obj
+ 0002:000019f0       ??_C@_0EI@CELDDCKP@?$FLERROR?$FN?3?5?5?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridg@ 000000018000a9f0     WinAccessBridge.obj
+ 0002:00001a40       ??_C@_0FC@BPONCABC@?$FLINFO?$FN?3?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridge?3?3@ 000000018000aa40     WinAccessBridge.obj
+ 0002:00001aa0       ??_C@_0EM@JPIPIDPC@?$FLINFO?$FN?3?5?5?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridge@ 000000018000aaa0     WinAccessBridge.obj
+ 0002:00001af0       ??_C@_0EK@IGPCFPOI@?$FLERROR?$FN?3?5?5?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridg@ 000000018000aaf0     WinAccessBridge.obj
+ 0002:00001b40       ??_C@_0FF@GEJHIBCC@?$FLINFO?$FN?3?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridge?3?3@ 000000018000ab40     WinAccessBridge.obj
+ 0002:00001ba0       ??_C@_0EP@PJFHLMKB@?$FLINFO?$FN?3?5?5?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridge@ 000000018000aba0     WinAccessBridge.obj
+ 0002:00001bf0       ??_C@_0EN@FJIGOJNI@?$FLERROR?$FN?3?5?5?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridg@ 000000018000abf0     WinAccessBridge.obj
+ 0002:00001c40       ??_C@_0FB@IPIFJJKK@?$FLINFO?$FN?3?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridge?3?3@ 000000018000ac40     WinAccessBridge.obj
+ 0002:00001ca0       ??_C@_0EP@DHAGNOBO@?$FLINFO?$FN?3?5?5?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridge@ 000000018000aca0     WinAccessBridge.obj
+ 0002:00001cf0       ??_C@_0EN@IFAFODLF@?$FLERROR?$FN?3?5?5?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridg@ 000000018000acf0     WinAccessBridge.obj
+ 0002:00001d40       ??_C@_0EK@FCAMCNJB@?$FLINFO?$FN?3?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridge?3?3@ 000000018000ad40     WinAccessBridge.obj
+ 0002:00001d90       ??_C@_0EI@LCHMKLCB@?$FLINFO?$FN?3?5?5?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridge@ 000000018000ad90     WinAccessBridge.obj
+ 0002:00001de0       ??_C@_0EG@PCFFNJPM@?$FLERROR?$FN?3?5?5?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridg@ 000000018000ade0     WinAccessBridge.obj
+ 0002:00001e30       ??_C@_0EN@MHFLCDEG@?$FLINFO?$FN?3?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridge?3?3@ 000000018000ae30     WinAccessBridge.obj
+ 0002:00001e80       ??_C@_0EL@HPJEOBAF@?$FLINFO?$FN?3?5?5?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridge@ 000000018000ae80     WinAccessBridge.obj
+ 0002:00001ed0       ??_C@_0EJ@EFJNHGOC@?$FLERROR?$FN?3?5?5?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridg@ 000000018000aed0     WinAccessBridge.obj
+ 0002:00001f20       ??_C@_0FE@EEAPAHGA@?$FLINFO?$FN?3?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridge?3?3@ 000000018000af20     WinAccessBridge.obj
+ 0002:00001f80       ??_C@_0FC@IJCKDOEL@?$FLINFO?$FN?3?5?5?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridge@ 000000018000af80     WinAccessBridge.obj
+ 0002:00001fe0       ??_C@_0FA@EEJJLKOB@?$FLERROR?$FN?3?5?5?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridg@ 000000018000afe0     WinAccessBridge.obj
+ 0002:00002030       ??_C@_0EN@IKMAMDCJ@?$FLINFO?$FN?3?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridge?3?3@ 000000018000b030     WinAccessBridge.obj
+ 0002:00002080       ??_C@_0EL@MCFEFCEP@?$FLINFO?$FN?3?5?5?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridge@ 000000018000b080     WinAccessBridge.obj
+ 0002:000020d0       ??_C@_0EJ@OEGCIAEN@?$FLERROR?$FN?3?5?5?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridg@ 000000018000b0d0     WinAccessBridge.obj
+ 0002:00002120       ??_C@_0FB@FBDIFIGA@?$FLERROR?$FN?3?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridge?3@ 000000018000b120     WinAccessBridge.obj
+ 0002:00002180       ??_C@_0EO@KBJAHINP@?$FLINFO?$FN?3?5?5?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridge@ 000000018000b180     WinAccessBridge.obj
+ 0002:000021d0       ??_C@_0EM@FBMEIFEO@?$FLERROR?$FN?3?5?5?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridg@ 000000018000b1d0     WinAccessBridge.obj
+ 0002:00002220       ??_C@_0EN@EJPIGDNI@?$FLINFO?$FN?3?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridge?3?3@ 000000018000b220     WinAccessBridge.obj
+ 0002:00002270       ??_C@_0EB@EHNAMLGG@?$FLINFO?$FN?3?5?5?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridge@ 000000018000b270     WinAccessBridge.obj
+ 0002:000022b8       ??_C@_0DP@JGIKFGJD@?$FLERROR?$FN?3?5?5?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridg@ 000000018000b2b8     WinAccessBridge.obj
+ 0002:00002300       ??_C@_0FA@BNCMMHDE@?$FLINFO?$FN?3?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridge?3?3@ 000000018000b300     WinAccessBridge.obj
+ 0002:00002350       ??_C@_0EE@HJIACDJB@?$FLINFO?$FN?3?5?5?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridge@ 000000018000b350     WinAccessBridge.obj
+ 0002:000023a0       ??_C@_0EC@HJIAKIIH@?$FLERROR?$FN?3?5?5?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridg@ 000000018000b3a0     WinAccessBridge.obj
+ 0002:000023f0       ??_C@_0FF@NCBHFIIB@?$FLINFO?$FN?3?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridge?3?3@ 000000018000b3f0     WinAccessBridge.obj
+ 0002:00002450       ??_C@_0ED@CBAGECAG@?$FLINFO?$FN?3?5?5?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridge@ 000000018000b450     WinAccessBridge.obj
+ 0002:000024a0       ??_C@_0EB@NLKCNKIL@?$FLERROR?$FN?3?5?5?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridg@ 000000018000b4a0     WinAccessBridge.obj
+ 0002:000024f0       ??_C@_0EK@KPCBMLHL@?$FLINFO?$FN?3?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridge?3?3@ 000000018000b4f0     WinAccessBridge.obj
+ 0002:00002540       ??_C@_0ED@KBOKJBJ@?$FLINFO?$FN?3?5?5?5?$CD?$CD?$CD?$CD?$CD?5pkg?9?$DOrAccessibl@ 000000018000b540     WinAccessBridge.obj
+ 0002:00002590       ??_C@_0EE@MLCJPFKH@?$FLINFO?$FN?3?5?5?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridge@ 000000018000b590     WinAccessBridge.obj
+ 0002:000025e0       ??_C@_0EC@ONHLHLKJ@?$FLERROR?$FN?3?5?5?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridg@ 000000018000b5e0     WinAccessBridge.obj
+ 0002:00002630       ??_C@_0EI@BEINFODC@?$FLINFO?$FN?3?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridge?3?3@ 000000018000b630     WinAccessBridge.obj
+ 0002:00002678       ??_C@_0CN@CIJKLIHC@?$FLINFO?$FN?3?5?5?5?$CD?$CD?$CD?$CD?$CD?5hypertextInfo?4l@ 000000018000b678     WinAccessBridge.obj
+ 0002:000026b0       ??_C@_0EC@GJFIBKBJ@?$FLINFO?$FN?3?5?5?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridge@ 000000018000b6b0     WinAccessBridge.obj
+ 0002:00002700       ??_C@_0EA@ENIAHHMF@?$FLERROR?$FN?3?5?5?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridg@ 000000018000b700     WinAccessBridge.obj
+ 0002:00002740       ??_C@_0EI@MFFNFMHA@?$FLINFO?$FN?3?5WinAccessBridge?3?3activa@ 000000018000b740     WinAccessBridge.obj
+ 0002:00002790       ??_C@_0GC@OOPIFCLD@?$FLERROR?$FN?3?5?5WinAccessBridge?3?3acti@ 000000018000b790     WinAccessBridge.obj
+ 0002:00002800       ??_C@_0EJ@KNECEC@?$FLINFO?$FN?3?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridge?3?3@ 000000018000b800     WinAccessBridge.obj
+ 0002:00002850       ??_C@_0CJ@CHHBPBDA@?$FLINFO?$FN?3?5?5?5?$CD?$CD?$CD?$CD?$CD?5hypetext?5link?5c@ 000000018000b850     WinAccessBridge.obj
+ 0002:00002880       ??_C@_0EG@OFFPNIFM@?$FLINFO?$FN?3?5?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridge?3@ 000000018000b880     WinAccessBridge.obj
+ 0002:000028d0       ??_C@_0EF@CJEMCIKC@?$FLERROR?$FN?3?5?5?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridg@ 000000018000b8d0     WinAccessBridge.obj
+ 0002:00002920       ??_C@_0EK@KALHBKDC@?$FLINFO?$FN?3?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridge?3?3@ 000000018000b920     WinAccessBridge.obj
+ 0002:00002970       ??_C@_0CD@FAKLHPNN@?$FLINFO?$FN?3?5?5?5?$CD?$CD?$CD?$CD?$CD?5pkg?9?$DOrSuccess?5?$DN@ 000000018000b970     WinAccessBridge.obj
+ 0002:000029a0       ??_C@_0ED@CLMPFLBE@?$FLERROR?$FN?3?5?5?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridg@ 000000018000b9a0     WinAccessBridge.obj
+ 0002:000029f0       ??_C@_0EC@DJBOOIDG@?$FLERROR?$FN?3?5?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridge@ 000000018000b9f0     WinAccessBridge.obj
+ 0002:00002a40       ??_C@_0EN@IMDNGAME@?$FLINFO?$FN?3?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridge?3?3@ 000000018000ba40     WinAccessBridge.obj
+ 0002:00002a90       ??_C@_0CJ@LGNOCJK@?$FLINFO?$FN?3?5?5?5?$CD?$CD?$CD?$CD?$CD?5hypetext?5link?5i@ 000000018000ba90     WinAccessBridge.obj
+ 0002:00002ac0       ??_C@_0EM@KCINDCOI@?$FLINFO?$FN?3?5?5?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridge@ 000000018000bac0     WinAccessBridge.obj
+ 0002:00002b10       ??_C@_0EI@IEJDJKBK@?$FLERROR?$FN?5?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridge?3@ 000000018000bb10     WinAccessBridge.obj
+ 0002:00002b60       ??_C@_0EI@OHHKPFCO@?$FLINFO?$FN?3?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridge?3?3@ 000000018000bb60     WinAccessBridge.obj
+ 0002:00002bb0       ??_C@_0EK@CIOPKHEJ@?$FLINFO?$FN?3?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridge?3?3@ 000000018000bbb0     WinAccessBridge.obj
+ 0002:00002c00       ??_C@_0DC@GOKFJHHA@?$FLINFO?$FN?3?5?5?5?$CD?$CD?$CD?$CD?$CD?5keyBindings?4key@ 000000018000bc00     WinAccessBridge.obj
+ 0002:00002c40       ??_C@_0KM@PICKCJIM@?$FLINFO?$FN?3?5?5?5Key?5Binding?5?$CD?5?$CFd?5?5?5?5?5@ 000000018000bc40     WinAccessBridge.obj
+ 0002:00002cf0       ??_C@_0EE@LGIDNFJF@?$FLINFO?$FN?3?5?5?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridge@ 000000018000bcf0     WinAccessBridge.obj
+ 0002:00002d40       ??_C@_0EB@PIGLELIJ@?$FLINFO?$FN?3?5?5?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridge@ 000000018000bd40     WinAccessBridge.obj
+ 0002:00002d90       ??_C@_0EE@KBJHDGDB@?$FLINFO?$FN?3?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridge?3?3@ 000000018000bd90     WinAccessBridge.obj
+ 0002:00002dd8       ??_C@_0CG@JNBKIMJN@?$FLINFO?$FN?3?5?5?5?$CD?$CD?$CD?$CD?$CD?5icons?4iconsCoun@ 000000018000bdd8     WinAccessBridge.obj
+ 0002:00002e00       ??_C@_0DO@JGGAAEEG@?$FLINFO?$FN?3?5?5?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridge@ 000000018000be00     WinAccessBridge.obj
+ 0002:00002e40       ??_C@_0DM@PHFGBDGG@?$FLERROR?$FN?3?5?5?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridg@ 000000018000be40     WinAccessBridge.obj
+ 0002:00002e80       ??_C@_0EG@EKEEJFO@?$FLINFO?$FN?3?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridge?3?3@ 000000018000be80     WinAccessBridge.obj
+ 0002:00002ec8       ??_C@_0CK@COBILBN@?$FLINFO?$FN?3?5?5?5?$CD?$CD?$CD?$CD?$CD?5actions?4actions@ 000000018000bec8     WinAccessBridge.obj
+ 0002:00002f00       ??_C@_0EA@EKDNLNJA@?$FLINFO?$FN?3?5?5?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridge@ 000000018000bf00     WinAccessBridge.obj
+ 0002:00002f40       ??_C@_0DO@HNCGODDL@?$FLERROR?$FN?3?5?5?5?$CD?$CD?$CD?$CD?$CD?5WinAccessBridg@ 000000018000bf40     WinAccessBridge.obj
+ 0002:00002f80       ??_C@_0EH@IJHNMJPE@?$FLINFO?$FN?3?5WinAccessBridge?3?3doAcce@ 000000018000bf80     WinAccessBridge.obj
+ 0002:00002fd0       ??_C@_0FL@LJNDNJAB@?$FLERROR?$FN?3?5?5?5WinAccessBridge?3?3doA@ 000000018000bfd0     WinAccessBridge.obj
+ 0002:00003030       ??_C@_0DF@LBCGPHPD@?$FLINFO?$FN?3?5WinAccessBridge?3?3setTex@ 000000018000c030     WinAccessBridge.obj
+ 0002:00003068       ??_C@_0DJ@BDMKEGCI@?$FLINFO?$FN?3?5WinAccessBridge?3?3getPar@ 000000018000c068     WinAccessBridge.obj
+ 0002:000030b0       ??_C@_0FE@FILBCBC@?$FLINFO?$FN?3?5?5?5pkg?9?$DOvmID?3?5?$CFX?5?5?5?5?5?5?5?5@ 000000018000c0b0     WinAccessBridge.obj
+ 0002:00003108       ??_C@_0CG@EPJKPFNH@?$FLINFO?$FN?3?5?5?5pkg?9?$DOrAccessibleConte@ 000000018000c108     WinAccessBridge.obj
+ 0002:00003130       ??_C@_0DJ@LMOBJNAA@?$FLINFO?$FN?3?5WinAccessBridge?3?3getTop@ 000000018000c130     WinAccessBridge.obj
+ 0002:00003170       ??_C@_0EB@EGNBJNPN@?$FLINFO?$FN?3?5WinAccessBridge?3?3getPar@ 000000018000c170     WinAccessBridge.obj
+ 0002:000031b8       ??_C@_0DG@HMAMEAHE@?$FLINFO?$FN?3?5WinAccessBridge?3?3getObj@ 000000018000c1b8     WinAccessBridge.obj
+ 0002:000031f0       ??_C@_0DL@DIELJEEF@?$FLINFO?$FN?3?5WinAccessBridge?3?3getAct@ 000000018000c1f0     WinAccessBridge.obj
+ 0002:00003230       ??_C@_0EA@KKNJCPIF@?$FLINFO?$FN?3?5WinAccessBridge?3?3getVir@ 000000018000c230     WinAccessBridge.obj
+ 0002:00003270       ??_C@_0EK@LJJEDFEG@?$FLINFO?$FN?3?5?5?5?5?5WinAccessBridge?3?3ge@ 000000018000c270     WinAccessBridge.obj
+ 0002:000032c0       ??_C@_0DE@NGCOAPLI@?$FLINFO?$FN?3?5WinAccessBridge?3?3reques@ 000000018000c2c0     WinAccessBridge.obj
+ 0002:00003300       ??_C@_0EB@LDKGCIL@?$FLINFO?$FN?3?5?5?5?5?5WinAccessBridge?3?3se@ 000000018000c300     WinAccessBridge.obj
+ 0002:00003350       ??_C@_0EK@FKPJFOFL@?$FLINFO?$FN?3?5?5?5?5?5WinAccessBridge?3?3ge@ 000000018000c350     WinAccessBridge.obj
+ 0002:000033a0       ??_C@_0DP@PHLAPJAH@?$FLINFO?$FN?3?5WinAccessBridge?3?3getVis@ 000000018000c3a0     WinAccessBridge.obj
+ 0002:000033e0       ??_C@_0DK@FFJLHNNJ@?$FLINFO?$FN?3?5WinAccessBridge?3?3getVis@ 000000018000c3e0     WinAccessBridge.obj
+ 0002:00003420       ??_C@_0DM@MCJMMMCP@?$FLINFO?$FN?3?5WinAccessBridge?3?3setCar@ 000000018000c420     WinAccessBridge.obj
+ 0002:00003460       ??_C@_0EJ@FBPIKPOJ@?$FLINFO?$FN?3?5WinAccessBridge?3?3getAcc@ 000000018000c460     WinAccessBridge.obj
+ 0002:000034b0       ??_C@_0EK@DNDDFNHD@?$FLINFO?$FN?3?5?5?5charCount?3?5?$CFd?5?5?5?5?5?5?5?5@ 000000018000c4b0     WinAccessBridge.obj
+ 0002:00003500       ??_C@_0EG@BGFOEIHE@?$FLINFO?$FN?3?5WinAccessBridge?3?3getAcc@ 000000018000c500     WinAccessBridge.obj
+ 0002:00003550       ??_C@_0EK@KLCBPNFL@?$FLINFO?$FN?3?5WinAccessBridge?3?3getAcc@ 000000018000c550     WinAccessBridge.obj
+ 0002:000035a0       ??_C@_0EL@MJHEEFIF@?$FLINFO?$FN?3?5WinAccessBridge?3?3getAcc@ 000000018000c5a0     WinAccessBridge.obj
+ 0002:000035f0       ??_C@_0EF@MMEINAI@?$FLINFO?$FN?3?5WinAccessBridge?3?3getAcc@ 000000018000c5f0     WinAccessBridge.obj
+ 0002:00003640       ??_C@_0EA@GJMJEHDC@?$FLINFO?$FN?3?5WinAccessBridge?3?3getCar@ 000000018000c640     WinAccessBridge.obj
+ 0002:00003680       ??_C@_0EJ@BCHIKCEF@?$FLINFO?$FN?3?5WinAccessBridge?3?3getAcc@ 000000018000c680     WinAccessBridge.obj
+ 0002:000036d0       ??_C@_0EI@LCFAOBKP@?$FLINFO?$FN?3?5WinAccessBridge?3?3getAcc@ 000000018000c6d0     WinAccessBridge.obj
+ 0002:00003718       ??_C@_0DM@NFGOCJPM@?$FLINFO?$FN?3?5WinAccessBridge?3?3addJav@ 000000018000c718     WinAccessBridge.obj
+ 0002:00003758       ??_C@_0DP@PIGNLFHB@?$FLINFO?$FN?3?5?5?5?9?$DOpkgType?5?$DN?5?$CFX?0?5event@ 000000018000c758     WinAccessBridge.obj
+ 0002:000037a0       ??_C@_0EC@OKCIJGM@?$FLINFO?$FN?3?5in?5WinAccessBridge?3?3rem@ 000000018000c7a0     WinAccessBridge.obj
+ 0002:000037f0       ??_C@_0EI@HMKIAPB@?$FLINFO?$FN?3?5in?5WinAccessBridge?3?3add@ 000000018000c7f0     WinAccessBridge.obj
+ 0002:00003838       ??_C@_0DP@KFDABLNL@?$FLINFO?$FN?3?5?5?5?9?$DOpkgType?5?$DN?5?$CFX?0?5event@ 000000018000c838     WinAccessBridge.obj
+ 0002:00003880       ??_C@_0EL@BFCCGHFN@?$FLINFO?$FN?3?5in?5WinAccessBridge?3?3rem@ 000000018000c880     WinAccessBridge.obj
+ 0002:000038d8       ??_7type_info@@6B@         000000018000c8d8     MSVCRT:std_type_info_static.obj
+ 0002:000038e0       _pDefaultRawDllMain        000000018000c8e0     MSVCRT:dll_dllmain.obj
+ 0002:000038e0       _pRawDllMain               000000018000c8e0     MSVCRT:dll_dllmain.obj
+ 0002:00003900       ??_7bad_array_new_length@std@@6B@ 000000018000c900     MSVCRT:throw_bad_alloc.obj
+ 0002:00003910       ??_C@_0BF@KINCDENJ@bad?5array?5new?5length@ 000000018000c910     MSVCRT:throw_bad_alloc.obj
+ 0002:00003930       __xmm@ffffffffffffffffffffffffffffffff 000000018000c930     MSVCRT:utility.obj
+ 0002:00003940       _load_config_used          000000018000c940     MSVCRT:loadcfg.obj
+ 0002:00003b00       ??_R4exception@std@@6B@    000000018000cb00     AccessBridgeMessageQueue.obj
+ 0002:00003b28       ??_R3exception@std@@8      000000018000cb28     AccessBridgeMessageQueue.obj
+ 0002:00003b40       ??_R2exception@std@@8      000000018000cb40     AccessBridgeMessageQueue.obj
+ 0002:00003b50       ??_R1A@?0A@EA@exception@std@@8 000000018000cb50     AccessBridgeMessageQueue.obj
+ 0002:00003b78       ??_R4bad_alloc@std@@6B@    000000018000cb78     AccessBridgeMessageQueue.obj
+ 0002:00003ba0       ??_R3bad_alloc@std@@8      000000018000cba0     AccessBridgeMessageQueue.obj
+ 0002:00003bb8       ??_R2bad_alloc@std@@8      000000018000cbb8     AccessBridgeMessageQueue.obj
+ 0002:00003bd0       ??_R1A@?0A@EA@bad_alloc@std@@8 000000018000cbd0     AccessBridgeMessageQueue.obj
+ 0002:00003bf8       ??_R4type_info@@6B@        000000018000cbf8     MSVCRT:std_type_info_static.obj
+ 0002:00003c20       ??_R3type_info@@8          000000018000cc20     MSVCRT:std_type_info_static.obj
+ 0002:00003c38       ??_R2type_info@@8          000000018000cc38     MSVCRT:std_type_info_static.obj
+ 0002:00003c48       ??_R1A@?0A@EA@type_info@@8 000000018000cc48     MSVCRT:std_type_info_static.obj
+ 0002:00003c70       ??_R4bad_array_new_length@std@@6B@ 000000018000cc70     MSVCRT:throw_bad_alloc.obj
+ 0002:00003c98       ??_R3bad_array_new_length@std@@8 000000018000cc98     MSVCRT:throw_bad_alloc.obj
+ 0002:00003cb0       ??_R2bad_array_new_length@std@@8 000000018000ccb0     MSVCRT:throw_bad_alloc.obj
+ 0002:00003cd0       ??_R1A@?0A@EA@bad_array_new_length@std@@8 000000018000ccd0     MSVCRT:throw_bad_alloc.obj
+ 0002:00003cf4       __volatile_metadata        000000018000ccf4     <linker-defined>
+ 0002:00004070       __rtc_iaa                  000000018000d070     MSVCRT:initsect.obj
+ 0002:00004078       __rtc_izz                  000000018000d078     MSVCRT:initsect.obj
+ 0002:00004080       __rtc_taa                  000000018000d080     MSVCRT:initsect.obj
+ 0002:00004088       __rtc_tzz                  000000018000d088     MSVCRT:initsect.obj
+ 0002:000046a8       _CT??_R0?AVbad_alloc@std@@@8??0bad_alloc@std@@QEAA@AEBV01@@Z24 000000018000d6a8     AccessBridgeMessageQueue.obj
+ 0002:000046d0       _CT??_R0?AVexception@std@@@8??0exception@std@@QEAA@AEBV01@@Z24 000000018000d6d0     AccessBridgeMessageQueue.obj
+ 0002:000046f8       _TI2?AVbad_alloc@std@@     000000018000d6f8     AccessBridgeMessageQueue.obj
+ 0002:00004718       _CTA2?AVbad_alloc@std@@    000000018000d718     AccessBridgeMessageQueue.obj
+ 0002:00004730       _TI3?AVbad_array_new_length@std@@ 000000018000d730     MSVCRT:throw_bad_alloc.obj
+ 0002:00004750       _CTA3?AVbad_array_new_length@std@@ 000000018000d750     MSVCRT:throw_bad_alloc.obj
+ 0002:00004770       _CT??_R0?AVbad_array_new_length@std@@@8??0bad_array_new_length@std@@QEAA@AEBV01@@Z24 000000018000d770     MSVCRT:throw_bad_alloc.obj
+ 0002:000055e4       __IMPORT_DESCRIPTOR_KERNEL32 000000018000e5e4     kernel32:KERNEL32.dll
+ 0002:000055f8       __IMPORT_DESCRIPTOR_USER32 000000018000e5f8     user32:USER32.dll
+ 0002:0000560c       __IMPORT_DESCRIPTOR_VCRUNTIME140 000000018000e60c     vcruntime:VCRUNTIME140.dll
+ 0002:00005620       __IMPORT_DESCRIPTOR_api-ms-win-crt-string-l1-1-0 000000018000e620     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:00005634       __IMPORT_DESCRIPTOR_api-ms-win-crt-stdio-l1-1-0 000000018000e634     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:00005648       __IMPORT_DESCRIPTOR_api-ms-win-crt-environment-l1-1-0 000000018000e648     ucrt:api-ms-win-crt-environment-l1-1-0.dll
+ 0002:0000565c       __IMPORT_DESCRIPTOR_api-ms-win-crt-heap-l1-1-0 000000018000e65c     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:00005670       __IMPORT_DESCRIPTOR_api-ms-win-crt-runtime-l1-1-0 000000018000e670     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00005684       __NULL_IMPORT_DESCRIPTOR   000000018000e684     kernel32:KERNEL32.dll
+ 0003:00000000       __security_cookie_complement 000000018000f000     MSVCRT:gs_cookie.obj
+ 0003:00000008       __security_cookie          000000018000f008     MSVCRT:gs_cookie.obj
+ 0003:00000010       __scrt_native_dllmain_reason 000000018000f010     MSVCRT:utility.obj
+ 0003:00000018       __isa_available            000000018000f018     MSVCRT:cpu_disp.obj
+ 0003:0000001c       __isa_enabled              000000018000f01c     MSVCRT:cpu_disp.obj
+ 0003:00000020       __memset_fast_string_threshold 000000018000f020     MSVCRT:cpu_disp.obj
+ 0003:00000028       __memset_nt_threshold      000000018000f028     MSVCRT:cpu_disp.obj
+ 0003:00000030       __scrt_ucrt_dll_is_in_use  000000018000f030     MSVCRT:ucrt_stubs.obj
+ 0003:00000038       ??_R0?AVbad_alloc@std@@@8  000000018000f038     AccessBridgeMessageQueue.obj
+ 0003:00000060       ??_R0?AVexception@std@@@8  000000018000f060     AccessBridgeMessageQueue.obj
+ 0003:00000088       ??_R0?AVbad_array_new_length@std@@@8 000000018000f088     MSVCRT:throw_bad_alloc.obj
+ 0003:000000b8       ??_R0?AVtype_info@@@8      000000018000f0b8     MSVCRT:std_type_info_static.obj
+ 0003:000000e0       ?_OptionsStorage@?1??__local_stdio_printf_options@@9@4_KA 000000018000f0e0     AccessBridgeDebug.obj
+ 0003:000000f0       ?theFromJavaHelloMsgID@@3IA 000000018000f0f0     AccessBridgeMessages.obj
+ 0003:000000f4       ?theFromWindowsHelloMsgID@@3IA 000000018000f0f4     AccessBridgeMessages.obj
+ 0003:000000f8       ?sendMemoryIPCLock@@3U_RTL_CRITICAL_SECTION@@A 000000018000f0f8     WinAccessBridge.obj
+ 0003:00000120       ?newJVMs@@3PEAPEADEA       000000018000f120     WinAccessBridge.obj
+ 0003:00000128       ?theWindowsAccessBridge@@3PEAVWinAccessBridge@@EA 000000018000f128     WinAccessBridge.obj
+ 0003:00000130       ?theDialogWindow@@3PEAUHWND__@@EA 000000018000f130     WinAccessBridge.obj
+ 0003:00000138       ?isVMInstanceChainInUse@@3_NA 000000018000f138     WinAccessBridge.obj
+ 0003:000006b0       ?__type_info_root_node@@3U__type_info_node@@A 000000018000f6b0     MSVCRT:tncleanup.obj
+ 0003:000006c0       ?_OptionsStorage@?1??__local_stdio_scanf_options@@9@4_KA 000000018000f6c0     MSVCRT:default_local_stdio_options.obj
+ 0003:000006c8       __scrt_current_native_startup_state 000000018000f6c8     MSVCRT:utility.obj
+ 0003:000006d0       __scrt_native_startup_lock 000000018000f6d0     MSVCRT:utility.obj
+ 0003:00000710       __scrt_debugger_hook_flag  000000018000f710     MSVCRT:utility_desktop.obj
+ 0003:00000714       __favor                    000000018000f714     MSVCRT:cpu_disp.obj
+ 0003:00000718       __dyn_tls_init_callback    000000018000f718     <common>
+
+ entry point at        0001:00006b60
+
+ Static symbols
+
+ 0000:fffed000       .debug$S                   0000000180000000     windowsaccessbridge-64.exp
+ 0000:fffed000       .debug$S                   0000000180000000     vcruntime:VCRUNTIME140.dll
+ 0000:fffed000       .debug$S                   0000000180000000     vcruntime:VCRUNTIME140.dll
+ 0000:fffed000       .debug$S                   0000000180000000     vcruntime:VCRUNTIME140.dll
+ 0000:fffed000       .debug$S                   0000000180000000     vcruntime:VCRUNTIME140.dll
+ 0000:fffed000       .debug$S                   0000000180000000     vcruntime:VCRUNTIME140.dll
+ 0000:fffed000       .debug$S                   0000000180000000     vcruntime:VCRUNTIME140.dll
+ 0000:fffed000       .debug$S                   0000000180000000     vcruntime:VCRUNTIME140.dll
+ 0000:fffed000       .debug$S                   0000000180000000     vcruntime:VCRUNTIME140.dll
+ 0000:fffed000       .debug$S                   0000000180000000     vcruntime:VCRUNTIME140.dll
+ 0000:fffed000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-environment-l1-1-0.dll
+ 0000:fffed000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0000:fffed000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0000:fffed000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0000:fffed000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:fffed000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:fffed000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:fffed000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:fffed000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:fffed000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:fffed000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:fffed000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:fffed000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:fffed000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:fffed000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:fffed000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:fffed000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0000:fffed000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0000:fffed000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0000:fffed000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0000:fffed000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0000:fffed000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0000:fffed000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0000:fffed000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0000:fffed000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0000:fffed000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0000:fffed000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0000:fffed000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0000:fffed000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffed000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffed000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffed000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffed000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffed000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffed000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffed000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffed000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffed000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffed000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffed000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffed000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffed000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffed000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffed000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffed000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffed000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffed000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffed000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffed000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffed000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffed000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffed000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffed000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffed000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffed000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffed000       .debug$S                   0000000180000000     user32:USER32.dll
+ 0000:fffed000       .debug$S                   0000000180000000     user32:USER32.dll
+ 0000:fffed000       .debug$S                   0000000180000000     user32:USER32.dll
+ 0000:fffed000       .debug$S                   0000000180000000     user32:USER32.dll
+ 0000:fffed000       .debug$S                   0000000180000000     user32:USER32.dll
+ 0000:fffed000       .debug$S                   0000000180000000     user32:USER32.dll
+ 0000:fffed000       .debug$S                   0000000180000000     user32:USER32.dll
+ 0000:fffed000       .debug$S                   0000000180000000     user32:USER32.dll
+ 0000:fffed000       .debug$S                   0000000180000000     user32:USER32.dll
+ 0000:fffed000       .debug$S                   0000000180000000     user32:USER32.dll
+ 0000:fffed000       .debug$S                   0000000180000000     user32:USER32.dll
+ 0000:fffed000       .debug$S                   0000000180000000     user32:USER32.dll
+ 0000:fffed000       .debug$S                   0000000180000000     user32:USER32.dll
+ 0001:00006740       $$000000                   0000000180007740     MSVCRT:amdsecgs.obj
+ 0001:000067e0       $$000000                   00000001800077e0     MSVCRT:chkstk.obj
+ 0001:00006840       ?dllmain_crt_dispatch@@YAHQEAUHINSTANCE__@@KQEAX@Z 0000000180007840 f   MSVCRT:dll_dllmain.obj
+ 0001:00006890       ?dllmain_crt_process_attach@@YAHQEAUHINSTANCE__@@QEAX@Z 0000000180007890 f   MSVCRT:dll_dllmain.obj
+ 0001:000069a8       ?dllmain_crt_process_detach@@YAH_N@Z 00000001800079a8 f   MSVCRT:dll_dllmain.obj
+ 0001:00006a2c       ?dllmain_dispatch@@YAHQEAUHINSTANCE__@@KQEAX@Z 0000000180007a2c f   MSVCRT:dll_dllmain.obj
+ 0001:00006cb0       capture_previous_context   0000000180007cb0 f   MSVCRT:gs_report.obj
+ 0001:00007600       $$000000                   0000000180008600     MSVCRT:guard_dispatch.obj
+ 0001:00007620       $$000000                   0000000180008620     MSVCRT:guard_xfg_dispatch.obj
+ 0001:00007636       ?fin$0@?0??dllmain_crt_process_attach@@YAHQEAUHINSTANCE__@@QEAX@Z@4HA 0000000180008636 f   MSVCRT:dll_dllmain.obj
+ 0001:0000764d       ?fin$0@?0??dllmain_crt_process_detach@@YAH_N@Z@4HA 000000018000864d f   MSVCRT:dll_dllmain.obj
+ 0001:00007666       ?fin$1@?0??dllmain_crt_process_detach@@YAH_N@Z@4HA 0000000180008666 f   MSVCRT:dll_dllmain.obj
+ 0001:0000767a       ?filt$0@?0??dllmain_dispatch@@YAHQEAUHINSTANCE__@@KQEAX@Z@4HA 000000018000867a f   MSVCRT:dll_dllmain.obj
+ 0001:000076b0       __scrt_is_nonwritable_in_current_image$filt$0 00000001800086b0 f   MSVCRT:utility.obj
+ 0002:000038e8       GS_ExceptionPointers       000000018000c8e8     MSVCRT:gs_report.obj
+ 0002:00004090       $unwind$PrintDebugString   000000018000d090     AccessBridgeDebug.obj
+ 0002:00004098       $unwind$initializeFileLogger 000000018000d098     AccessBridgeDebug.obj
+ 0002:000040b0       $unwind$finalizeFileLogger 000000018000d0b0     AccessBridgeDebug.obj
+ 0002:000040b0       $unwind$getTimeStamp       000000018000d0b0     AccessBridgeDebug.obj
+ 0002:000040b0       $unwind$?fireCaretUpdate@AccessBridgeEventHandler@@QEAAXJ_J0@Z 000000018000d0b0     AccessBridgeEventHandler.obj
+ 0002:000040b0       $unwind$?fireFocusGained@AccessBridgeEventHandler@@QEAAXJ_J0@Z 000000018000d0b0     AccessBridgeEventHandler.obj
+ 0002:000040b0       $unwind$?fireFocusLost@AccessBridgeEventHandler@@QEAAXJ_J0@Z 000000018000d0b0     AccessBridgeEventHandler.obj
+ 0002:000040b0       $unwind$?fireJavaShutdown@AccessBridgeEventHandler@@QEAAXJ@Z 000000018000d0b0     AccessBridgeEventHandler.obj
+ 0002:000040b0       $unwind$?fireMenuCanceled@AccessBridgeEventHandler@@QEAAXJ_J0@Z 000000018000d0b0     AccessBridgeEventHandler.obj
+ 0002:000040b0       $unwind$?fireMenuDeselected@AccessBridgeEventHandler@@QEAAXJ_J0@Z 000000018000d0b0     AccessBridgeEventHandler.obj
+ 0002:000040b0       $unwind$?fireMenuSelected@AccessBridgeEventHandler@@QEAAXJ_J0@Z 000000018000d0b0     AccessBridgeEventHandler.obj
+ 0002:000040b0       $unwind$?fireMouseClicked@AccessBridgeEventHandler@@QEAAXJ_J0@Z 000000018000d0b0     AccessBridgeEventHandler.obj
+ 0002:000040b0       $unwind$?fireMouseEntered@AccessBridgeEventHandler@@QEAAXJ_J0@Z 000000018000d0b0     AccessBridgeEventHandler.obj
+ 0002:000040b0       $unwind$?fireMouseExited@AccessBridgeEventHandler@@QEAAXJ_J0@Z 000000018000d0b0     AccessBridgeEventHandler.obj
+ 0002:000040b0       $unwind$?fireMousePressed@AccessBridgeEventHandler@@QEAAXJ_J0@Z 000000018000d0b0     AccessBridgeEventHandler.obj
+ 0002:000040b0       $unwind$?fireMouseReleased@AccessBridgeEventHandler@@QEAAXJ_J0@Z 000000018000d0b0     AccessBridgeEventHandler.obj
+ 0002:000040b0       $unwind$?firePopupMenuCanceled@AccessBridgeEventHandler@@QEAAXJ_J0@Z 000000018000d0b0     AccessBridgeEventHandler.obj
+ 0002:000040b0       $unwind$?firePopupMenuWillBecomeInvisible@AccessBridgeEventHandler@@QEAAXJ_J0@Z 000000018000d0b0     AccessBridgeEventHandler.obj
+ 0002:000040b0       $unwind$?firePopupMenuWillBecomeVisible@AccessBridgeEventHandler@@QEAAXJ_J0@Z 000000018000d0b0     AccessBridgeEventHandler.obj
+ 0002:000040b0       $unwind$?firePropertySelectionChange@AccessBridgeEventHandler@@QEAAXJ_J0@Z 000000018000d0b0     AccessBridgeEventHandler.obj
+ 0002:000040b0       $unwind$?firePropertyTextChange@AccessBridgeEventHandler@@QEAAXJ_J0@Z 000000018000d0b0     AccessBridgeEventHandler.obj
+ 0002:000040b0       $unwind$?firePropertyVisibleDataChange@AccessBridgeEventHandler@@QEAAXJ_J0@Z 000000018000d0b0     AccessBridgeEventHandler.obj
+ 0002:000040b0       $unwind$?initBroadcastMessageIDs@@YAHXZ 000000018000d0b0     AccessBridgeMessages.obj
+ 0002:000040b0       $unwind$Windows_run        000000018000d0b0     AccessBridgeWindowsEntryPoints.obj
+ 0002:000040b0       $unwind$addAccessibleSelectionFromContext 000000018000d0b0     AccessBridgeWindowsEntryPoints.obj
+ 0002:000040b0       $unwind$clearAccessibleSelectionFromContext 000000018000d0b0     AccessBridgeWindowsEntryPoints.obj
+ 0002:000040b0       $unwind$getVersionInfo     000000018000d0b0     AccessBridgeWindowsEntryPoints.obj
+ 0002:000040b0       $unwind$releaseJavaObject  000000018000d0b0     AccessBridgeWindowsEntryPoints.obj
+ 0002:000040b0       $unwind$removeAccessibleSelectionFromContext 000000018000d0b0     AccessBridgeWindowsEntryPoints.obj
+ 0002:000040b0       $unwind$selectAllAccessibleSelectionFromContext 000000018000d0b0     AccessBridgeWindowsEntryPoints.obj
+ 0002:000040b0       $unwind$setCaretUpdateFP   000000018000d0b0     AccessBridgeWindowsEntryPoints.obj
+ 0002:000040b0       $unwind$setFocusGainedFP   000000018000d0b0     AccessBridgeWindowsEntryPoints.obj
+ 0002:000040b0       $unwind$setFocusLostFP     000000018000d0b0     AccessBridgeWindowsEntryPoints.obj
+ 0002:000040b0       $unwind$setJavaShutdownFP  000000018000d0b0     AccessBridgeWindowsEntryPoints.obj
+ 0002:000040b0       $unwind$setMenuCanceledFP  000000018000d0b0     AccessBridgeWindowsEntryPoints.obj
+ 0002:000040b0       $unwind$setMenuDeselectedFP 000000018000d0b0     AccessBridgeWindowsEntryPoints.obj
+ 0002:000040b0       $unwind$setMenuSelectedFP  000000018000d0b0     AccessBridgeWindowsEntryPoints.obj
+ 0002:000040b0       $unwind$setMouseClickedFP  000000018000d0b0     AccessBridgeWindowsEntryPoints.obj
+ 0002:000040b0       $unwind$setMouseEnteredFP  000000018000d0b0     AccessBridgeWindowsEntryPoints.obj
+ 0002:000040b0       $unwind$setMouseExitedFP   000000018000d0b0     AccessBridgeWindowsEntryPoints.obj
+ 0002:000040b0       $unwind$setMousePressedFP  000000018000d0b0     AccessBridgeWindowsEntryPoints.obj
+ 0002:000040b0       $unwind$setMouseReleasedFP 000000018000d0b0     AccessBridgeWindowsEntryPoints.obj
+ 0002:000040b0       $unwind$setPopupMenuCanceledFP 000000018000d0b0     AccessBridgeWindowsEntryPoints.obj
+ 0002:000040b0       $unwind$setPopupMenuWillBecomeInvisibleFP 000000018000d0b0     AccessBridgeWindowsEntryPoints.obj
+ 0002:000040b0       $unwind$setPopupMenuWillBecomeVisibleFP 000000018000d0b0     AccessBridgeWindowsEntryPoints.obj
+ 0002:000040b0       $unwind$setPropertyActiveDescendentChangeFP 000000018000d0b0     AccessBridgeWindowsEntryPoints.obj
+ 0002:000040b0       $unwind$setPropertyCaretChangeFP 000000018000d0b0     AccessBridgeWindowsEntryPoints.obj
+ 0002:000040b0       $unwind$setPropertyChangeFP 000000018000d0b0     AccessBridgeWindowsEntryPoints.obj
+ 0002:000040b0       $unwind$setPropertyChildChangeFP 000000018000d0b0     AccessBridgeWindowsEntryPoints.obj
+ 0002:000040b0       $unwind$setPropertyDescriptionChangeFP 000000018000d0b0     AccessBridgeWindowsEntryPoints.obj
+ 0002:000040b0       $unwind$setPropertyNameChangeFP 000000018000d0b0     AccessBridgeWindowsEntryPoints.obj
+ 0002:000040b0       $unwind$setPropertySelectionChangeFP 000000018000d0b0     AccessBridgeWindowsEntryPoints.obj
+ 0002:000040b0       $unwind$setPropertyStateChangeFP 000000018000d0b0     AccessBridgeWindowsEntryPoints.obj
+ 0002:000040b0       $unwind$setPropertyTableModelChangeFP 000000018000d0b0     AccessBridgeWindowsEntryPoints.obj
+ 0002:000040b0       $unwind$setPropertyTextChangeFP 000000018000d0b0     AccessBridgeWindowsEntryPoints.obj
+ 0002:000040b0       $unwind$setPropertyValueChangeFP 000000018000d0b0     AccessBridgeWindowsEntryPoints.obj
+ 0002:000040b0       $unwind$setPropertyVisibleDataChangeFP 000000018000d0b0     AccessBridgeWindowsEntryPoints.obj
+ 0002:000040b0       $unwind$__scrt_initialize_default_local_stdio_options 000000018000d0b0     MSVCRT:default_local_stdio_options.obj
+ 0002:000040b0       $unwind$?dllmain_crt_dispatch@@YAHQEAUHINSTANCE__@@KQEAX@Z 000000018000d0b0     MSVCRT:dll_dllmain.obj
+ 0002:000040b0       $unwind$__GSHandlerCheck   000000018000d0b0     MSVCRT:gshandler.obj
+ 0002:000040b0       $unwind$__scrt_acquire_startup_lock 000000018000d0b0     MSVCRT:utility.obj
+ 0002:000040b0       $unwind$__scrt_dllmain_after_initialize_c 000000018000d0b0     MSVCRT:utility.obj
+ 0002:000040b0       $unwind$__scrt_dllmain_before_initialize_c 000000018000d0b0     MSVCRT:utility.obj
+ 0002:000040b0       $unwind$__scrt_dllmain_crt_thread_attach 000000018000d0b0     MSVCRT:utility.obj
+ 0002:000040b0       $unwind$__scrt_dllmain_crt_thread_detach 000000018000d0b0     MSVCRT:utility.obj
+ 0002:000040b0       $unwind$__scrt_dllmain_uninitialize_c 000000018000d0b0     MSVCRT:utility.obj
+ 0002:000040b0       $unwind$__scrt_dllmain_uninitialize_critical 000000018000d0b0     MSVCRT:utility.obj
+ 0002:000040b8       $unwind$fprintf            000000018000d0b8     AccessBridgeDebug.obj
+ 0002:000040c4       $unwind$printf             000000018000d0c4     AccessBridgeDebug.obj
+ 0002:000040d0       $unwind$?firePropertyActiveDescendentChange@AccessBridgeEventHandler@@QEAAXJ_J000@Z 000000018000d0d0     AccessBridgeEventHandler.obj
+ 0002:000040d0       $unwind$?firePropertyCaretChange@AccessBridgeEventHandler@@QEAAXJ_J0HH@Z 000000018000d0d0     AccessBridgeEventHandler.obj
+ 0002:000040d0       $unwind$?firePropertyChildChange@AccessBridgeEventHandler@@QEAAXJ_J000@Z 000000018000d0d0     AccessBridgeEventHandler.obj
+ 0002:000040d0       $unwind$?firePropertyDescriptionChange@AccessBridgeEventHandler@@QEAAXJ_J0PEAG1@Z 000000018000d0d0     AccessBridgeEventHandler.obj
+ 0002:000040d0       $unwind$?firePropertyNameChange@AccessBridgeEventHandler@@QEAAXJ_J0PEAG1@Z 000000018000d0d0     AccessBridgeEventHandler.obj
+ 0002:000040d0       $unwind$?firePropertyStateChange@AccessBridgeEventHandler@@QEAAXJ_J0PEAG1@Z 000000018000d0d0     AccessBridgeEventHandler.obj
+ 0002:000040d0       $unwind$?firePropertyTableModelChange@AccessBridgeEventHandler@@QEAAXJ_J0PEAG1@Z 000000018000d0d0     AccessBridgeEventHandler.obj
+ 0002:000040d0       $unwind$?firePropertyValueChange@AccessBridgeEventHandler@@QEAAXJ_J0PEAG1@Z 000000018000d0d0     AccessBridgeEventHandler.obj
+ 0002:000040d0       $unwind$?processPackage@WinAccessBridge@@QEAAXPEADJ@Z 000000018000d0d0     WinAccessBridge.obj
+ 0002:000040dc       $unwind$snprintf           000000018000d0dc     AccessBridgeJavaVMInstance.obj
+ 0002:000040ec       $unwind$??0AccessBridgeJavaVMInstance@@QEAA@PEAUHWND__@@0JPEAV0@@Z 000000018000d0ec     AccessBridgeJavaVMInstance.obj
+ 0002:000040ec       $unwind$?initWindow@WinAccessBridge@@QEAAHXZ 000000018000d0ec     WinAccessBridge.obj
+ 0002:000040f4       $unwind$??1AccessBridgeJavaVMInstance@@QEAA@XZ 000000018000d0f4     AccessBridgeJavaVMInstance.obj
+ 0002:000040f4       $unwind$??0bad_alloc@std@@QEAA@AEBV01@@Z 000000018000d0f4     AccessBridgeMessageQueue.obj
+ 0002:000040f4       $unwind$??0exception@std@@QEAA@AEBV01@@Z 000000018000d0f4     AccessBridgeMessageQueue.obj
+ 0002:000040f4       $unwind$getTopLevelHWND    000000018000d0f4     AccessBridgeWindowsEntryPoints.obj
+ 0002:000040f4       $unwind$__raise_securityfailure 000000018000d0f4     MSVCRT:gs_report.obj
+ 0002:000040f4       $unwind$??2@YAPEAX_K@Z     000000018000d0f4     MSVCRT:new_scalar.obj
+ 0002:000040f4       $unwind$??_Gtype_info@@UEAAPEAXI@Z 000000018000d0f4     MSVCRT:std_type_info_static.obj
+ 0002:000040f4       $unwind$??0bad_array_new_length@std@@QEAA@AEBV01@@Z 000000018000d0f4     MSVCRT:throw_bad_alloc.obj
+ 0002:000040f4       $unwind$__scrt_initialize_crt 000000018000d0f4     MSVCRT:utility.obj
+ 0002:000040f4       $unwind$__scrt_initialize_onexit_tables 000000018000d0f4     MSVCRT:utility.obj
+ 0002:000040f4       $unwind$__scrt_release_startup_lock 000000018000d0f4     MSVCRT:utility.obj
+ 0002:000040f4       $unwind$__scrt_uninitialize_crt 000000018000d0f4     MSVCRT:utility.obj
+ 0002:000040fc       $unwind$?initiateIPC@AccessBridgeJavaVMInstance@@QEAA_JXZ 000000018000d0fc     AccessBridgeJavaVMInstance.obj
+ 0002:00004114       $unwind$?sendPackage@AccessBridgeJavaVMInstance@@QEAA_JPEADJ@Z 000000018000d114     AccessBridgeJavaVMInstance.obj
+ 0002:0000411c       $unwind$?sendMemoryPackage@AccessBridgeJavaVMInstance@@QEAAHPEADJ@Z 000000018000d11c     AccessBridgeJavaVMInstance.obj
+ 0002:00004134       $unwind$?findABJavaVMInstanceFromJavaHWND@AccessBridgeJavaVMInstance@@QEAAPEAV1@PEAUHWND__@@@Z 000000018000d134     AccessBridgeJavaVMInstance.obj
+ 0002:00004134       $unwind$?findAccessBridgeWindow@AccessBridgeJavaVMInstance@@QEAAPEAUHWND__@@J@Z 000000018000d134     AccessBridgeJavaVMInstance.obj
+ 0002:00004134       $unwind$??_Gbad_alloc@std@@UEAAPEAXI@Z 000000018000d134     AccessBridgeMessageQueue.obj
+ 0002:00004134       $unwind$??_Gexception@std@@UEAAPEAXI@Z 000000018000d134     AccessBridgeMessageQueue.obj
+ 0002:00004134       $unwind$??0WinAccessBridge@@QEAA@PEAUHINSTANCE__@@@Z 000000018000d134     WinAccessBridge.obj
+ 0002:00004134       $unwind$??1WinAccessBridge@@QEAA@XZ 000000018000d134     WinAccessBridge.obj
+ 0002:00004134       $unwind$?sendMemoryPackage@WinAccessBridge@@QEAAHPEADJPEAUHWND__@@@Z 000000018000d134     WinAccessBridge.obj
+ 0002:00004134       $unwind$DllMain            000000018000d134     WinAccessBridge.obj
+ 0002:00004134       $unwind$_RTC_Initialize    000000018000d134     MSVCRT:initsect.obj
+ 0002:00004134       $unwind$_RTC_Terminate     000000018000d134     MSVCRT:initsect.obj
+ 0002:00004134       $unwind$??_Gbad_array_new_length@std@@UEAAPEAXI@Z 000000018000d134     MSVCRT:throw_bad_alloc.obj
+ 0002:00004140       $unwind$??0AccessBridgeQueueElement@@QEAA@PEADH@Z 000000018000d140     AccessBridgeMessageQueue.obj
+ 0002:0000414c       $unwind$?add@AccessBridgeMessageQueue@@QEAA?AW4QueueReturns@@PEAVAccessBridgeQueueElement@@@Z 000000018000d14c     AccessBridgeMessageQueue.obj
+ 0002:0000414c       $unwind$?remove@AccessBridgeMessageQueue@@QEAA?AW4QueueReturns@@PEAPEAVAccessBridgeQueueElement@@@Z 000000018000d14c     AccessBridgeMessageQueue.obj
+ 0002:0000414c       $unwind$isSameObject       000000018000d14c     AccessBridgeWindowsEntryPoints.obj
+ 0002:0000414c       $unwind$?JavaVMDestroyed@WinAccessBridge@@QEAAXPEAUHWND__@@@Z 000000018000d14c     WinAccessBridge.obj
+ 0002:0000414c       $unwind$?preProcessPackage@WinAccessBridge@@QEAAXPEADJ@Z 000000018000d14c     WinAccessBridge.obj
+ 0002:0000414c       $unwind$?queuePackage@WinAccessBridge@@QEAAHPEADJ@Z 000000018000d14c     WinAccessBridge.obj
+ 0002:0000414c       $unwind$AccessBridgeDialogProc 000000018000d14c     WinAccessBridge.obj
+ 0002:0000414c       $unwind$_DllMainCRTStartup 000000018000d14c     MSVCRT:dll_dllmain.obj
+ 0002:0000415c       $unwind$doAccessibleActions 000000018000d15c     AccessBridgeWindowsEntryPoints.obj
+ 0002:0000415c       $unwind$getAccessibleContextAt 000000018000d15c     AccessBridgeWindowsEntryPoints.obj
+ 0002:0000415c       $unwind$getAccessibleHyperlink 000000018000d15c     AccessBridgeWindowsEntryPoints.obj
+ 0002:0000415c       $unwind$getAccessibleHypertextExt 000000018000d15c     AccessBridgeWindowsEntryPoints.obj
+ 0002:0000415c       $unwind$getAccessibleTableCellInfo 000000018000d15c     AccessBridgeWindowsEntryPoints.obj
+ 0002:0000415c       $unwind$getAccessibleTableColumnSelections 000000018000d15c     AccessBridgeWindowsEntryPoints.obj
+ 0002:0000415c       $unwind$getAccessibleTableIndex 000000018000d15c     AccessBridgeWindowsEntryPoints.obj
+ 0002:0000415c       $unwind$getAccessibleTableRowSelections 000000018000d15c     AccessBridgeWindowsEntryPoints.obj
+ 0002:0000415c       $unwind$getAccessibleTextAttributes 000000018000d15c     AccessBridgeWindowsEntryPoints.obj
+ 0002:0000415c       $unwind$getAccessibleTextInfo 000000018000d15c     AccessBridgeWindowsEntryPoints.obj
+ 0002:0000415c       $unwind$getAccessibleTextItems 000000018000d15c     AccessBridgeWindowsEntryPoints.obj
+ 0002:0000415c       $unwind$getAccessibleTextLineBounds 000000018000d15c     AccessBridgeWindowsEntryPoints.obj
+ 0002:0000415c       $unwind$getAccessibleTextRect 000000018000d15c     AccessBridgeWindowsEntryPoints.obj
+ 0002:0000415c       $unwind$getCaretLocation   000000018000d15c     AccessBridgeWindowsEntryPoints.obj
+ 0002:0000415c       $unwind$getCurrentAccessibleValueFromContext 000000018000d15c     AccessBridgeWindowsEntryPoints.obj
+ 0002:0000415c       $unwind$getMaximumAccessibleValueFromContext 000000018000d15c     AccessBridgeWindowsEntryPoints.obj
+ 0002:0000415c       $unwind$getMinimumAccessibleValueFromContext 000000018000d15c     AccessBridgeWindowsEntryPoints.obj
+ 0002:0000415c       $unwind$getVirtualAccessibleName 000000018000d15c     AccessBridgeWindowsEntryPoints.obj
+ 0002:0000415c       $unwind$getVisibleChildren 000000018000d15c     AccessBridgeWindowsEntryPoints.obj
+ 0002:0000415c       $unwind$selectTextRange    000000018000d15c     AccessBridgeWindowsEntryPoints.obj
+ 0002:00004164       $unwind$getAccessibleTextRange 000000018000d164     AccessBridgeWindowsEntryPoints.obj
+ 0002:00004164       $unwind$getTextAttributesInRange 000000018000d164     AccessBridgeWindowsEntryPoints.obj
+ 0002:00004164       $unwind$?__scrt_throw_std_bad_alloc@@YAXXZ 000000018000d164     MSVCRT:throw_bad_alloc.obj
+ 0002:00004164       $unwind$?__scrt_throw_std_bad_array_new_length@@YAXXZ 000000018000d164     MSVCRT:throw_bad_alloc.obj
+ 0002:0000416c       $unwind$?rendezvousWithNewJavaDLL@WinAccessBridge@@QEAA_JPEAUHWND__@@J@Z 000000018000d16c     WinAccessBridge.obj
+ 0002:0000417c       $unwind$?sendPackage@WinAccessBridge@@QEAAXPEADJPEAUHWND__@@@Z 000000018000d17c     WinAccessBridge.obj
+ 0002:00004184       $unwind$?receiveAQueuedPackage@WinAccessBridge@@QEAAHXZ 000000018000d184     WinAccessBridge.obj
+ 0002:00004194       $unwind$?getHWNDFromAccessibleContext@WinAccessBridge@@QEAAPEAUHWND__@@J_J@Z 000000018000d194     WinAccessBridge.obj
+ 0002:00004194       $unwind$?releaseJavaObject@WinAccessBridge@@QEAAXJ_J@Z 000000018000d194     WinAccessBridge.obj
+ 0002:00004194       $unwind$?requestFocus@WinAccessBridge@@QEAAHJ_J@Z 000000018000d194     WinAccessBridge.obj
+ 0002:000041a8       $unwind$?getAccessibleTextSelectionInfo@WinAccessBridge@@QEAAHJ_JPEAUAccessibleTextSelectionInfoTag@@@Z 000000018000d1a8     WinAccessBridge.obj
+ 0002:000041a8       $unwind$?getVersionInfo@WinAccessBridge@@QEAAHJPEAUAccessBridgeVersionInfoTag@@@Z 000000018000d1a8     WinAccessBridge.obj
+ 0002:000041c0       $unwind$?isJavaWindow@WinAccessBridge@@QEAAHPEAUHWND__@@@Z 000000018000d1c0     WinAccessBridge.obj
+ 0002:000041d4       $unwind$?getAccessibleContextFromHWND@WinAccessBridge@@QEAAHPEAUHWND__@@PEAJPEA_J@Z 000000018000d1d4     WinAccessBridge.obj
+ 0002:000041ec       $unwind$?activateAccessibleHyperlink@WinAccessBridge@@QEAAHJ_J0@Z 000000018000d1ec     WinAccessBridge.obj
+ 0002:000041ec       $unwind$?isSameObject@WinAccessBridge@@QEAAHJ_J0@Z 000000018000d1ec     WinAccessBridge.obj
+ 0002:00004204       $unwind$?getVirtualAccessibleName@WinAccessBridge@@QEAAHJ_JPEAGH@Z 000000018000d204     WinAccessBridge.obj
+ 0002:00004204       $unwind$?setTextContents@WinAccessBridge@@QEAAHJ_JPEBG@Z 000000018000d204     WinAccessBridge.obj
+ 0002:0000421c       $unwind$?getParentWithRole@WinAccessBridge@@QEAA_JJ_JPEBG@Z 000000018000d21c     WinAccessBridge.obj
+ 0002:0000421c       $unwind$?getParentWithRoleElseRoot@WinAccessBridge@@QEAA_JJ_JPEBG@Z 000000018000d21c     WinAccessBridge.obj
+ 0002:00004234       $unwind$?getAccessibleParentFromContext@WinAccessBridge@@QEAA_JJ_J@Z 000000018000d234     WinAccessBridge.obj
+ 0002:00004234       $unwind$?getActiveDescendent@WinAccessBridge@@QEAA_JJ_J@Z 000000018000d234     WinAccessBridge.obj
+ 0002:00004234       $unwind$?getObjectDepth@WinAccessBridge@@QEAAHJ_J@Z 000000018000d234     WinAccessBridge.obj
+ 0002:00004234       $unwind$?getTopLevelObject@WinAccessBridge@@QEAA_JJ_J@Z 000000018000d234     WinAccessBridge.obj
+ 0002:00004234       $unwind$?getVisibleChildrenCount@WinAccessBridge@@QEAAHJ_J@Z 000000018000d234     WinAccessBridge.obj
+ 0002:00004248       $unwind$?getAccessibleContextAt@WinAccessBridge@@QEAAHJ_JJJPEA_J@Z 000000018000d248     WinAccessBridge.obj
+ 0002:0000425c       $unwind$?getAccessibleContextWithFocus@WinAccessBridge@@QEAAHPEAUHWND__@@PEAJPEA_J@Z 000000018000d25c     WinAccessBridge.obj
+ 0002:0000425c       $unwind$?getAccessibleTableColumn@WinAccessBridge@@QEAAJJ_JJ@Z 000000018000d25c     WinAccessBridge.obj
+ 0002:0000425c       $unwind$?getAccessibleTableRow@WinAccessBridge@@QEAAJJ_JJ@Z 000000018000d25c     WinAccessBridge.obj
+ 0002:00004274       $unwind$?getAccessibleContextInfo@WinAccessBridge@@QEAAHJ_JPEAUAccessibleContextInfoTag@@@Z 000000018000d274     WinAccessBridge.obj
+ 0002:0000428c       $unwind$?getAccessibleChildFromContext@WinAccessBridge@@QEAA_JJ_JJ@Z 000000018000d28c     WinAccessBridge.obj
+ 0002:000042a0       $unwind$?getAccessibleTableColumnHeader@WinAccessBridge@@QEAAHJ_JPEAUAccessibleTableInfoTag@@@Z 000000018000d2a0     WinAccessBridge.obj
+ 0002:000042a0       $unwind$?getAccessibleTableInfo@WinAccessBridge@@QEAAHJ_JPEAUAccessibleTableInfoTag@@@Z 000000018000d2a0     WinAccessBridge.obj
+ 0002:000042a0       $unwind$?getAccessibleTableRowHeader@WinAccessBridge@@QEAAHJ_JPEAUAccessibleTableInfoTag@@@Z 000000018000d2a0     WinAccessBridge.obj
+ 0002:000042b8       $unwind$?getAccessibleTableCellInfo@WinAccessBridge@@QEAAHJ_JJJPEAUAccessibleTableCellInfoTag@@@Z 000000018000d2b8     WinAccessBridge.obj
+ 0002:000042d4       $unwind$?getAccessibleTableColumnDescription@WinAccessBridge@@QEAA_JJ_JJ@Z 000000018000d2d4     WinAccessBridge.obj
+ 0002:000042d4       $unwind$?getAccessibleTableRowDescription@WinAccessBridge@@QEAA_JJ_JJ@Z 000000018000d2d4     WinAccessBridge.obj
+ 0002:000042d4       $unwind$?getAccessibleTextLineBounds@WinAccessBridge@@QEAAHJ_JJPEAJ1@Z 000000018000d2d4     WinAccessBridge.obj
+ 0002:000042ec       $unwind$?getAccessibleHyperlinkCount@WinAccessBridge@@QEAAJJ_J@Z 000000018000d2ec     WinAccessBridge.obj
+ 0002:000042ec       $unwind$?getAccessibleTableColumnSelectionCount@WinAccessBridge@@QEAAJJ_J@Z 000000018000d2ec     WinAccessBridge.obj
+ 0002:000042ec       $unwind$?getAccessibleTableRowSelectionCount@WinAccessBridge@@QEAAJJ_J@Z 000000018000d2ec     WinAccessBridge.obj
+ 0002:000042ec       $unwind$?setCaretPosition@WinAccessBridge@@QEAAHJ_JH@Z 000000018000d2ec     WinAccessBridge.obj
+ 0002:00004300       $unwind$?getAccessibleHypertextLinkIndex@WinAccessBridge@@QEAAJJ_JJ@Z 000000018000d300     WinAccessBridge.obj
+ 0002:00004300       $unwind$?isAccessibleTableColumnSelected@WinAccessBridge@@QEAAHJ_JJ@Z 000000018000d300     WinAccessBridge.obj
+ 0002:00004300       $unwind$?isAccessibleTableRowSelected@WinAccessBridge@@QEAAHJ_JJ@Z 000000018000d300     WinAccessBridge.obj
+ 0002:00004318       $unwind$?getAccessibleTableColumnSelections@WinAccessBridge@@QEAAHJ_JJPEAJ@Z 000000018000d318     WinAccessBridge.obj
+ 0002:00004318       $unwind$?getAccessibleTableRowSelections@WinAccessBridge@@QEAAHJ_JJPEAJ@Z 000000018000d318     WinAccessBridge.obj
+ 0002:00004334       $unwind$?getAccessibleTableIndex@WinAccessBridge@@QEAAJJ_JJJ@Z 000000018000d334     WinAccessBridge.obj
+ 0002:0000434c       $unwind$?getAccessibleRelationSet@WinAccessBridge@@QEAAHJ_JPEAUAccessibleRelationSetInfoTag@@@Z 000000018000d34c     WinAccessBridge.obj
+ 0002:00004364       $unwind$?getAccessibleHypertext@WinAccessBridge@@QEAAHJ_JPEAUAccessibleHypertextInfoTag@@@Z 000000018000d364     WinAccessBridge.obj
+ 0002:0000437c       $unwind$?getAccessibleHypertextExt@WinAccessBridge@@QEAAHJ_JJPEAUAccessibleHypertextInfoTag@@@Z 000000018000d37c     WinAccessBridge.obj
+ 0002:00004398       $unwind$?getAccessibleHyperlink@WinAccessBridge@@QEAAHJ_JJPEAUAccessibleHyperlinkInfoTag@@@Z 000000018000d398     WinAccessBridge.obj
+ 0002:000043b4       $unwind$?getAccessibleKeyBindings@WinAccessBridge@@QEAAHJ_JPEAUAccessibleKeyBindingsTag@@@Z 000000018000d3b4     WinAccessBridge.obj
+ 0002:000043d0       $unwind$?getAccessibleIcons@WinAccessBridge@@QEAAHJ_JPEAUAccessibleIconsTag@@@Z 000000018000d3d0     WinAccessBridge.obj
+ 0002:000043e8       $unwind$?getAccessibleActions@WinAccessBridge@@QEAAHJ_JPEAUAccessibleActionsTag@@@Z 000000018000d3e8     WinAccessBridge.obj
+ 0002:00004400       $unwind$?doAccessibleActions@WinAccessBridge@@QEAAHJ_JPEAUAccessibleActionsToDoTag@@PEAJ@Z 000000018000d400     WinAccessBridge.obj
+ 0002:0000441c       $unwind$?getAccessibleTextInfo@WinAccessBridge@@QEAAHJ_JPEAUAccessibleTextInfoTag@@JJ@Z 000000018000d41c     WinAccessBridge.obj
+ 0002:0000441c       $unwind$?getAccessibleTextRect@WinAccessBridge@@QEAAHJ_JPEAUAccessibleTextRectInfoTag@@J@Z 000000018000d41c     WinAccessBridge.obj
+ 0002:0000441c       $unwind$?getCaretLocation@WinAccessBridge@@QEAAHJ_JPEAUAccessibleTextRectInfoTag@@J@Z 000000018000d41c     WinAccessBridge.obj
+ 0002:00004430       $unwind$?getAccessibleTextItems@WinAccessBridge@@QEAAHJ_JPEAUAccessibleTextItemsInfoTag@@J@Z 000000018000d430     WinAccessBridge.obj
+ 0002:00004448       $unwind$?getAccessibleTextAttributes@WinAccessBridge@@QEAAHJ_JJPEAUAccessibleTextAttributesInfoTag@@@Z 000000018000d448     WinAccessBridge.obj
+ 0002:00004460       $unwind$?getAccessibleTextRange@WinAccessBridge@@QEAAHJ_JJJPEAGF@Z 000000018000d460     WinAccessBridge.obj
+ 0002:00004478       $unwind$?getCurrentAccessibleValueFromContext@WinAccessBridge@@QEAAHJ_JPEAGF@Z 000000018000d478     WinAccessBridge.obj
+ 0002:00004478       $unwind$?getMaximumAccessibleValueFromContext@WinAccessBridge@@QEAAHJ_JPEAGF@Z 000000018000d478     WinAccessBridge.obj
+ 0002:00004478       $unwind$?getMinimumAccessibleValueFromContext@WinAccessBridge@@QEAAHJ_JPEAGF@Z 000000018000d478     WinAccessBridge.obj
+ 0002:00004490       $unwind$?addAccessibleSelectionFromContext@WinAccessBridge@@QEAAXJ_JH@Z 000000018000d490     WinAccessBridge.obj
+ 0002:00004490       $unwind$?getAccessibleSelectionCountFromContext@WinAccessBridge@@QEAAHJ_J@Z 000000018000d490     WinAccessBridge.obj
+ 0002:00004490       $unwind$?removeAccessibleSelectionFromContext@WinAccessBridge@@QEAAXJ_JH@Z 000000018000d490     WinAccessBridge.obj
+ 0002:000044a0       $unwind$?clearAccessibleSelectionFromContext@WinAccessBridge@@QEAAXJ_J@Z 000000018000d4a0     WinAccessBridge.obj
+ 0002:000044a0       $unwind$?selectAllAccessibleSelectionFromContext@WinAccessBridge@@QEAAXJ_J@Z 000000018000d4a0     WinAccessBridge.obj
+ 0002:000044b0       $unwind$?getAccessibleSelectionFromContext@WinAccessBridge@@QEAA_JJ_JH@Z 000000018000d4b0     WinAccessBridge.obj
+ 0002:000044c0       $unwind$?isAccessibleChildSelectedFromContext@WinAccessBridge@@QEAAHJ_JH@Z 000000018000d4c0     WinAccessBridge.obj
+ 0002:000044d4       $unwind$?addAccessibilityEventNotification@WinAccessBridge@@QEAAX_J@Z 000000018000d4d4     WinAccessBridge.obj
+ 0002:000044d4       $unwind$?addJavaEventNotification@WinAccessBridge@@QEAAX_J@Z 000000018000d4d4     WinAccessBridge.obj
+ 0002:000044d4       $unwind$?removeAccessibilityEventNotification@WinAccessBridge@@QEAAX_J@Z 000000018000d4d4     WinAccessBridge.obj
+ 0002:000044d4       $unwind$?removeJavaEventNotification@WinAccessBridge@@QEAAX_J@Z 000000018000d4d4     WinAccessBridge.obj
+ 0002:000044e8       $unwind$?selectTextRange@WinAccessBridge@@QEAAHJ_JHH@Z 000000018000d4e8     WinAccessBridge.obj
+ 0002:000044fc       $unwind$?getTextAttributesInRange@WinAccessBridge@@QEAAHJ_JHHPEAUAccessibleTextAttributesInfoTag@@PEAF@Z 000000018000d4fc     WinAccessBridge.obj
+ 0002:0000451c       $unwind$?getVisibleChildren@WinAccessBridge@@QEAAHJ_JHPEAUVisibleChildenInfoTag@@@Z 000000018000d51c     WinAccessBridge.obj
+ 0002:00004534       $unwind$__GSHandlerCheckCommon 000000018000d534     MSVCRT:gshandler.obj
+ 0002:00004540       $xdatasym                  000000018000d540     MSVCRT:amdsecgs.obj
+ 0002:00004548       $xdatasym                  000000018000d548     MSVCRT:chkstk.obj
+ 0002:00004550       $unwind$?dllmain_crt_process_attach@@YAHQEAUHINSTANCE__@@QEAX@Z 000000018000d550     MSVCRT:dll_dllmain.obj
+ 0002:0000458c       $unwind$?fin$0@?0??dllmain_crt_process_attach@@YAHQEAUHINSTANCE__@@QEAX@Z@4HA 000000018000d58c     MSVCRT:dll_dllmain.obj
+ 0002:0000458c       $unwind$?fin$0@?0??dllmain_crt_process_detach@@YAH_N@Z@4HA 000000018000d58c     MSVCRT:dll_dllmain.obj
+ 0002:0000458c       $unwind$?fin$1@?0??dllmain_crt_process_detach@@YAH_N@Z@4HA 000000018000d58c     MSVCRT:dll_dllmain.obj
+ 0002:00004594       $unwind$?dllmain_crt_process_detach@@YAH_N@Z 000000018000d594     MSVCRT:dll_dllmain.obj
+ 0002:000045e8       $unwind$?dllmain_dispatch@@YAHQEAUHINSTANCE__@@KQEAX@Z 000000018000d5e8     MSVCRT:dll_dllmain.obj
+ 0002:00004610       $unwind$?filt$0@?0??dllmain_dispatch@@YAHQEAUHINSTANCE__@@KQEAX@Z@4HA 000000018000d610     MSVCRT:dll_dllmain.obj
+ 0002:00004618       $unwind$__report_gsfailure 000000018000d618     MSVCRT:gs_report.obj
+ 0002:00004620       $unwind$capture_previous_context 000000018000d620     MSVCRT:gs_report.obj
+ 0002:0000462c       $unwind$__security_init_cookie 000000018000d62c     MSVCRT:gs_support.obj
+ 0002:00004638       $unwind$__scrt_is_nonwritable_in_current_image 000000018000d638     MSVCRT:utility.obj
+ 0002:00004658       $unwind$__scrt_is_nonwritable_in_current_image$filt$0 000000018000d658     MSVCRT:utility.obj
+ 0002:00004660       $unwind$__scrt_dllmain_exception_filter 000000018000d660     MSVCRT:utility.obj
+ 0002:00004674       $unwind$__scrt_fastfail    000000018000d674     MSVCRT:utility_desktop.obj
+ 0002:00004684       $unwind$__isa_available_init 000000018000d684     MSVCRT:cpu_disp.obj
+ 0002:00004698       $xdatasym                  000000018000d698     MSVCRT:guard_dispatch.obj
+ 0002:000046a0       $xdatasym                  000000018000d6a0     MSVCRT:guard_xfg_dispatch.obj
+ 0002:000047a0       .edata                     000000018000d7a0     windowsaccessbridge-64.exp
+ 0002:000047c8       rgpv                       000000018000d7c8     windowsaccessbridge-64.exp
+ 0002:0000495c       rgszName                   000000018000d95c     windowsaccessbridge-64.exp
+ 0002:00004af0       rgwOrd                     000000018000daf0     windowsaccessbridge-64.exp
+ 0002:00004bba       szName                     000000018000dbba     windowsaccessbridge-64.exp
+ 0002:00004bd5       $N00001                    000000018000dbd5     windowsaccessbridge-64.exp
+ 0002:00004bf7       $N00002                    000000018000dbf7     windowsaccessbridge-64.exp
+ 0002:00004c10       $N00003                    000000018000dc10     windowsaccessbridge-64.exp
+ 0002:00004c35       $N00004                    000000018000dc35     windowsaccessbridge-64.exp
+ 0002:00004c51       $N00005                    000000018000dc51     windowsaccessbridge-64.exp
+ 0002:00004c5d       $N00006                    000000018000dc5d     windowsaccessbridge-64.exp
+ 0002:00004c79       $N00007                    000000018000dc79     windowsaccessbridge-64.exp
+ 0002:00004c9b       $N00008                    000000018000dc9b     windowsaccessbridge-64.exp
+ 0002:00004cbf       $N00009                    000000018000dcbf     windowsaccessbridge-64.exp
+ 0002:00004cd3       $N00010                    000000018000dcd3     windowsaccessbridge-64.exp
+ 0002:00004ce8       $N00011                    000000018000dce8     windowsaccessbridge-64.exp
+ 0002:00004d06       $N00012                    000000018000dd06     windowsaccessbridge-64.exp
+ 0002:00004d1d       $N00013                    000000018000dd1d     windowsaccessbridge-64.exp
+ 0002:00004d3a       $N00014                    000000018000dd3a     windowsaccessbridge-64.exp
+ 0002:00004d53       $N00015                    000000018000dd53     windowsaccessbridge-64.exp
+ 0002:00004d71       $N00016                    000000018000dd71     windowsaccessbridge-64.exp
+ 0002:00004d88       $N00017                    000000018000dd88     windowsaccessbridge-64.exp
+ 0002:00004da4       $N00018                    000000018000dda4     windowsaccessbridge-64.exp
+ 0002:00004dbb       $N00019                    000000018000ddbb     windowsaccessbridge-64.exp
+ 0002:00004dd5       $N00020                    000000018000ddd5     windowsaccessbridge-64.exp
+ 0002:00004df5       $N00021                    000000018000ddf5     windowsaccessbridge-64.exp
+ 0002:00004e08       $N00022                    000000018000de08     windowsaccessbridge-64.exp
+ 0002:00004e21       $N00023                    000000018000de21     windowsaccessbridge-64.exp
+ 0002:00004e40       $N00024                    000000018000de40     windowsaccessbridge-64.exp
+ 0002:00004e59       $N00025                    000000018000de59     windowsaccessbridge-64.exp
+ 0002:00004e80       $N00026                    000000018000de80     windowsaccessbridge-64.exp
+ 0002:00004ea2       $N00027                    000000018000dea2     windowsaccessbridge-64.exp
+ 0002:00004ebd       $N00028                    000000018000debd     windowsaccessbridge-64.exp
+ 0002:00004ed6       $N00029                    000000018000ded6     windowsaccessbridge-64.exp
+ 0002:00004efa       $N00030                    000000018000defa     windowsaccessbridge-64.exp
+ 0002:00004f19       $N00031                    000000018000df19     windowsaccessbridge-64.exp
+ 0002:00004f40       $N00032                    000000018000df40     windowsaccessbridge-64.exp
+ 0002:00004f63       $N00033                    000000018000df63     windowsaccessbridge-64.exp
+ 0002:00004f7b       $N00034                    000000018000df7b     windowsaccessbridge-64.exp
+ 0002:00004f92       $N00035                    000000018000df92     windowsaccessbridge-64.exp
+ 0002:00004fa8       $N00036                    000000018000dfa8     windowsaccessbridge-64.exp
+ 0002:00004fc9       $N00037                    000000018000dfc9     windowsaccessbridge-64.exp
+ 0002:00004fe5       $N00038                    000000018000dfe5     windowsaccessbridge-64.exp
+ 0002:00005009       $N00039                    000000018000e009     windowsaccessbridge-64.exp
+ 0002:00005029       $N00040                    000000018000e029     windowsaccessbridge-64.exp
+ 0002:00005045       $N00041                    000000018000e045     windowsaccessbridge-64.exp
+ 0002:0000505b       $N00042                    000000018000e05b     windowsaccessbridge-64.exp
+ 0002:00005072       $N00043                    000000018000e072     windowsaccessbridge-64.exp
+ 0002:0000508e       $N00044                    000000018000e08e     windowsaccessbridge-64.exp
+ 0002:000050a5       $N00045                    000000018000e0a5     windowsaccessbridge-64.exp
+ 0002:000050bb       $N00046                    000000018000e0bb     windowsaccessbridge-64.exp
+ 0002:000050da       $N00047                    000000018000e0da     windowsaccessbridge-64.exp
+ 0002:000050ee       $N00048                    000000018000e0ee     windowsaccessbridge-64.exp
+ 0002:000050ff       $N00049                    000000018000e0ff     windowsaccessbridge-64.exp
+ 0002:00005124       $N00050                    000000018000e124     windowsaccessbridge-64.exp
+ 0002:00005135       $N00051                    000000018000e135     windowsaccessbridge-64.exp
+ 0002:00005152       $N00052                    000000018000e152     windowsaccessbridge-64.exp
+ 0002:00005177       $N00053                    000000018000e177     windowsaccessbridge-64.exp
+ 0002:0000519c       $N00054                    000000018000e19c     windowsaccessbridge-64.exp
+ 0002:000051ab       $N00055                    000000018000e1ab     windowsaccessbridge-64.exp
+ 0002:000051bd       $N00056                    000000018000e1bd     windowsaccessbridge-64.exp
+ 0002:000051d7       $N00057                    000000018000e1d7     windowsaccessbridge-64.exp
+ 0002:000051f0       $N00058                    000000018000e1f0     windowsaccessbridge-64.exp
+ 0002:00005202       $N00059                    000000018000e202     windowsaccessbridge-64.exp
+ 0002:00005211       $N00060                    000000018000e211     windowsaccessbridge-64.exp
+ 0002:0000522a       $N00061                    000000018000e22a     windowsaccessbridge-64.exp
+ 0002:0000523d       $N00062                    000000018000e23d     windowsaccessbridge-64.exp
+ 0002:00005255       $N00063                    000000018000e255     windowsaccessbridge-64.exp
+ 0002:0000527a       $N00064                    000000018000e27a     windowsaccessbridge-64.exp
+ 0002:0000529a       $N00065                    000000018000e29a     windowsaccessbridge-64.exp
+ 0002:000052b7       $N00066                    000000018000e2b7     windowsaccessbridge-64.exp
+ 0002:000052c4       $N00067                    000000018000e2c4     windowsaccessbridge-64.exp
+ 0002:000052d1       $N00068                    000000018000e2d1     windowsaccessbridge-64.exp
+ 0002:000052e3       $N00069                    000000018000e2e3     windowsaccessbridge-64.exp
+ 0002:00005308       $N00070                    000000018000e308     windowsaccessbridge-64.exp
+ 0002:00005315       $N00071                    000000018000e315     windowsaccessbridge-64.exp
+ 0002:0000533d       $N00072                    000000018000e33d     windowsaccessbridge-64.exp
+ 0002:0000534d       $N00073                    000000018000e34d     windowsaccessbridge-64.exp
+ 0002:0000535e       $N00074                    000000018000e35e     windowsaccessbridge-64.exp
+ 0002:0000536f       $N00075                    000000018000e36f     windowsaccessbridge-64.exp
+ 0002:00005380       $N00076                    000000018000e380     windowsaccessbridge-64.exp
+ 0002:0000538f       $N00077                    000000018000e38f     windowsaccessbridge-64.exp
+ 0002:000053a1       $N00078                    000000018000e3a1     windowsaccessbridge-64.exp
+ 0002:000053b3       $N00079                    000000018000e3b3     windowsaccessbridge-64.exp
+ 0002:000053c7       $N00080                    000000018000e3c7     windowsaccessbridge-64.exp
+ 0002:000053d9       $N00081                    000000018000e3d9     windowsaccessbridge-64.exp
+ 0002:000053eb       $N00082                    000000018000e3eb     windowsaccessbridge-64.exp
+ 0002:000053fd       $N00083                    000000018000e3fd     windowsaccessbridge-64.exp
+ 0002:0000540e       $N00084                    000000018000e40e     windowsaccessbridge-64.exp
+ 0002:00005420       $N00085                    000000018000e420     windowsaccessbridge-64.exp
+ 0002:00005433       $N00086                    000000018000e433     windowsaccessbridge-64.exp
+ 0002:0000544a       $N00087                    000000018000e44a     windowsaccessbridge-64.exp
+ 0002:0000546c       $N00088                    000000018000e46c     windowsaccessbridge-64.exp
+ 0002:0000548c       $N00089                    000000018000e48c     windowsaccessbridge-64.exp
+ 0002:000054b0       $N00090                    000000018000e4b0     windowsaccessbridge-64.exp
+ 0002:000054c9       $N00091                    000000018000e4c9     windowsaccessbridge-64.exp
+ 0002:000054dd       $N00092                    000000018000e4dd     windowsaccessbridge-64.exp
+ 0002:000054f6       $N00093                    000000018000e4f6     windowsaccessbridge-64.exp
+ 0002:00005515       $N00094                    000000018000e515     windowsaccessbridge-64.exp
+ 0002:0000552d       $N00095                    000000018000e52d     windowsaccessbridge-64.exp
+ 0002:0000554a       $N00096                    000000018000e54a     windowsaccessbridge-64.exp
+ 0002:00005563       $N00097                    000000018000e563     windowsaccessbridge-64.exp
+ 0002:00005581       $N00098                    000000018000e581     windowsaccessbridge-64.exp
+ 0002:00005599       $N00099                    000000018000e599     windowsaccessbridge-64.exp
+ 0002:000055b2       $N00100                    000000018000e5b2     windowsaccessbridge-64.exp
+ 0002:000055d1       $N00101                    000000018000e5d1     windowsaccessbridge-64.exp
+ 0002:0000597c       .idata$6                   000000018000e97c     kernel32:KERNEL32.dll
+ 0002:00005a38       .idata$6                   000000018000ea38     user32:USER32.dll
+ 0002:00005ad8       .idata$6                   000000018000ead8     vcruntime:VCRUNTIME140.dll
+ 0002:00005c42       .idata$6                   000000018000ec42     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:00005c64       .idata$6                   000000018000ec64     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:00005c84       .idata$6                   000000018000ec84     ucrt:api-ms-win-crt-environment-l1-1-0.dll
+ 0002:00005caa       .idata$6                   000000018000ecaa     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:00005cca       .idata$6                   000000018000ecca     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0003:000000e8       logFP                      000000018000f0e8     AccessBridgeDebug.obj
+ 0003:0000013c       ?__proc_attached@@3HA      000000018000f13c     MSVCRT:dll_dllmain.obj
+ 0003:00000140       GS_ExceptionRecord         000000018000f140     MSVCRT:gs_report.obj
+ 0003:000001e0       GS_ContextRecord           000000018000f1e0     MSVCRT:gs_report.obj
+ 0003:000006d8       ?is_initialized_as_dll@@3_NA 000000018000f6d8     MSVCRT:utility.obj
+ 0003:000006d9       ?module_local_atexit_table_initialized@@3_NA 000000018000f6d9     MSVCRT:utility.obj
+ 0003:000006e0       ?module_local_atexit_table@@3U_onexit_table_t@@A 000000018000f6e0     MSVCRT:utility.obj
+ 0003:000006f8       ?module_local_at_quick_exit_table@@3U_onexit_table_t@@A 000000018000f6f8     MSVCRT:utility.obj
+ 0005:00000120       $R000000                   0000000180011120     windowsaccessbridge-64.dll.res
+ 0005:000004c8       $R0003A8                   00000001800114c8     windowsaccessbridge-64.dll.res
+ 0005:000006e0       $R0005C0                   00000001800116e0     windowsaccessbridge-64.dll.res

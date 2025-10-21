@@ -1,0 +1,797 @@
+ zip
+
+ Timestamp is a8340887 (reproducible build file hash)
+
+ Preferred load address is 0000000180000000
+
+ Start         Length     Name                   Class
+ 0001:00000000 0000b210H .text$mn                CODE
+ 0001:0000b210 00000036H .text$mn$00             CODE
+ 0001:0000b246 00000092H .text$x                 CODE
+ 0002:00000000 00000200H .idata$5                DATA
+ 0002:00000200 00000038H .00cfg                  DATA
+ 0002:00000238 00000008H .CRT$XCA                DATA
+ 0002:00000240 00000008H .CRT$XCZ                DATA
+ 0002:00000248 00000008H .CRT$XIA                DATA
+ 0002:00000250 00000008H .CRT$XIZ                DATA
+ 0002:00000258 00000008H .CRT$XPA                DATA
+ 0002:00000260 00000008H .CRT$XPZ                DATA
+ 0002:00000268 00000008H .CRT$XTA                DATA
+ 0002:00000270 00000010H .CRT$XTZ                DATA
+ 0002:00000278 00000000H .gehcont$y              DATA
+ 0002:00000278 00000000H .gfids$y                DATA
+ 0002:00000280 00005180H .rdata                  DATA
+ 0002:00005400 00000000H .rdata$CastGuardVftablesA DATA
+ 0002:00005400 00000000H .rdata$CastGuardVftablesC DATA
+ 0002:00005400 00000070H .rdata$voltmd           DATA
+ 0002:00005470 000002b0H .rdata$zzzdbg           DATA
+ 0002:00005720 00000008H .rtc$IAA                DATA
+ 0002:00005728 00000008H .rtc$IZZ                DATA
+ 0002:00005730 00000008H .rtc$TAA                DATA
+ 0002:00005738 00000008H .rtc$TZZ                DATA
+ 0002:00005740 000005b0H .xdata                  DATA
+ 0002:00005cf0 0000065cH .edata                  DATA
+ 0002:0000634c 000000a0H .idata$2                DATA
+ 0002:000063ec 00000014H .idata$3                DATA
+ 0002:00006400 00000200H .idata$4                DATA
+ 0002:00006600 000004f2H .idata$6                DATA
+ 0003:00000000 00000050H .data                   DATA
+ 0003:00000050 00000628H .bss                    DATA
+ 0004:00000000 00000678H .pdata                  DATA
+ 0005:00000000 00000060H .rsrc$01                DATA
+ 0005:00000060 00000318H .rsrc$02                DATA
+
+  Address         Publics by Value              Rva+Base               Lib:Object
+
+ 0000:00000000       __AbsoluteZero             0000000000000000     <absolute>
+ 0000:00000000       ___safe_se_handler_count   0000000000000000     <absolute>
+ 0000:00000000       ___safe_se_handler_table   0000000000000000     <absolute>
+ 0000:00000000       __arm64x_extra_rfe_table   0000000000000000     <absolute>
+ 0000:00000000       __arm64x_extra_rfe_table_size 0000000000000000     <absolute>
+ 0000:00000000       __arm64x_native_entrypoint 0000000000000000     <absolute>
+ 0000:00000000       __arm64x_redirection_metadata 0000000000000000     <absolute>
+ 0000:00000000       __arm64x_redirection_metadata_count 0000000000000000     <absolute>
+ 0000:00000000       __dynamic_value_reloc_table 0000000000000000     <absolute>
+ 0000:00000000       __enclave_config           0000000000000000     <absolute>
+ 0000:00000000       __guard_check_icall_a64n_fptr 0000000000000000     <absolute>
+ 0000:00000000       __guard_eh_cont_count      0000000000000000     <absolute>
+ 0000:00000000       __guard_eh_cont_table      0000000000000000     <absolute>
+ 0000:00000000       __guard_fids_count         0000000000000000     <absolute>
+ 0000:00000000       __guard_fids_table         0000000000000000     <absolute>
+ 0000:00000000       __guard_iat_count          0000000000000000     <absolute>
+ 0000:00000000       __guard_iat_table          0000000000000000     <absolute>
+ 0000:00000000       __guard_longjmp_count      0000000000000000     <absolute>
+ 0000:00000000       __guard_longjmp_table      0000000000000000     <absolute>
+ 0000:00000000       __hybrid_auxiliary_delayload_iat 0000000000000000     <absolute>
+ 0000:00000000       __hybrid_auxiliary_delayload_iat_copy 0000000000000000     <absolute>
+ 0000:00000000       __hybrid_auxiliary_iat     0000000000000000     <absolute>
+ 0000:00000000       __hybrid_auxiliary_iat_copy 0000000000000000     <absolute>
+ 0000:00000000       __hybrid_code_map          0000000000000000     <absolute>
+ 0000:00000000       __hybrid_code_map_count    0000000000000000     <absolute>
+ 0000:00000000       __hybrid_image_info_bitfield 0000000000000000     <absolute>
+ 0000:00000000       __x64_code_ranges_to_entry_points 0000000000000000     <absolute>
+ 0000:00000000       __x64_code_ranges_to_entry_points_count 0000000000000000     <absolute>
+ 0000:00000100       __guard_flags              0000000000000100     <absolute>
+ 0000:00000000       __ImageBase                0000000180000000     <linker-defined>
+ 0001:00000000       Java_java_util_zip_Adler32_update 0000000180001000 f   Adler32.obj
+ 0001:00000024       Java_java_util_zip_Adler32_updateByteBuffer 0000000180001024 f   Adler32.obj
+ 0001:0000004c       Java_java_util_zip_Adler32_updateBytes 000000018000104c f   Adler32.obj
+ 0001:000000c4       Java_java_util_zip_CRC32_update 00000001800010c4 f   CRC32.obj
+ 0001:000000e8       Java_java_util_zip_CRC32_updateByteBuffer0 00000001800010e8 f   CRC32.obj
+ 0001:00000110       Java_java_util_zip_CRC32_updateBytes0 0000000180001110 f   CRC32.obj
+ 0001:00000188       ZIP_CRC32                  0000000180001188 f   CRC32.obj
+ 0001:00000190       Java_java_util_zip_Deflater_deflateBufferBuffer 0000000180001190 f   Deflater.obj
+ 0001:00000230       Java_java_util_zip_Deflater_deflateBufferBytes 0000000180001230 f   Deflater.obj
+ 0001:00000344       Java_java_util_zip_Deflater_deflateBytesBuffer 0000000180001344 f   Deflater.obj
+ 0001:0000045c       Java_java_util_zip_Deflater_deflateBytesBytes 000000018000145c f   Deflater.obj
+ 0001:000005d4       Java_java_util_zip_Deflater_end 00000001800015d4 f   Deflater.obj
+ 0001:00000618       Java_java_util_zip_Deflater_getAdler 0000000180001618 f   Deflater.obj
+ 0001:00000618       Java_java_util_zip_Inflater_getAdler 0000000180001618 f   Inflater.obj
+ 0001:00000620       Java_java_util_zip_Deflater_init 0000000180001620 f   Deflater.obj
+ 0001:0000071c       Java_java_util_zip_Deflater_reset 000000018000171c f   Deflater.obj
+ 0001:00000748       Java_java_util_zip_Deflater_setDictionary 0000000180001748 f   Deflater.obj
+ 0001:000007f8       Java_java_util_zip_Deflater_setDictionaryBuffer 00000001800017f8 f   Deflater.obj
+ 0001:000008fc       Java_java_util_zip_Inflater_end 00000001800018fc f   Inflater.obj
+ 0001:0000093c       Java_java_util_zip_Inflater_inflateBufferBuffer 000000018000193c f   Inflater.obj
+ 0001:000009bc       Java_java_util_zip_Inflater_inflateBufferBytes 00000001800019bc f   Inflater.obj
+ 0001:00000aa8       Java_java_util_zip_Inflater_inflateBytesBuffer 0000000180001aa8 f   Inflater.obj
+ 0001:00000b98       Java_java_util_zip_Inflater_inflateBytesBytes 0000000180001b98 f   Inflater.obj
+ 0001:00000cec       Java_java_util_zip_Inflater_init 0000000180001cec f   Inflater.obj
+ 0001:00000dac       Java_java_util_zip_Inflater_initIDs 0000000180001dac f   Inflater.obj
+ 0001:00000e0c       Java_java_util_zip_Inflater_reset 0000000180001e0c f   Inflater.obj
+ 0001:00000e34       Java_java_util_zip_Inflater_setDictionary 0000000180001e34 f   Inflater.obj
+ 0001:00000edc       Java_java_util_zip_Inflater_setDictionaryBuffer 0000000180001edc f   Inflater.obj
+ 0001:00001e28       deflate                    0000000180002e28 f   deflate.obj
+ 0001:000027f4       deflateBound               00000001800037f4 f   deflate.obj
+ 0001:00002934       deflateEnd                 0000000180003934 f   deflate.obj
+ 0001:000029e8       deflateInit2_              00000001800039e8 f   deflate.obj
+ 0001:00002c68       deflateParams              0000000180003c68 f   deflate.obj
+ 0001:00002de4       deflateReset               0000000180003de4 f   deflate.obj
+ 0001:00002e14       deflateResetKeep           0000000180003e14 f   deflate.obj
+ 0001:00002eac       deflateSetDictionary       0000000180003eac f   deflate.obj
+ 0001:00003080       deflateSetHeader           0000000180004080 f   deflate.obj
+ 0001:00003bec       __local_stdio_printf_options 0000000180004bec f i gzlib.obj
+ 0001:00003bf4       inflate_fast               0000000180004bf4 f   inffast.obj
+ 0001:00004034       inflate                    0000000180005034 f   inflate.obj
+ 0001:00005610       inflateEnd                 0000000180006610 f   inflate.obj
+ 0001:00005668       inflateInit2_              0000000180006668 f   inflate.obj
+ 0001:00005744       inflateReset               0000000180006744 f   inflate.obj
+ 0001:00005770       inflateReset2              0000000180006770 f   inflate.obj
+ 0001:00005808       inflateResetKeep           0000000180006808 f   inflate.obj
+ 0001:00005890       inflateSetDictionary       0000000180006890 f   inflate.obj
+ 0001:00005a84       inflate_table              0000000180006a84 f   inftrees.obj
+ 0001:00005f1c       _tr_align                  0000000180006f1c f   trees.obj
+ 0001:00006000       _tr_flush_bits             0000000180007000 f   trees.obj
+ 0001:00006008       _tr_flush_block            0000000180007008 f   trees.obj
+ 0001:0000632c       _tr_init                   000000018000732c f   trees.obj
+ 0001:00006394       _tr_stored_block           0000000180007394 f   trees.obj
+ 0001:000078a4       adler32                    00000001800088a4 f   zadler32.obj
+ 0001:000078ac       adler32_z                  00000001800088ac f   zadler32.obj
+ 0001:00007b94       crc32                      0000000180008b94 f   zcrc32.obj
+ 0001:00007b9c       crc32_z                    0000000180008b9c f   zcrc32.obj
+ 0001:00007eac       InflateFully               0000000180008eac f   zip_util.obj
+ 0001:000081c0       ZIP_Close                  00000001800091c0 f   zip_util.obj
+ 0001:0000823c       ZIP_FindEntry              000000018000923c f   zip_util.obj
+ 0001:000082a8       ZIP_FreeEntry              00000001800092a8 f   zip_util.obj
+ 0001:00008324       ZIP_GZip_Fully             0000000180009324 f   zip_util.obj
+ 0001:00008450       ZIP_GZip_InitParams        0000000180009450 f   zip_util.obj
+ 0001:000084f0       ZIP_GetEntry2              00000001800094f0 f   zip_util.obj
+ 0001:00008684       ZIP_GetEntryDataOffset     0000000180009684 f   zip_util.obj
+ 0001:00008770       ZIP_GetNextEntry           0000000180009770 f   zip_util.obj
+ 0001:000087cc       ZIP_Get_From_Cache         00000001800097cc f   zip_util.obj
+ 0001:000088f0       ZIP_InflateFully           00000001800098f0 f   zip_util.obj
+ 0001:000089f0       ZIP_Open                   00000001800099f0 f   zip_util.obj
+ 0001:00008a3c       ZIP_Open_Generic           0000000180009a3c f   zip_util.obj
+ 0001:00008ab4       ZIP_Put_In_Cache0          0000000180009ab4 f   zip_util.obj
+ 0001:00008c98       ZIP_Read                   0000000180009c98 f   zip_util.obj
+ 0001:00008d80       ZIP_ReadEntry              0000000180009d80 f   zip_util.obj
+ 0001:0000a0f0       zcfree                     000000018000b0f0 f   zutil.obj
+ 0001:0000a250       _guard_check_icall_nop     000000018000b250 f   MSVCRT:guard_support.obj
+ 0001:0000a254       zcalloc                    000000018000b254 f   zutil.obj
+ 0001:0000a261       jio_fprintf                000000018000b261 f   jvm:jvm.dll
+ 0001:0000a267       JVM_NativePath             000000018000b267 f   jvm:jvm.dll
+ 0001:0000a26d       JVM_RawMonitorCreate       000000018000b26d f   jvm:jvm.dll
+ 0001:0000a273       JVM_RawMonitorDestroy      000000018000b273 f   jvm:jvm.dll
+ 0001:0000a279       JVM_RawMonitorEnter        000000018000b279 f   jvm:jvm.dll
+ 0001:0000a27f       JVM_RawMonitorExit         000000018000b27f f   jvm:jvm.dll
+ 0001:0000a285       JNU_ThrowOutOfMemoryError  000000018000b285 f   java:java.dll
+ 0001:0000a28b       JNU_ThrowIllegalArgumentException 000000018000b28b f   java:java.dll
+ 0001:0000a291       JNU_ThrowInternalError     000000018000b291 f   java:java.dll
+ 0001:0000a297       JNU_ThrowByName            000000018000b297 f   java:java.dll
+ 0001:0000a29d       getLastErrorString         000000018000b29d f   java:java.dll
+ 0001:0000a2a3       getErrorString             000000018000b2a3 f   java:java.dll
+ 0001:0000a2a9       getPrefixed                000000018000b2a9 f   java:java.dll
+ 0001:0000a2af       handleRead                 000000018000b2af f   java:java.dll
+ 0001:0000a2b5       handleLseek                000000018000b2b5 f   java:java.dll
+ 0001:0000a2bc       __raise_securityfailure    000000018000b2bc f   MSVCRT:gs_report.obj
+ 0001:0000a2f0       __report_gsfailure         000000018000b2f0 f   MSVCRT:gs_report.obj
+ 0001:0000a3c4       __report_rangecheckfailure 000000018000b3c4 f   MSVCRT:gs_report.obj
+ 0001:0000a3d8       __report_securityfailure   000000018000b3d8 f   MSVCRT:gs_report.obj
+ 0001:0000a558       __GSHandlerCheck           000000018000b558 f   MSVCRT:gshandler.obj
+ 0001:0000a578       __GSHandlerCheckCommon     000000018000b578 f   MSVCRT:gshandler.obj
+ 0001:0000a5f0       __security_check_cookie    000000018000b5f0 f   MSVCRT:amdsecgs.obj
+ 0001:0000a620       __chkstk                   000000018000b620 f   MSVCRT:chkstk.obj
+ 0001:0000a620       _alloca_probe              000000018000b620 f   MSVCRT:chkstk.obj
+ 0001:0000a990       _DllMainCRTStartup         000000018000b990 f   MSVCRT:dll_dllmain.obj
+ 0001:0000a9d0       __security_init_cookie     000000018000b9d0 f   MSVCRT:gs_support.obj
+ 0001:0000aa7c       DllMain                    000000018000ba7c f   MSVCRT:dll_dllmain_stub.obj
+ 0001:0000aaa0       ?__scrt_initialize_type_info@@YAXXZ 000000018000baa0 f   MSVCRT:tncleanup.obj
+ 0001:0000aab0       ?__scrt_uninitialize_type_info@@YAXXZ 000000018000bab0 f   MSVCRT:tncleanup.obj
+ 0001:0000aabc       __local_stdio_scanf_options 000000018000babc f i MSVCRT:default_local_stdio_options.obj
+ 0001:0000aac4       __scrt_initialize_default_local_stdio_options 000000018000bac4 f   MSVCRT:default_local_stdio_options.obj
+ 0001:0000aae0       __scrt_acquire_startup_lock 000000018000bae0 f   MSVCRT:utility.obj
+ 0001:0000ab1c       __scrt_dllmain_after_initialize_c 000000018000bb1c f   MSVCRT:utility.obj
+ 0001:0000ab50       __scrt_dllmain_before_initialize_c 000000018000bb50 f   MSVCRT:utility.obj
+ 0001:0000ab68       __scrt_dllmain_crt_thread_attach 000000018000bb68 f   MSVCRT:utility.obj
+ 0001:0000ab90       __scrt_dllmain_crt_thread_detach 000000018000bb90 f   MSVCRT:utility.obj
+ 0001:0000aba8       __scrt_dllmain_exception_filter 000000018000bba8 f   MSVCRT:utility.obj
+ 0001:0000ac08       __scrt_dllmain_uninitialize_c 000000018000bc08 f   MSVCRT:utility.obj
+ 0001:0000ac38       __scrt_dllmain_uninitialize_critical 000000018000bc38 f   MSVCRT:utility.obj
+ 0001:0000ac4c       __scrt_initialize_crt      000000018000bc4c f   MSVCRT:utility.obj
+ 0001:0000ac98       __scrt_initialize_onexit_tables 000000018000bc98 f   MSVCRT:utility.obj
+ 0001:0000ad24       __scrt_is_nonwritable_in_current_image 000000018000bd24 f   MSVCRT:utility.obj
+ 0001:0000adbc       __scrt_release_startup_lock 000000018000bdbc f   MSVCRT:utility.obj
+ 0001:0000ade0       __scrt_uninitialize_crt    000000018000bde0 f   MSVCRT:utility.obj
+ 0001:0000ae0c       __scrt_get_dyn_tls_init_callback 000000018000be0c f   MSVCRT:dyn_tls_init.obj
+ 0001:0000ae14       __crt_debugger_hook        000000018000be14 f   MSVCRT:utility_desktop.obj
+ 0001:0000ae1c       __scrt_fastfail            000000018000be1c f   MSVCRT:utility_desktop.obj
+ 0001:0000af68       _RTC_Initialize            000000018000bf68 f   MSVCRT:initsect.obj
+ 0001:0000afa4       _RTC_Terminate             000000018000bfa4 f   MSVCRT:initsect.obj
+ 0001:0000afe0       __isa_available_init       000000018000bfe0 f   MSVCRT:cpu_disp.obj
+ 0001:0000b18c       _get_startup_argv_mode     000000018000c18c f   MSVCRT:argv_mode.obj
+ 0001:0000b194       __scrt_is_ucrt_dll_in_use  000000018000c194 f   MSVCRT:ucrt_detection.obj
+ 0001:0000b1a0       memcpy                     000000018000c1a0 f   vcruntime:VCRUNTIME140.dll
+ 0001:0000b1a6       memset                     000000018000c1a6 f   vcruntime:VCRUNTIME140.dll
+ 0001:0000b1ac       __C_specific_handler       000000018000c1ac f   vcruntime:VCRUNTIME140.dll
+ 0001:0000b1b2       __std_type_info_destroy_list 000000018000c1b2 f   vcruntime:VCRUNTIME140.dll
+ 0001:0000b1b8       strlen                     000000018000c1b8 f   ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0001:0000b1be       strcmp                     000000018000c1be f   ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0001:0000b1c4       strcpy                     000000018000c1c4 f   ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0001:0000b1ca       _initterm                  000000018000c1ca f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:0000b1d0       _initterm_e                000000018000c1d0 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:0000b1d6       _seh_filter_dll            000000018000c1d6 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:0000b1dc       _configure_narrow_argv     000000018000c1dc f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:0000b1e2       _initialize_narrow_environment 000000018000c1e2 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:0000b1e8       _initialize_onexit_table   000000018000c1e8 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:0000b1ee       _execute_onexit_table      000000018000c1ee f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:0000b1f4       _cexit                     000000018000c1f4 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:0000b1fc       __acrt_initialize          000000018000c1fc f   MSVCRT:ucrt_stubs.obj
+ 0001:0000b1fc       __acrt_thread_attach       000000018000c1fc f   MSVCRT:ucrt_stubs.obj
+ 0001:0000b1fc       __acrt_thread_detach       000000018000c1fc f   MSVCRT:ucrt_stubs.obj
+ 0001:0000b1fc       __acrt_uninitialize        000000018000c1fc f   MSVCRT:ucrt_stubs.obj
+ 0001:0000b1fc       __acrt_uninitialize_critical 000000018000c1fc f   MSVCRT:ucrt_stubs.obj
+ 0001:0000b1fc       __scrt_stub_for_acrt_initialize 000000018000c1fc f   MSVCRT:ucrt_stubs.obj
+ 0001:0000b1fc       __scrt_stub_for_acrt_thread_attach 000000018000c1fc f   MSVCRT:ucrt_stubs.obj
+ 0001:0000b1fc       __scrt_stub_for_acrt_thread_detach 000000018000c1fc f   MSVCRT:ucrt_stubs.obj
+ 0001:0000b1fc       __scrt_stub_for_acrt_uninitialize 000000018000c1fc f   MSVCRT:ucrt_stubs.obj
+ 0001:0000b1fc       __scrt_stub_for_acrt_uninitialize_critical 000000018000c1fc f   MSVCRT:ucrt_stubs.obj
+ 0001:0000b1fc       __vcrt_initialize          000000018000c1fc f   MSVCRT:ucrt_stubs.obj
+ 0001:0000b1fc       __vcrt_thread_attach       000000018000c1fc f   MSVCRT:ucrt_stubs.obj
+ 0001:0000b1fc       __vcrt_thread_detach       000000018000c1fc f   MSVCRT:ucrt_stubs.obj
+ 0001:0000b1fc       __vcrt_uninitialize        000000018000c1fc f   MSVCRT:ucrt_stubs.obj
+ 0001:0000b1fc       __vcrt_uninitialize_critical 000000018000c1fc f   MSVCRT:ucrt_stubs.obj
+ 0001:0000b200       __scrt_stub_for_is_c_termination_complete 000000018000c200 f   MSVCRT:ucrt_stubs.obj
+ 0001:0000b200       _is_c_termination_complete 000000018000c200 f   MSVCRT:ucrt_stubs.obj
+ 0001:0000b220       _guard_dispatch_icall_nop  000000018000c220 f   MSVCRT:guard_dispatch.obj
+ 0001:0000b240       _guard_xfg_dispatch_icall_nop 000000018000c240 f   MSVCRT:guard_xfg_dispatch.obj
+ 0002:00000000       __imp_GetCurrentProcess    000000018000d000     kernel32:KERNEL32.dll
+ 0002:00000008       __imp_IsProcessorFeaturePresent 000000018000d008     kernel32:KERNEL32.dll
+ 0002:00000010       __imp_TerminateProcess     000000018000d010     kernel32:KERNEL32.dll
+ 0002:00000018       __imp_SetUnhandledExceptionFilter 000000018000d018     kernel32:KERNEL32.dll
+ 0002:00000020       __imp_UnhandledExceptionFilter 000000018000d020     kernel32:KERNEL32.dll
+ 0002:00000028       __imp_RtlVirtualUnwind     000000018000d028     kernel32:KERNEL32.dll
+ 0002:00000030       __imp_RtlLookupFunctionEntry 000000018000d030     kernel32:KERNEL32.dll
+ 0002:00000038       __imp_RtlCaptureContext    000000018000d038     kernel32:KERNEL32.dll
+ 0002:00000040       __imp_MultiByteToWideChar  000000018000d040     kernel32:KERNEL32.dll
+ 0002:00000048       __imp_IsDebuggerPresent    000000018000d048     kernel32:KERNEL32.dll
+ 0002:00000050       __imp_InitializeSListHead  000000018000d050     kernel32:KERNEL32.dll
+ 0002:00000058       __imp_DisableThreadLibraryCalls 000000018000d058     kernel32:KERNEL32.dll
+ 0002:00000060       __imp_GetSystemTimeAsFileTime 000000018000d060     kernel32:KERNEL32.dll
+ 0002:00000068       __imp_GetCurrentThreadId   000000018000d068     kernel32:KERNEL32.dll
+ 0002:00000070       __imp_GetCurrentProcessId  000000018000d070     kernel32:KERNEL32.dll
+ 0002:00000078       __imp_CreateFileA          000000018000d078     kernel32:KERNEL32.dll
+ 0002:00000080       __imp_CreateFileW          000000018000d080     kernel32:KERNEL32.dll
+ 0002:00000088       __imp_CloseHandle          000000018000d088     kernel32:KERNEL32.dll
+ 0002:00000090       __imp_QueryPerformanceCounter 000000018000d090     kernel32:KERNEL32.dll
+ 0002:00000098       \177KERNEL32_NULL_THUNK_DATA 000000018000d098     kernel32:KERNEL32.dll
+ 0002:000000a0       __imp___C_specific_handler 000000018000d0a0     vcruntime:VCRUNTIME140.dll
+ 0002:000000a8       __imp_memcpy               000000018000d0a8     vcruntime:VCRUNTIME140.dll
+ 0002:000000b0       __imp___std_type_info_destroy_list 000000018000d0b0     vcruntime:VCRUNTIME140.dll
+ 0002:000000b8       __imp_memset               000000018000d0b8     vcruntime:VCRUNTIME140.dll
+ 0002:000000c0       \177VCRUNTIME140_NULL_THUNK_DATA 000000018000d0c0     vcruntime:VCRUNTIME140.dll
+ 0002:000000c8       __imp_calloc               000000018000d0c8     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:000000d0       __imp_realloc              000000018000d0d0     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:000000d8       __imp_malloc               000000018000d0d8     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:000000e0       __imp_free                 000000018000d0e0     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:000000e8       \177api-ms-win-crt-heap-l1-1-0_NULL_THUNK_DATA 000000018000d0e8     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:000000f0       __imp__execute_onexit_table 000000018000d0f0     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:000000f8       __imp__initialize_narrow_environment 000000018000d0f8     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000100       __imp__configure_narrow_argv 000000018000d100     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000108       __imp__cexit               000000018000d108     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000110       __imp__initialize_onexit_table 000000018000d110     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000118       __imp__seh_filter_dll      000000018000d118     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000120       __imp__initterm_e          000000018000d120     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000128       __imp__initterm            000000018000d128     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000130       __imp__errno               000000018000d130     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000138       \177api-ms-win-crt-runtime-l1-1-0_NULL_THUNK_DATA 000000018000d138     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000140       __imp___acrt_iob_func      000000018000d140     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:00000148       \177api-ms-win-crt-stdio-l1-1-0_NULL_THUNK_DATA 000000018000d148     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:00000150       __imp__strdup              000000018000d150     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:00000150       __imp_strdup               000000018000d150     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:00000158       __imp_strlen               000000018000d158     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:00000160       __imp_strcmp               000000018000d160     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:00000168       __imp_strcpy               000000018000d168     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:00000170       \177api-ms-win-crt-string-l1-1-0_NULL_THUNK_DATA 000000018000d170     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:00000178       __imp_JNU_ThrowInternalError 000000018000d178     java:java.dll
+ 0002:00000180       __imp_JNU_ThrowIllegalArgumentException 000000018000d180     java:java.dll
+ 0002:00000188       __imp_JNU_ThrowOutOfMemoryError 000000018000d188     java:java.dll
+ 0002:00000190       __imp_getLastErrorString   000000018000d190     java:java.dll
+ 0002:00000198       __imp_getPrefixed          000000018000d198     java:java.dll
+ 0002:000001a0       __imp_handleRead           000000018000d1a0     java:java.dll
+ 0002:000001a8       __imp_handleLseek          000000018000d1a8     java:java.dll
+ 0002:000001b0       __imp_JNU_ThrowByName      000000018000d1b0     java:java.dll
+ 0002:000001b8       __imp_getErrorString       000000018000d1b8     java:java.dll
+ 0002:000001c0       \177java_NULL_THUNK_DATA   000000018000d1c0     java:java.dll
+ 0002:000001c8       __imp_JVM_RawMonitorExit   000000018000d1c8     jvm:jvm.dll
+ 0002:000001d0       __imp_JVM_RawMonitorCreate 000000018000d1d0     jvm:jvm.dll
+ 0002:000001d8       __imp_jio_fprintf          000000018000d1d8     jvm:jvm.dll
+ 0002:000001e0       __imp_JVM_RawMonitorEnter  000000018000d1e0     jvm:jvm.dll
+ 0002:000001e8       __imp_JVM_NativePath       000000018000d1e8     jvm:jvm.dll
+ 0002:000001f0       __imp_JVM_RawMonitorDestroy 000000018000d1f0     jvm:jvm.dll
+ 0002:000001f8       \177jvm_NULL_THUNK_DATA    000000018000d1f8     jvm:jvm.dll
+ 0002:00000200       __guard_check_icall_fptr   000000018000d200     MSVCRT:guard_support.obj
+ 0002:00000208       __guard_xfg_check_icall_fptr 000000018000d208     MSVCRT:guard_support.obj
+ 0002:00000210       __guard_dispatch_icall_fptr 000000018000d210     MSVCRT:guard_support.obj
+ 0002:00000218       __guard_xfg_dispatch_icall_fptr 000000018000d218     MSVCRT:guard_support.obj
+ 0002:00000220       __guard_xfg_table_dispatch_icall_fptr 000000018000d220     MSVCRT:guard_support.obj
+ 0002:00000228       __castguard_check_failure_os_handled_fptr 000000018000d228     MSVCRT:guard_support.obj
+ 0002:00000230       __guard_memcpy_fptr        000000018000d230     vcruntime:softmemtag.obj
+ 0002:00000238       __xc_a                     000000018000d238     MSVCRT:initializers.obj
+ 0002:00000240       __xc_z                     000000018000d240     MSVCRT:initializers.obj
+ 0002:00000248       __xi_a                     000000018000d248     MSVCRT:initializers.obj
+ 0002:00000250       __xi_z                     000000018000d250     MSVCRT:initializers.obj
+ 0002:00000258       __xp_a                     000000018000d258     MSVCRT:initializers.obj
+ 0002:00000260       __xp_z                     000000018000d260     MSVCRT:initializers.obj
+ 0002:00000268       __xt_a                     000000018000d268     MSVCRT:initializers.obj
+ 0002:00000270       __xt_z                     000000018000d270     MSVCRT:initializers.obj
+ 0002:00000280       ??_C@_05OJPKCACG@1?43?41@  000000018000d280     Deflater.obj
+ 0002:00000290       ??_C@_0FE@LGLGPGLE@zlib?5returned?5Z_VERSION_ERROR?3?5@ 000000018000d290     Deflater.obj
+ 0002:000002e8       ??_C@_0CI@GPICINMP@unknown?5error?5initializing?5zlib@ 000000018000d2e8     Deflater.obj
+ 0002:00000310       ??_C@_0CK@JIKCJEKE@unknown?5error?5in?5checkSetDictio@ 000000018000d310     Deflater.obj
+ 0002:00000340       ??_C@_0DE@MNJNEBHM@unknown?5error?5in?5checkDeflateSt@ 000000018000d340     Deflater.obj
+ 0002:00000378       ??_C@_0CE@HKIKJBPI@unknown?5error?5in?5checkDeflateSt@ 000000018000d378     Deflater.obj
+ 0002:000003a0       ??_C@_0BE@IEHJKMAD@deflateReset?5failed@ 000000018000d3a0     Deflater.obj
+ 0002:000003b8       ??_C@_0BC@FEOAJDAI@deflateEnd?5failed@ 000000018000d3b8     Deflater.obj
+ 0002:000003cc       ??_C@_01JPJNBJEM@I@        000000018000d3cc     Inflater.obj
+ 0002:000003d0       ??_C@_0O@KDFPFIBD@inputConsumed@ 000000018000d3d0     Inflater.obj
+ 0002:000003e0       ??_C@_0P@HBJOMJPA@outputConsumed@ 000000018000d3e0     Inflater.obj
+ 0002:000003f0       ??_C@_0CF@BEGCBKMP@inflateInit2?5returned?5Z_STREAM_@ 000000018000d3f0     Inflater.obj
+ 0002:00000418       ??_C@_0CC@MDBAKBOC@java?1util?1zip?1DataFormatExcepti@ 000000018000d418     Inflater.obj
+ 0002:00000440       deflate_copyright          000000018000d440     deflate.obj
+ 0002:00000530       ??_C@_00CNPNBAHC@@         000000018000d530     gzlib.obj
+ 0002:00000de8       ??_C@_0BD@PJCBIDD@invalid?5block?5type@ 000000018000dde8     infback.obj
+ 0002:00000e00       ??_C@_0BN@LGAADGOK@invalid?5stored?5block?5lengths@ 000000018000de00     infback.obj
+ 0002:00000e20       ??_C@_0CE@GMIGFPBB@too?5many?5length?5or?5distance?5sym@ 000000018000de20     infback.obj
+ 0002:00000e48       ??_C@_0BJ@HDEPPGOH@invalid?5code?5lengths?5set@ 000000018000de48     infback.obj
+ 0002:00000e68       ??_C@_0BK@BMMPFBBH@invalid?5bit?5length?5repeat@ 000000018000de68     infback.obj
+ 0002:00000e88       ??_C@_0CF@DGDMADCD@invalid?5code?5?9?9?5missing?5end?9of?9@ 000000018000de88     infback.obj
+ 0002:00000eb0       ??_C@_0BM@IIMGAINC@invalid?5literal?1lengths?5set@ 000000018000deb0     infback.obj
+ 0002:00000ed0       ??_C@_0BG@GMDFCBGP@invalid?5distances?5set@ 000000018000ded0     infback.obj
+ 0002:00000ee8       ??_C@_0BM@FFFLPBBC@invalid?5literal?1length?5code@ 000000018000dee8     infback.obj
+ 0002:00000f08       ??_C@_0BG@LBKINIKP@invalid?5distance?5code@ 000000018000df08     infback.obj
+ 0002:00000f20       ??_C@_0BO@ECPMAOGG@invalid?5distance?5too?5far?5back@ 000000018000df20     infback.obj
+ 0002:000017e8       ??_C@_0BH@LIBMMIGA@incorrect?5header?5check@ 000000018000e7e8     inflate.obj
+ 0002:00001800       ??_C@_0BL@IHKGDAEE@unknown?5compression?5method@ 000000018000e800     inflate.obj
+ 0002:00001820       ??_C@_0BE@EMOGCLGO@invalid?5window?5size@ 000000018000e820     inflate.obj
+ 0002:00001838       ??_C@_0BJ@BLBBCOMO@unknown?5header?5flags?5set@ 000000018000e838     inflate.obj
+ 0002:00001858       ??_C@_0BE@GONKLEPM@header?5crc?5mismatch@ 000000018000e858     inflate.obj
+ 0002:00001870       ??_C@_0BF@MEIGEHBE@incorrect?5data?5check@ 000000018000e870     inflate.obj
+ 0002:00001888       ??_C@_0BH@FGKKJGOC@incorrect?5length?5check@ 000000018000e888     inflate.obj
+ 0002:000018a0       inflate_copyright          000000018000e8a0     inftrees.obj
+ 0002:000019d0       _length_code               000000018000e9d0     trees.obj
+ 0002:00001ad0       _dist_code                 000000018000ead0     trees.obj
+ 0002:00004d28       ??_C@_09CDDFBEOB@META?9INF?1@ 0000000180011d28     zip_util.obj
+ 0002:00004d38       ??_C@_0DA@LDHLKKMA@invalid?5END?5header?5?$CIbad?5central@ 0000000180011d38     zip_util.obj
+ 0002:00004d68       ??_C@_0DC@HNGNGCGO@invalid?5END?5header?5?$CIbad?5central@ 0000000180011d68     zip_util.obj
+ 0002:00004da0       ??_C@_0CD@OGNDFFDB@invalid?5CEN?5header?5?$CIbad?5signatu@ 0000000180011da0     zip_util.obj
+ 0002:00004dc8       ??_C@_0CF@JMIBKLMP@invalid?5CEN?5header?5?$CIencrypted?5e@ 0000000180011dc8     zip_util.obj
+ 0002:00004df0       ??_C@_0CM@OFBGAGKC@invalid?5CEN?5header?5?$CIbad?5compres@ 0000000180011df0     zip_util.obj
+ 0002:00004e20       ??_C@_0CF@EDCPNMDL@invalid?5CEN?5header?5?$CIbad?5header?5@ 0000000180011e20     zip_util.obj
+ 0002:00004e48       ??_C@_0BH@LJLKODMB@zip?5file?5name?5too?5long@ 0000000180011e48     zip_util.obj
+ 0002:00004e60       ??_C@_0BC@FKAFCEIB@zip?5file?5is?5empty@ 0000000180011e60     zip_util.obj
+ 0002:00004e78       ??_C@_0BE@LOIOAONC@Zip?5file?5open?5error@ 0000000180011e78     zip_util.obj
+ 0002:00004e90       ??_C@_0BH@LBOCJMDB@error?5reading?5zip?5file@ 0000000180011e90     zip_util.obj
+ 0002:00004ea8       ??_C@_0CD@MENKOKKM@invalid?5LOC?5header?5?$CIbad?5signatu@ 0000000180011ea8     zip_util.obj
+ 0002:00004ed0       ??_C@_0BK@DBEMIBFN@ZIP_Read?3?5jzentry?5is?5NULL@ 0000000180011ed0     zip_util.obj
+ 0002:00004ef0       ??_C@_0CI@IPMMKOEL@ZIP_Read?3?5specified?5offset?5out?5@ 0000000180011ef0     zip_util.obj
+ 0002:00004f18       ??_C@_0CP@NKNCEDJJ@ZIP_Read?3?5corrupt?5zip?5file?3?5inv@ 0000000180011f18     zip_util.obj
+ 0002:00004f48       ??_C@_0CB@CIEAIEG@ZIP_Read?3?5error?5reading?5zip?5fil@ 0000000180011f48     zip_util.obj
+ 0002:00004f70       ??_C@_0CD@NHPFPCNC@inflateFully?3?5entry?5not?5compres@ 0000000180011f70     zip_util.obj
+ 0002:00004f98       ??_C@_0CF@CIDJLPNC@inflateFully?3?5Unexpected?5end?5of@ 0000000180011f98     zip_util.obj
+ 0002:00004fc0       ??_C@_0CH@CEOIBOIL@inflateFully?3?5Unexpected?5end?5of@ 0000000180011fc0     zip_util.obj
+ 0002:00004fe8       ??_C@_0BE@OKLOKMGK@jzentry?5was?5invalid@ 0000000180011fe8     zip_util.obj
+ 0002:00005000       ??_C@_07KJFPOMFC@?$CFs?3?5?$CFs?6@ 0000000180012000     zip_util.obj
+ 0002:00005008       ??_C@_0DA@PDLLELGI@INFLATER_inflateFully?3?5Unexpect@ 0000000180012008     zip_util.obj
+ 0002:00005038       ??_C@_0DB@FKHEPCI@INFLATER_inflateFully?3?5Compress@ 0000000180012038     zip_util.obj
+ 0002:00005070       ??_C@_0CF@BBAHGKKG@INFLATER_inflateFully?3?5out?5of?5m@ 0000000180012070     zip_util.obj
+ 0002:00005098       ??_C@_0CG@IIFAIDPA@INFLATER_inflateFully?3?5internal@ 0000000180012098     zip_util.obj
+ 0002:000050c0       ??_C@_0BO@DIJIDOL@Out?5of?5memory?5in?5deflateInit2@ 00000001800120c0     zip_util.obj
+ 0002:000050e0       ??_C@_0BP@DLMACEHJ@Internal?5error?5in?5deflateInit2@ 00000001800120e0     zip_util.obj
+ 0002:00005100       ??_C@_0BB@OLKJDAH@Buffer?5too?5small@ 0000000180012100     zip_util.obj
+ 0002:00005118       ??_C@_0BF@OOJIEEPG@Intern?5deflate?5error@ 0000000180012118     zip_util.obj
+ 0002:00005130       z_errmsg                   0000000180012130     zutil.obj
+ 0002:00005180       ??_C@_0BA@MOKMMFOD@need?5dictionary@ 0000000180012180     zutil.obj
+ 0002:00005190       ??_C@_0L@FNAOCBOG@stream?5end@ 0000000180012190     zutil.obj
+ 0002:000051a0       ??_C@_0L@KIJFAKBJ@file?5error@ 00000001800121a0     zutil.obj
+ 0002:000051b0       ??_C@_0N@MKKNPMJD@stream?5error@ 00000001800121b0     zutil.obj
+ 0002:000051c0       ??_C@_0L@HAHMBNLP@data?5error@ 00000001800121c0     zutil.obj
+ 0002:000051d0       ??_C@_0BE@OGGJBMCE@insufficient?5memory@ 00000001800121d0     zutil.obj
+ 0002:000051e8       ??_C@_0N@DFPGLBGC@buffer?5error@ 00000001800121e8     zutil.obj
+ 0002:000051f8       ??_C@_0BF@CJFPCCEG@incompatible?5version@ 00000001800121f8     zutil.obj
+ 0002:00005220       _pDefaultRawDllMain        0000000180012220     MSVCRT:dll_dllmain.obj
+ 0002:00005220       _pRawDllMain               0000000180012220     MSVCRT:dll_dllmain.obj
+ 0002:00005230       __xmm@ffffffffffffffffffffffffffffffff 0000000180012230     MSVCRT:utility.obj
+ 0002:00005240       _load_config_used          0000000180012240     MSVCRT:loadcfg.obj
+ 0002:00005400       __volatile_metadata        0000000180012400     <linker-defined>
+ 0002:00005720       __rtc_iaa                  0000000180012720     MSVCRT:initsect.obj
+ 0002:00005728       __rtc_izz                  0000000180012728     MSVCRT:initsect.obj
+ 0002:00005730       __rtc_taa                  0000000180012730     MSVCRT:initsect.obj
+ 0002:00005738       __rtc_tzz                  0000000180012738     MSVCRT:initsect.obj
+ 0002:0000634c       __IMPORT_DESCRIPTOR_jvm    000000018001334c     jvm:jvm.dll
+ 0002:00006360       __IMPORT_DESCRIPTOR_java   0000000180013360     java:java.dll
+ 0002:00006374       __IMPORT_DESCRIPTOR_KERNEL32 0000000180013374     kernel32:KERNEL32.dll
+ 0002:00006388       __IMPORT_DESCRIPTOR_VCRUNTIME140 0000000180013388     vcruntime:VCRUNTIME140.dll
+ 0002:0000639c       __IMPORT_DESCRIPTOR_api-ms-win-crt-heap-l1-1-0 000000018001339c     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:000063b0       __IMPORT_DESCRIPTOR_api-ms-win-crt-stdio-l1-1-0 00000001800133b0     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:000063c4       __IMPORT_DESCRIPTOR_api-ms-win-crt-string-l1-1-0 00000001800133c4     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:000063d8       __IMPORT_DESCRIPTOR_api-ms-win-crt-runtime-l1-1-0 00000001800133d8     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:000063ec       __NULL_IMPORT_DESCRIPTOR   00000001800133ec     jvm:jvm.dll
+ 0003:00000010       __security_cookie_complement 0000000180014010     MSVCRT:gs_cookie.obj
+ 0003:00000018       __security_cookie          0000000180014018     MSVCRT:gs_cookie.obj
+ 0003:00000020       __scrt_native_dllmain_reason 0000000180014020     MSVCRT:utility.obj
+ 0003:00000028       __isa_available            0000000180014028     MSVCRT:cpu_disp.obj
+ 0003:0000002c       __isa_enabled              000000018001402c     MSVCRT:cpu_disp.obj
+ 0003:00000030       __memset_fast_string_threshold 0000000180014030     MSVCRT:cpu_disp.obj
+ 0003:00000038       __memset_nt_threshold      0000000180014038     MSVCRT:cpu_disp.obj
+ 0003:00000040       __scrt_ucrt_dll_is_in_use  0000000180014040     MSVCRT:ucrt_stubs.obj
+ 0003:00000600       ?__type_info_root_node@@3U__type_info_node@@A 0000000180014600     MSVCRT:tncleanup.obj
+ 0003:00000610       ?_OptionsStorage@?1??__local_stdio_scanf_options@@9@4_KA 0000000180014610     MSVCRT:default_local_stdio_options.obj
+ 0003:00000618       __scrt_current_native_startup_state 0000000180014618     MSVCRT:utility.obj
+ 0003:00000620       __scrt_native_startup_lock 0000000180014620     MSVCRT:utility.obj
+ 0003:00000660       __scrt_debugger_hook_flag  0000000180014660     MSVCRT:utility_desktop.obj
+ 0003:00000664       __favor                    0000000180014664     MSVCRT:cpu_disp.obj
+ 0003:00000668       ?_OptionsStorage@?1??__local_stdio_printf_options@@9@9 0000000180014668     <common>
+ 0003:00000670       __dyn_tls_init_callback    0000000180014670     <common>
+
+ entry point at        0001:0000a990
+
+ Static symbols
+
+ 0000:fffe8000       .debug$S                   0000000180000000     zip.exp
+ 0000:fffe8000       .debug$S                   0000000180000000     vcruntime:VCRUNTIME140.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     vcruntime:VCRUNTIME140.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     vcruntime:VCRUNTIME140.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     vcruntime:VCRUNTIME140.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     vcruntime:VCRUNTIME140.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     vcruntime:VCRUNTIME140.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     vcruntime:VCRUNTIME140.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     vcruntime:VCRUNTIME140.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-convert-l1-1-0.dll
+ 0002:ffff3000       .idata$6                   0000000180000000     ucrt:api-ms-win-crt-convert-l1-1-0.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     jvm:jvm.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     jvm:jvm.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     jvm:jvm.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     jvm:jvm.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     jvm:jvm.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     jvm:jvm.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     java:java.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     java:java.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     java:java.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     java:java.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     java:java.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     java:java.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     java:java.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     java:java.dll
+ 0000:fffe8000       .debug$S                   0000000180000000     java:java.dll
+ 0001:00000854       checkDeflateStatus         0000000180001854 f   Deflater.obj
+ 0001:00000f30       checkInflateStatus         0000000180001f30 f   Inflater.obj
+ 0001:00001058       deflate_stored             0000000180002058 f   deflate.obj
+ 0001:0000147c       deflate_fast               000000018000247c f   deflate.obj
+ 0001:000018b8       deflate_slow               00000001800028b8 f   deflate.obj
+ 0001:000030b0       deflateStateCheck          00000001800040b0 f   deflate.obj
+ 0001:00003104       deflate_huff               0000000180004104 f   deflate.obj
+ 0001:000032d0       deflate_rle                00000001800042d0 f   deflate.obj
+ 0001:0000361c       fill_window                000000018000461c f   deflate.obj
+ 0001:00003824       flush_pending              0000000180004824 f   deflate.obj
+ 0001:00003898       lm_init                    0000000180004898 f   deflate.obj
+ 0001:00003944       longest_match              0000000180004944 f   deflate.obj
+ 0001:00003af4       read_buf                   0000000180004af4 f   deflate.obj
+ 0001:00003b88       slide_hash                 0000000180004b88 f   deflate.obj
+ 0001:00005590       $LN790                     0000000180006590     inflate.obj
+ 0001:00005948       inflateStateCheck          0000000180006948 f   inflate.obj
+ 0001:00005980       updatewindow               0000000180006980 f   inflate.obj
+ 0001:0000649c       bi_flush                   000000018000749c f   trees.obj
+ 0001:00006514       bi_windup                  0000000180007514 f   trees.obj
+ 0001:0000656c       build_tree                 000000018000756c f   trees.obj
+ 0001:00006824       compress_block             0000000180007824 f   trees.obj
+ 0001:00006c7c       gen_bitlen                 0000000180007c7c f   trees.obj
+ 0001:00006e98       init_block                 0000000180007e98 f   trees.obj
+ 0001:00006f08       pqdownheap                 0000000180007f08 f   trees.obj
+ 0001:00006fbc       scan_tree                  0000000180007fbc f   trees.obj
+ 0001:000070d0       send_all_trees             00000001800080d0 f   trees.obj
+ 0001:00007360       send_tree                  0000000180008360 f   trees.obj
+ 0001:00008038       ZFILE_Open                 0000000180009038 f   zip_util.obj
+ 0001:00008f1c       addMetaName                0000000180009f1c f   zip_util.obj
+ 0001:00009058       deflateInit2Wrapper        000000018000a058 f   zip_util.obj
+ 0001:000090b4       findEND                    000000018000a0b4 f   zip_util.obj
+ 0001:0000928c       findEND64                  000000018000a28c f   zip_util.obj
+ 0001:00009360       freeCEN                    000000018000a360 f   zip_util.obj
+ 0001:000093ec       freeZip                    000000018000a3ec f   zip_util.obj
+ 0001:00009454       newEntry                   000000018000a454 f   zip_util.obj
+ 0001:00009938       readCEN                    000000018000a938 f   zip_util.obj
+ 0001:00009e70       readCENHeader              000000018000ae70 f   zip_util.obj
+ 0001:00009f54       readFully                  000000018000af54 f   zip_util.obj
+ 0001:00009fc0       readFullyAt                000000018000afc0 f   zip_util.obj
+ 0001:0000a00c       sequentialAccessReadCENHeader 000000018000b00c f   zip_util.obj
+ 0001:0000a0d4       tracking_zlib_alloc        000000018000b0d4 f   zip_util.obj
+ 0001:0000a0f0       tracking_zlib_free         000000018000b0f0 f   zip_util.obj
+ 0001:0000a0fc       verifyEND                  000000018000b0fc f   zip_util.obj
+ 0001:0000a224       zlib_block_alloc           000000018000b224 f   zip_util.obj
+ 0001:0000a250       zlib_block_free            000000018000b250 f   zip_util.obj
+ 0001:0000a474       capture_current_context    000000018000b474 f   MSVCRT:gs_report.obj
+ 0001:0000a4e4       capture_previous_context   000000018000b4e4 f   MSVCRT:gs_report.obj
+ 0001:0000a5e0       $$000000                   000000018000b5e0     MSVCRT:amdsecgs.obj
+ 0001:0000a610       $$000000                   000000018000b610     MSVCRT:chkstk.obj
+ 0001:0000a670       ?dllmain_crt_dispatch@@YAHQEAUHINSTANCE__@@KQEAX@Z 000000018000b670 f   MSVCRT:dll_dllmain.obj
+ 0001:0000a6c0       ?dllmain_crt_process_attach@@YAHQEAUHINSTANCE__@@QEAX@Z 000000018000b6c0 f   MSVCRT:dll_dllmain.obj
+ 0001:0000a7d8       ?dllmain_crt_process_detach@@YAH_N@Z 000000018000b7d8 f   MSVCRT:dll_dllmain.obj
+ 0001:0000a85c       ?dllmain_dispatch@@YAHQEAUHINSTANCE__@@KQEAX@Z 000000018000b85c f   MSVCRT:dll_dllmain.obj
+ 0001:0000b210       $$000000                   000000018000c210     MSVCRT:guard_dispatch.obj
+ 0001:0000b230       $$000000                   000000018000c230     MSVCRT:guard_xfg_dispatch.obj
+ 0001:0000b246       ?fin$0@?0??dllmain_crt_process_attach@@YAHQEAUHINSTANCE__@@QEAX@Z@4HA 000000018000c246 f   MSVCRT:dll_dllmain.obj
+ 0001:0000b25d       ?fin$0@?0??dllmain_crt_process_detach@@YAH_N@Z@4HA 000000018000c25d f   MSVCRT:dll_dllmain.obj
+ 0001:0000b276       ?fin$1@?0??dllmain_crt_process_detach@@YAH_N@Z@4HA 000000018000c276 f   MSVCRT:dll_dllmain.obj
+ 0001:0000b28a       ?filt$0@?0??dllmain_dispatch@@YAHQEAUHINSTANCE__@@KQEAX@Z@4HA 000000018000c28a f   MSVCRT:dll_dllmain.obj
+ 0001:0000b2c0       __scrt_is_nonwritable_in_current_image$filt$0 000000018000c2c0 f   MSVCRT:utility.obj
+ 0002:00000484       ?my_version@?1??deflateInit2_@@9@9 000000018000d484     deflate.obj
+ 0002:00000490       configuration_table        000000018000d490     deflate.obj
+ 0002:00000540       ?lenfix@?1??fixedtables@@9@9 000000018000d540     infback.obj
+ 0002:00000d40       ?distfix@?1??fixedtables@@9@9 000000018000dd40     infback.obj
+ 0002:00000dc0       ?order@?1??inflateBack@@9@9 000000018000ddc0     infback.obj
+ 0002:00000f40       ?lenfix@?1??fixedtables@@9@9 000000018000df40     inflate.obj
+ 0002:00001740       ?distfix@?1??fixedtables@@9@9 000000018000e740     inflate.obj
+ 0002:000017c0       ?order@?1??inflate@@9@9    000000018000e7c0     inflate.obj
+ 0002:000018d0       ?lbase@?1??inflate_table@@9@9 000000018000e8d0     inftrees.obj
+ 0002:00001910       ?lext@?1??inflate_table@@9@9 000000018000e910     inftrees.obj
+ 0002:00001950       ?dbase@?1??inflate_table@@9@9 000000018000e950     inftrees.obj
+ 0002:00001990       ?dext@?1??inflate_table@@9@9 000000018000e990     inftrees.obj
+ 0002:00001cd0       extra_lbits                000000018000ecd0     trees.obj
+ 0002:00001d50       extra_dbits                000000018000ed50     trees.obj
+ 0002:00001dd0       extra_blbits               000000018000edd0     trees.obj
+ 0002:00001e20       bl_order                   000000018000ee20     trees.obj
+ 0002:00001e40       static_ltree               000000018000ee40     trees.obj
+ 0002:000022c0       static_dtree               000000018000f2c0     trees.obj
+ 0002:00002340       base_length                000000018000f340     trees.obj
+ 0002:000023c0       base_dist                  000000018000f3c0     trees.obj
+ 0002:00002438       static_l_desc              000000018000f438     trees.obj
+ 0002:00002458       static_d_desc              000000018000f458     trees.obj
+ 0002:00002478       static_bl_desc             000000018000f478     trees.obj
+ 0002:000024a0       crc_table                  000000018000f4a0     zcrc32.obj
+ 0002:000028a0       crc_big_table              000000018000f8a0     zcrc32.obj
+ 0002:00002ca0       crc_braid_table            000000018000fca0     zcrc32.obj
+ 0002:00003ca0       crc_braid_big_table        0000000180010ca0     zcrc32.obj
+ 0002:00004ca0       x2n_table                  0000000180011ca0     zcrc32.obj
+ 0002:00004d20       END_MAXLEN                 0000000180011d20     zip_util.obj
+ 0002:00005210       GS_ExceptionPointers       0000000180012210     MSVCRT:gs_report.obj
+ 0002:00005740       $unwind$Java_java_util_zip_Adler32_update 0000000180012740     Adler32.obj
+ 0002:00005740       $unwind$Java_java_util_zip_Adler32_updateByteBuffer 0000000180012740     Adler32.obj
+ 0002:00005740       $unwind$Java_java_util_zip_CRC32_update 0000000180012740     CRC32.obj
+ 0002:00005740       $unwind$Java_java_util_zip_CRC32_updateByteBuffer0 0000000180012740     CRC32.obj
+ 0002:00005740       $unwind$deflateSetHeader   0000000180012740     deflate.obj
+ 0002:00005740       $unwind$inflateReset       0000000180012740     inflate.obj
+ 0002:00005740       $unwind$inflateResetKeep   0000000180012740     inflate.obj
+ 0002:00005740       $unwind$__scrt_initialize_default_local_stdio_options 0000000180012740     MSVCRT:default_local_stdio_options.obj
+ 0002:00005740       $unwind$?dllmain_crt_dispatch@@YAHQEAUHINSTANCE__@@KQEAX@Z 0000000180012740     MSVCRT:dll_dllmain.obj
+ 0002:00005740       $unwind$DllMain            0000000180012740     MSVCRT:dll_dllmain_stub.obj
+ 0002:00005740       $unwind$__report_rangecheckfailure 0000000180012740     MSVCRT:gs_report.obj
+ 0002:00005740       $unwind$__GSHandlerCheck   0000000180012740     MSVCRT:gshandler.obj
+ 0002:00005740       $unwind$__scrt_acquire_startup_lock 0000000180012740     MSVCRT:utility.obj
+ 0002:00005740       $unwind$__scrt_dllmain_after_initialize_c 0000000180012740     MSVCRT:utility.obj
+ 0002:00005740       $unwind$__scrt_dllmain_before_initialize_c 0000000180012740     MSVCRT:utility.obj
+ 0002:00005740       $unwind$__scrt_dllmain_crt_thread_attach 0000000180012740     MSVCRT:utility.obj
+ 0002:00005740       $unwind$__scrt_dllmain_crt_thread_detach 0000000180012740     MSVCRT:utility.obj
+ 0002:00005740       $unwind$__scrt_dllmain_uninitialize_c 0000000180012740     MSVCRT:utility.obj
+ 0002:00005740       $unwind$__scrt_dllmain_uninitialize_critical 0000000180012740     MSVCRT:utility.obj
+ 0002:00005748       $unwind$Java_java_util_zip_Adler32_updateBytes 0000000180012748     Adler32.obj
+ 0002:00005748       $unwind$Java_java_util_zip_CRC32_updateBytes0 0000000180012748     CRC32.obj
+ 0002:00005748       $unwind$deflate_huff       0000000180012748     deflate.obj
+ 0002:00005748       $unwind$flush_pending      0000000180012748     deflate.obj
+ 0002:00005748       $unwind$read_buf           0000000180012748     deflate.obj
+ 0002:00005748       $unwind$inflateReset2      0000000180012748     inflate.obj
+ 0002:00005748       $unwind$ZIP_Read           0000000180012748     zip_util.obj
+ 0002:00005748       $unwind$__scrt_dllmain_exception_filter 0000000180012748     MSVCRT:utility.obj
+ 0002:0000575c       $unwind$Java_java_util_zip_Deflater_init 000000018001275c     Deflater.obj
+ 0002:00005770       $unwind$Java_java_util_zip_Deflater_setDictionary 0000000180012770     Deflater.obj
+ 0002:00005770       $unwind$Java_java_util_zip_Inflater_setDictionary 0000000180012770     Inflater.obj
+ 0002:00005770       $unwind$deflateEnd         0000000180012770     deflate.obj
+ 0002:00005770       $unwind$inflateSetDictionary 0000000180012770     inflate.obj
+ 0002:00005770       $unwind$updatewindow       0000000180012770     inflate.obj
+ 0002:00005770       $unwind$addMetaName        0000000180012770     zip_util.obj
+ 0002:00005770       $unwind$readCENHeader      0000000180012770     zip_util.obj
+ 0002:00005788       $unwind$Java_java_util_zip_Deflater_end 0000000180012788     Deflater.obj
+ 0002:00005788       $unwind$Java_java_util_zip_Deflater_setDictionaryBuffer 0000000180012788     Deflater.obj
+ 0002:00005788       $unwind$Java_java_util_zip_Inflater_end 0000000180012788     Inflater.obj
+ 0002:00005788       $unwind$Java_java_util_zip_Inflater_initIDs 0000000180012788     Inflater.obj
+ 0002:00005788       $unwind$Java_java_util_zip_Inflater_setDictionaryBuffer 0000000180012788     Inflater.obj
+ 0002:00005788       $unwind$deflateReset       0000000180012788     deflate.obj
+ 0002:00005788       $unwind$deflateResetKeep   0000000180012788     deflate.obj
+ 0002:00005788       $unwind$lm_init            0000000180012788     deflate.obj
+ 0002:00005788       $unwind$_tr_stored_block   0000000180012788     trees.obj
+ 0002:00005788       $unwind$ZIP_GetNextEntry   0000000180012788     zip_util.obj
+ 0002:00005788       $unwind$ZIP_Open           0000000180012788     zip_util.obj
+ 0002:00005788       $unwind$_RTC_Initialize    0000000180012788     MSVCRT:initsect.obj
+ 0002:00005788       $unwind$_RTC_Terminate     0000000180012788     MSVCRT:initsect.obj
+ 0002:00005794       $unwind$Java_java_util_zip_Deflater_deflateBytesBytes 0000000180012794     Deflater.obj
+ 0002:000057b0       $unwind$Java_java_util_zip_Deflater_deflateBytesBuffer 00000001800127b0     Deflater.obj
+ 0002:000057b0       $unwind$Java_java_util_zip_Inflater_inflateBytesBuffer 00000001800127b0     Inflater.obj
+ 0002:000057cc       $unwind$Java_java_util_zip_Deflater_deflateBufferBytes 00000001800127cc     Deflater.obj
+ 0002:000057cc       $unwind$Java_java_util_zip_Inflater_inflateBufferBytes 00000001800127cc     Inflater.obj
+ 0002:000057e8       $unwind$Java_java_util_zip_Deflater_deflateBufferBuffer 00000001800127e8     Deflater.obj
+ 0002:000057e8       $unwind$Java_java_util_zip_Inflater_inflateBufferBuffer 00000001800127e8     Inflater.obj
+ 0002:00005800       $unwind$Java_java_util_zip_Deflater_reset 0000000180012800     Deflater.obj
+ 0002:00005800       $unwind$checkDeflateStatus 0000000180012800     Deflater.obj
+ 0002:00005800       $unwind$Java_java_util_zip_Inflater_reset 0000000180012800     Inflater.obj
+ 0002:00005800       $unwind$deflateBound       0000000180012800     deflate.obj
+ 0002:00005800       $unwind$ZIP_Close          0000000180012800     zip_util.obj
+ 0002:00005800       $unwind$freeZip            0000000180012800     zip_util.obj
+ 0002:00005800       $unwind$__raise_securityfailure 0000000180012800     MSVCRT:gs_report.obj
+ 0002:00005800       $unwind$__scrt_initialize_crt 0000000180012800     MSVCRT:utility.obj
+ 0002:00005800       $unwind$__scrt_initialize_onexit_tables 0000000180012800     MSVCRT:utility.obj
+ 0002:00005800       $unwind$__scrt_release_startup_lock 0000000180012800     MSVCRT:utility.obj
+ 0002:00005800       $unwind$__scrt_uninitialize_crt 0000000180012800     MSVCRT:utility.obj
+ 0002:00005808       $unwind$Java_java_util_zip_Inflater_init 0000000180012808     Inflater.obj
+ 0002:00005808       $unwind$fill_window        0000000180012808     deflate.obj
+ 0002:00005808       $unwind$inflateEnd         0000000180012808     inflate.obj
+ 0002:00005808       $unwind$inflateInit2_      0000000180012808     inflate.obj
+ 0002:00005808       $unwind$ZIP_FreeEntry      0000000180012808     zip_util.obj
+ 0002:00005808       $unwind$freeCEN            0000000180012808     zip_util.obj
+ 0002:00005808       $unwind$readFully          0000000180012808     zip_util.obj
+ 0002:00005808       $unwind$readFullyAt        0000000180012808     zip_util.obj
+ 0002:00005808       $unwind$sequentialAccessReadCENHeader 0000000180012808     zip_util.obj
+ 0002:00005808       $unwind$_DllMainCRTStartup 0000000180012808     MSVCRT:dll_dllmain.obj
+ 0002:00005818       $unwind$Java_java_util_zip_Inflater_inflateBytesBytes 0000000180012818     Inflater.obj
+ 0002:00005834       $unwind$checkInflateStatus 0000000180012834     Inflater.obj
+ 0002:0000584c       $unwind$deflate            000000018001284c     deflate.obj
+ 0002:0000584c       $unwind$deflateInit2_      000000018001284c     deflate.obj
+ 0002:0000584c       $unwind$deflateParams      000000018001284c     deflate.obj
+ 0002:0000584c       $unwind$deflateSetDictionary 000000018001284c     deflate.obj
+ 0002:0000584c       $unwind$ZIP_GetEntry2      000000018001284c     zip_util.obj
+ 0002:00005868       $unwind$deflate_stored     0000000180012868     deflate.obj
+ 0002:00005884       $unwind$deflate_fast       0000000180012884     deflate.obj
+ 0002:0000589c       $unwind$deflate_rle        000000018001289c     deflate.obj
+ 0002:0000589c       $unwind$deflate_slow       000000018001289c     deflate.obj
+ 0002:0000589c       $unwind$_tr_flush_block    000000018001289c     trees.obj
+ 0002:0000589c       $unwind$send_all_trees     000000018001289c     trees.obj
+ 0002:000058b8       $unwind$longest_match      00000001800128b8     deflate.obj
+ 0002:000058d4       $unwind$inflate_fast       00000001800128d4     inffast.obj
+ 0002:000058ec       $unwind$inflate            00000001800128ec     inflate.obj
+ 0002:00005904       $unwind$inflate_table      0000000180012904     inftrees.obj
+ 0002:00005928       $unwind$pqdownheap         0000000180012928     trees.obj
+ 0002:00005934       $unwind$gen_bitlen         0000000180012934     trees.obj
+ 0002:0000594c       $unwind$build_tree         000000018001294c     trees.obj
+ 0002:0000596c       $unwind$scan_tree          000000018001296c     trees.obj
+ 0002:00005984       $unwind$send_tree          0000000180012984     trees.obj
+ 0002:000059a0       $unwind$compress_block     00000001800129a0     trees.obj
+ 0002:000059b8       $unwind$crc32_z            00000001800129b8     zcrc32.obj
+ 0002:000059d0       $unwind$ZIP_FindEntry      00000001800129d0     zip_util.obj
+ 0002:000059e4       $unwind$ZIP_ReadEntry      00000001800129e4     zip_util.obj
+ 0002:00005a04       $unwind$ZIP_Open_Generic   0000000180012a04     zip_util.obj
+ 0002:00005a18       $unwind$ZIP_Get_From_Cache 0000000180012a18     zip_util.obj
+ 0002:00005a34       $unwind$ZIP_Put_In_Cache0  0000000180012a34     zip_util.obj
+ 0002:00005a50       $unwind$ZIP_GetEntryDataOffset 0000000180012a50     zip_util.obj
+ 0002:00005a68       $unwind$ZIP_InflateFully   0000000180012a68     zip_util.obj
+ 0002:00005a80       $unwind$ZFILE_Open         0000000180012a80     zip_util.obj
+ 0002:00005a9c       $unwind$verifyEND          0000000180012a9c     zip_util.obj
+ 0002:00005aac       $unwind$findEND            0000000180012aac     zip_util.obj
+ 0002:00005ad0       $unwind$findEND64          0000000180012ad0     zip_util.obj
+ 0002:00005ae8       $unwind$readCEN            0000000180012ae8     zip_util.obj
+ 0002:00005b0c       $unwind$newEntry           0000000180012b0c     zip_util.obj
+ 0002:00005b24       $unwind$InflateFully       0000000180012b24     zip_util.obj
+ 0002:00005b44       $unwind$deflateInit2Wrapper 0000000180012b44     zip_util.obj
+ 0002:00005b4c       $unwind$ZIP_GZip_InitParams 0000000180012b4c     zip_util.obj
+ 0002:00005b60       $unwind$ZIP_GZip_Fully     0000000180012b60     zip_util.obj
+ 0002:00005b80       $unwind$__report_securityfailure 0000000180012b80     MSVCRT:gs_report.obj
+ 0002:00005b88       $unwind$__report_gsfailure 0000000180012b88     MSVCRT:gs_report.obj
+ 0002:00005b90       $unwind$capture_current_context 0000000180012b90     MSVCRT:gs_report.obj
+ 0002:00005b9c       $unwind$capture_previous_context 0000000180012b9c     MSVCRT:gs_report.obj
+ 0002:00005ba8       $unwind$__GSHandlerCheckCommon 0000000180012ba8     MSVCRT:gshandler.obj
+ 0002:00005bb0       $xdatasym                  0000000180012bb0     MSVCRT:amdsecgs.obj
+ 0002:00005bb8       $xdatasym                  0000000180012bb8     MSVCRT:chkstk.obj
+ 0002:00005bc0       $unwind$?dllmain_crt_process_attach@@YAHQEAUHINSTANCE__@@QEAX@Z 0000000180012bc0     MSVCRT:dll_dllmain.obj
+ 0002:00005bfc       $unwind$?fin$0@?0??dllmain_crt_process_attach@@YAHQEAUHINSTANCE__@@QEAX@Z@4HA 0000000180012bfc     MSVCRT:dll_dllmain.obj
+ 0002:00005bfc       $unwind$?fin$0@?0??dllmain_crt_process_detach@@YAH_N@Z@4HA 0000000180012bfc     MSVCRT:dll_dllmain.obj
+ 0002:00005bfc       $unwind$?fin$1@?0??dllmain_crt_process_detach@@YAH_N@Z@4HA 0000000180012bfc     MSVCRT:dll_dllmain.obj
+ 0002:00005c04       $unwind$?dllmain_crt_process_detach@@YAH_N@Z 0000000180012c04     MSVCRT:dll_dllmain.obj
+ 0002:00005c58       $unwind$?dllmain_dispatch@@YAHQEAUHINSTANCE__@@KQEAX@Z 0000000180012c58     MSVCRT:dll_dllmain.obj
+ 0002:00005c80       $unwind$?filt$0@?0??dllmain_dispatch@@YAHQEAUHINSTANCE__@@KQEAX@Z@4HA 0000000180012c80     MSVCRT:dll_dllmain.obj
+ 0002:00005c88       $unwind$__security_init_cookie 0000000180012c88     MSVCRT:gs_support.obj
+ 0002:00005c94       $unwind$__scrt_is_nonwritable_in_current_image 0000000180012c94     MSVCRT:utility.obj
+ 0002:00005cb4       $unwind$__scrt_is_nonwritable_in_current_image$filt$0 0000000180012cb4     MSVCRT:utility.obj
+ 0002:00005cbc       $unwind$__scrt_fastfail    0000000180012cbc     MSVCRT:utility_desktop.obj
+ 0002:00005ccc       $unwind$__isa_available_init 0000000180012ccc     MSVCRT:cpu_disp.obj
+ 0002:00005ce0       $xdatasym                  0000000180012ce0     MSVCRT:guard_dispatch.obj
+ 0002:00005ce8       $xdatasym                  0000000180012ce8     MSVCRT:guard_xfg_dispatch.obj
+ 0002:00005cf0       .edata                     0000000180012cf0     zip.exp
+ 0002:00005d18       rgpv                       0000000180012d18     zip.exp
+ 0002:00005da8       rgszName                   0000000180012da8     zip.exp
+ 0002:00005e38       rgwOrd                     0000000180012e38     zip.exp
+ 0002:00005e80       szName                     0000000180012e80     zip.exp
+ 0002:00005e88       $N00001                    0000000180012e88     zip.exp
+ 0002:00005eaa       $N00002                    0000000180012eaa     zip.exp
+ 0002:00005ed6       $N00003                    0000000180012ed6     zip.exp
+ 0002:00005efd       $N00004                    0000000180012efd     zip.exp
+ 0002:00005f1d       $N00005                    0000000180012f1d     zip.exp
+ 0002:00005f48       $N00006                    0000000180012f48     zip.exp
+ 0002:00005f6e       $N00007                    0000000180012f6e     zip.exp
+ 0002:00005f9e       $N00008                    0000000180012f9e     zip.exp
+ 0002:00005fcd       $N00009                    0000000180012fcd     zip.exp
+ 0002:00005ffc       $N00010                    0000000180012ffc     zip.exp
+ 0002:0000602a       $N00011                    000000018001302a     zip.exp
+ 0002:0000604a       $N00012                    000000018001304a     zip.exp
+ 0002:0000606f       $N00013                    000000018001306f     zip.exp
+ 0002:00006090       $N00014                    0000000180013090     zip.exp
+ 0002:000060b2       $N00015                    00000001800130b2     zip.exp
+ 0002:000060dc       $N00016                    00000001800130dc     zip.exp
+ 0002:0000610c       $N00017                    000000018001310c     zip.exp
+ 0002:0000612c       $N00018                    000000018001312c     zip.exp
+ 0002:00006151       $N00019                    0000000180013151     zip.exp
+ 0002:00006181       $N00020                    0000000180013181     zip.exp
+ 0002:000061b0       $N00021                    00000001800131b0     zip.exp
+ 0002:000061df       $N00022                    00000001800131df     zip.exp
+ 0002:0000620d       $N00023                    000000018001320d     zip.exp
+ 0002:0000622e       $N00024                    000000018001322e     zip.exp
+ 0002:00006252       $N00025                    0000000180013252     zip.exp
+ 0002:00006274       $N00026                    0000000180013274     zip.exp
+ 0002:0000629e       $N00027                    000000018001329e     zip.exp
+ 0002:000062ce       $N00028                    00000001800132ce     zip.exp
+ 0002:000062d8       $N00029                    00000001800132d8     zip.exp
+ 0002:000062e2       $N00030                    00000001800132e2     zip.exp
+ 0002:000062f0       $N00031                    00000001800132f0     zip.exp
+ 0002:000062ff       $N00032                    00000001800132ff     zip.exp
+ 0002:00006313       $N00033                    0000000180013313     zip.exp
+ 0002:00006324       $N00034                    0000000180013324     zip.exp
+ 0002:00006335       $N00035                    0000000180013335     zip.exp
+ 0002:0000633e       $N00036                    000000018001333e     zip.exp
+ 0002:0000667c       .idata$6                   000000018001367c     jvm:jvm.dll
+ 0002:00006742       .idata$6                   0000000180013742     java:java.dll
+ 0002:000068f2       .idata$6                   00000001800138f2     kernel32:KERNEL32.dll
+ 0002:0000694c       .idata$6                   000000018001394c     vcruntime:VCRUNTIME140.dll
+ 0002:00006a6e       .idata$6                   0000000180013a6e     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:00006a8e       .idata$6                   0000000180013a8e     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:00006aae       .idata$6                   0000000180013aae     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:00006ad0       .idata$6                   0000000180013ad0     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0003:00000000       INITIAL_META_COUNT         0000000180014000     zip_util.obj
+ 0003:00000050       inputConsumedID            0000000180014050     Inflater.obj
+ 0003:00000058       outputConsumedID           0000000180014058     Inflater.obj
+ 0003:00000060       zfiles                     0000000180014060     zip_util.obj
+ 0003:00000068       zfiles_lock                0000000180014068     zip_util.obj
+ 0003:00000070       ?inited@?1??InitializeZip@@9@9 0000000180014070     zip_util.obj
+ 0003:00000080       GS_ExceptionRecord         0000000180014080     MSVCRT:gs_report.obj
+ 0003:00000120       GS_ContextRecord           0000000180014120     MSVCRT:gs_report.obj
+ 0003:000005f0       ?__proc_attached@@3HA      00000001800145f0     MSVCRT:dll_dllmain.obj
+ 0003:00000628       ?is_initialized_as_dll@@3_NA 0000000180014628     MSVCRT:utility.obj
+ 0003:00000629       ?module_local_atexit_table_initialized@@3_NA 0000000180014629     MSVCRT:utility.obj
+ 0003:00000630       ?module_local_atexit_table@@3U_onexit_table_t@@A 0000000180014630     MSVCRT:utility.obj
+ 0003:00000648       ?module_local_at_quick_exit_table@@3U_onexit_table_t@@A 0000000180014648     MSVCRT:utility.obj
+ 0005:00000060       $R000000                   0000000180016060     zip.dll.res
